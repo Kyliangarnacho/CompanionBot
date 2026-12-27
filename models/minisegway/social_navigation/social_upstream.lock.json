@@ -1,0 +1,262 @@
+{
+  "retrieved_utc": "2026-10-26",
+  "repositories": [
+    {
+      "repository": "https://github.com/robotics-upo/nav2_social_costmap_plugin",
+      "requested_ref": "humble",
+      "commit": "398a7e5e9937189a5a4b19000bc30a025421e103",
+      "cache": ".venv/assets/social_upstream/nav2_social_costmap_plugin",
+      "files": {
+        "src/social_layer.cpp": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/nav2_social_costmap_plugin/398a7e5e9937189a5a4b19000bc30a025421e103/src/social_layer.cpp",
+          "sha256": "062ec380439fef752c8f727982cfe8938bfa206adeb7eda6fc370e91ace16af8",
+          "bytes": 17954
+        },
+        "include/nav2_social_costmap_plugin/social_layer.hpp": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/nav2_social_costmap_plugin/398a7e5e9937189a5a4b19000bc30a025421e103/include/nav2_social_costmap_plugin/social_layer.hpp",
+          "sha256": "bda201c4894f9d5d6761e9b873855ef1e128bf0fb2d9baa4b4241598a4b7b23f",
+          "bytes": 2850
+        },
+        "LICENSE": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/nav2_social_costmap_plugin/398a7e5e9937189a5a4b19000bc30a025421e103/LICENSE",
+          "sha256": "8b9f67e117e96b89af3126b4a4a6ce8e93874d05e80a9fb8442477fa697f3c24",
+          "bytes": 1077
+        },
+        "package.xml": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/nav2_social_costmap_plugin/398a7e5e9937189a5a4b19000bc30a025421e103/package.xml",
+          "sha256": "6e5c9be3c46a9aaa1a96c03dba47d5656d99b2670862def45792a9c96369775b",
+          "bytes": 850
+        },
+        "CMakeLists.txt": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/nav2_social_costmap_plugin/398a7e5e9937189a5a4b19000bc30a025421e103/CMakeLists.txt",
+          "sha256": "db629731554344978d708324fe9ee1c9adf33e29736905c74ca25fee4a6d7fa6",
+          "bytes": 1475
+        },
+        "social_layer.xml": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/nav2_social_costmap_plugin/398a7e5e9937189a5a4b19000bc30a025421e103/social_layer.xml",
+          "sha256": "cde5be1b63c8e7266adc31c152b8f6c92ca8e5556c42a3fbbd40c389c089d7ce",
+          "bytes": 343
+        }
+      }
+    },
+    {
+      "repository": "https://github.com/robotics-upo/hunav_sim",
+      "requested_ref": "v2.0",
+      "commit": "35c2d81fc0e8166a3d124558fd718dd03e8a914c",
+      "cache": ".venv/assets/social_upstream/hunav_sim",
+      "files": {
+        "LICENSE": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/LICENSE",
+          "sha256": "34c54f4ba4932d02fbb54c195e4f4516b16739014a0d15a9fb6073d6186afe86",
+          "bytes": 1077
+        },
+        "hunav_agent_manager/src/agent_manager.cpp": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_agent_manager/src/agent_manager.cpp",
+          "sha256": "09386c857e664797efa475072a595b3e9ea90945637876d6e18959eca8c06536",
+          "bytes": 57932
+        },
+        "hunav_agent_manager/src/bt_node.cpp": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_agent_manager/src/bt_node.cpp",
+          "sha256": "c62bd08b23a7360ddf297802e41c6ddd02f07faafbac54ffcdcba2667ce65073",
+          "bytes": 32315
+        },
+        "hunav_agent_manager/src/bt_functions.cpp": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_agent_manager/src/bt_functions.cpp",
+          "sha256": "176248cc40ddfcb1443bb72fdd4058dc49a266f8904a8be554281c13e7a1a44e",
+          "bytes": 19835
+        },
+        "hunav_agent_manager/include/hunav_agent_manager/agent_manager.hpp": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_agent_manager/include/hunav_agent_manager/agent_manager.hpp",
+          "sha256": "5cce6d34d2728c9c73a916a474670c417eb4f2137ecf4368348f5e9556cb827a",
+          "bytes": 9867
+        },
+        "hunav_agent_manager/package.xml": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_agent_manager/package.xml",
+          "sha256": "b50f5c98ba4d28c2fc5da116a59247962a6471f449290e5416b8e68664059cce",
+          "bytes": 977
+        },
+        "hunav_agent_manager/CMakeLists.txt": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_agent_manager/CMakeLists.txt",
+          "sha256": "a561e9aa1a78965da42cba0e937a78aa7af4ed46916ab174f173ca2e801ea23f",
+          "bytes": 2771
+        },
+        "hunav_evaluator/hunav_evaluator/hunav_metrics.py": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_evaluator/hunav_evaluator/hunav_metrics.py",
+          "sha256": "899896e980afe818b4727ad3bee357b0d4ce489080d7db919882072045b68186",
+          "bytes": 53441
+        },
+        "hunav_evaluator/hunav_evaluator/hunav_evaluator_node.py": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_evaluator/hunav_evaluator/hunav_evaluator_node.py",
+          "sha256": "58876edecc9e3d6fdc0c4b2ee4be3dc0ad9874d06be3d977593258255e040c45",
+          "bytes": 18792
+        },
+        "hunav_evaluator/hunav_evaluator/sfm.py": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_evaluator/hunav_evaluator/sfm.py",
+          "sha256": "ca9d586ab999dbcd1a3e4ebb145454454c28a88e7df9038bfa801e493a64c761",
+          "bytes": 10268
+        },
+        "hunav_evaluator/package.xml": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_evaluator/package.xml",
+          "sha256": "231ad782a56fa2f035eded33a6895cdc7364efdc71ef48069334d8857140c1bc",
+          "bytes": 770
+        },
+        "hunav_msgs/msg/Agent.msg": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_msgs/msg/Agent.msg",
+          "sha256": "ecdaa0f4d4c1ff9411c64322d61cf7ef0796a4e9af520db88d6e1671772a965d",
+          "bytes": 394
+        },
+        "hunav_msgs/msg/AgentBehavior.msg": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_msgs/msg/AgentBehavior.msg",
+          "sha256": "27e8340b4e8056286260bd1f8075d4028ec1499b45703b41c94cf6a205334fff",
+          "bytes": 577
+        },
+        "hunav_msgs/msg/Agents.msg": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_msgs/msg/Agents.msg",
+          "sha256": "760556b710021a4e7348797492c47e294c6e217b32ce8920d7766706c35e7d4a",
+          "bytes": 49
+        },
+        "hunav_agent_manager/src/stop_and_wait_timer_action_node.cpp": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_agent_manager/src/stop_and_wait_timer_action_node.cpp",
+          "sha256": "145714032ef8deba9219b4d7c5cfa58a3d13f1d6d2cee0eae6b71559f50f213d",
+          "bytes": 1594
+        },
+        "hunav_agent_manager/src/block_robot_node.cpp": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_agent_manager/src/block_robot_node.cpp",
+          "sha256": "f774c2010132763810afcc893a506294a77313312143daf23f997dcded97fad3",
+          "bytes": 1964
+        },
+        "hunav_agent_manager/src/go_to_node.cpp": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_agent_manager/src/go_to_node.cpp",
+          "sha256": "ce491b69bff4099bfc02a52e5bf9c56565e52ec76861f53d2aed819358d9f9e8",
+          "bytes": 3259
+        },
+        "hunav_agent_manager/src/avoid_robot_node.cpp": {
+          "url": "https://raw.githubusercontent.com/robotics-upo/hunav_sim/35c2d81fc0e8166a3d124558fd718dd03e8a914c/hunav_agent_manager/src/avoid_robot_node.cpp",
+          "sha256": "9ff2969f03051ddb6ba39b3a1bbc316aa2bd532bd520a614bf371f4afaca686b",
+          "bytes": 2133
+        }
+      }
+    },
+    {
+      "repository": "https://github.com/ros-navigation/navigation2",
+      "requested_ref": "1.3.12",
+      "commit": "6be3614013ec586051b86c97b919b293281490fe",
+      "cache": ".venv/assets/social_upstream/navigation2",
+      "files": {
+        "LICENSE": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/LICENSE",
+          "sha256": "e71fcb65bd31cdbdcf50cf43ab87a0c600ea3ec407495c2e15d1e68bc9c3bfc1",
+          "bytes": 524
+        },
+        "nav2_costmap_2d/src/layer.cpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_costmap_2d/src/layer.cpp",
+          "sha256": "4a97ae35676e40a7e7573db4b32aa304c30e6ad812ee264c93b405cad3185293",
+          "bytes": 3503
+        },
+        "nav2_costmap_2d/src/layered_costmap.cpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_costmap_2d/src/layered_costmap.cpp",
+          "sha256": "95edd959388e9ae6bbb07b10ed39205c5f65f2804c5bfd7e6ced734051b13ad1",
+          "bytes": 10432
+        },
+        "nav2_costmap_2d/src/costmap_2d_ros.cpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_costmap_2d/src/costmap_2d_ros.cpp",
+          "sha256": "9704778dc6c8b07cbcee7bec94bd201328efda2a220cb431dc75eccfbace2160",
+          "bytes": 30361
+        },
+        "nav2_costmap_2d/src/costmap_layer.cpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_costmap_2d/src/costmap_layer.cpp",
+          "sha256": "7f6c87b182b731b7de224cda9d987661532017bc9740215816d23b557a8fd427",
+          "bytes": 8000
+        },
+        "nav2_costmap_2d/plugins/inflation_layer.cpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_costmap_2d/plugins/inflation_layer.cpp",
+          "sha256": "b2271d598f5b47322956cbf758d56299d191ff7b5989a04563439212b049b99d",
+          "bytes": 17116
+        },
+        "nav2_costmap_2d/plugins/obstacle_layer.cpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_costmap_2d/plugins/obstacle_layer.cpp",
+          "sha256": "e2e6e56b04d6ade1ded6f17b08667dba220f453b6000c122ece638cee1839caf",
+          "bytes": 27654
+        },
+        "nav2_costmap_2d/include/nav2_costmap_2d/layer.hpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_costmap_2d/include/nav2_costmap_2d/layer.hpp",
+          "sha256": "d7a9669facab1cd1657285ca3a5c953b8b5891118a54776768adc1a1b9b89e1f",
+          "bytes": 6500
+        },
+        "nav2_costmap_2d/include/nav2_costmap_2d/cost_values.hpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_costmap_2d/include/nav2_costmap_2d/cost_values.hpp",
+          "sha256": "65466e2018aa443d8f4949a8a2d69ec44907bfafd0486f4e8b493061f146c9d4",
+          "bytes": 3244
+        },
+        "nav2_costmap_2d/include/nav2_costmap_2d/observation_buffer.hpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_costmap_2d/include/nav2_costmap_2d/observation_buffer.hpp",
+          "sha256": "a5638f50470a02f205c71320a26a182dedcdfa5422b1f5edf2a7e57584c4197e",
+          "bytes": 6268
+        },
+        "nav2_costmap_2d/src/observation_buffer.cpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_costmap_2d/src/observation_buffer.cpp",
+          "sha256": "d01e83bf5c99995b2af35103a5971ce197b811dad94f6f20e2c071eb18fb2901",
+          "bytes": 9362
+        },
+        "nav2_costmap_2d/package.xml": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_costmap_2d/package.xml",
+          "sha256": "36fb7409d25f555f8db0aa5ad1067c18e9e6058b8b8d893901efe8c36bd00692",
+          "bytes": 2022
+        },
+        "nav2_planner/src/planner_server.cpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_planner/src/planner_server.cpp",
+          "sha256": "82d49ac45f478ff8c12faef8f86a5c3ee5f86244a967762bf413b02c28a90b12",
+          "bytes": 26799
+        },
+        "nav2_behavior_tree/plugins/condition/is_path_valid_condition.cpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_behavior_tree/plugins/condition/is_path_valid_condition.cpp",
+          "sha256": "7747bfdbd8ea1569afdf3136e7f59b7644125df34d8b22f921c57cdd4597cd87",
+          "bytes": 2044
+        },
+        "nav2_bt_navigator/behavior_trees/navigate_w_replanning_only_if_path_becomes_invalid.xml": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_bt_navigator/behavior_trees/navigate_w_replanning_only_if_path_becomes_invalid.xml",
+          "sha256": "9c7394c9f2cf0314a88267a8578b3a213384b0f600aeccb233d791f2ba68a819",
+          "bytes": 1058
+        },
+        "nav2_regulated_pure_pursuit_controller/include/nav2_regulated_pure_pursuit_controller/regulation_functions.hpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_regulated_pure_pursuit_controller/include/nav2_regulated_pure_pursuit_controller/regulation_functions.hpp",
+          "sha256": "cae835589c65cd9ba6629b733082670a70387a7c6423000279d4f4317116f535",
+          "bytes": 5256
+        },
+        "nav2_regulated_pure_pursuit_controller/src/regulated_pure_pursuit_controller.cpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_regulated_pure_pursuit_controller/src/regulated_pure_pursuit_controller.cpp",
+          "sha256": "9f5f23dc174e2bfae10c502fdebecc37b65d5397039d0c2c4504404557101d85",
+          "bytes": 21663
+        },
+        "nav2_smac_planner/src/smac_planner_2d.cpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_smac_planner/src/smac_planner_2d.cpp",
+          "sha256": "e1a59440163259b558d3d34b6a12a87df3e07558dec69b8a2521fa60112f4836",
+          "bytes": 16198
+        },
+        "nav2_smac_planner/src/node_2d.cpp": {
+          "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_smac_planner/src/node_2d.cpp",
+          "sha256": "7262bea9fb096cba83a5516b575efa04c257ed66f49e5eea927246cf2e317526",
+          "bytes": 5321
+        }
+      }
+    }
+  ],
+  "primary_papers": [
+    {
+      "url": "https://arxiv.org/pdf/2305.01303",
+      "cache": ".venv/assets/social_upstream/papers/hunavsim_2305.01303.pdf",
+      "sha256": "5b44b2f40d7ffc95fbe83f19d8d8be36f9644175aa6483714781d57f53b7d3d3",
+      "bytes": 736297,
+      "scope": "primary research paper; cached outside versioned repository",
+      "title": "HuNavSim: A ROS 2 Human Navigation Simulator for Benchmarking Human-Aware Robot Navigation",
+      "doi": "10.1109/LRA.2023.3316072",
+      "version": "arXiv v3, 2023-09-13",
+      "license_note": "Publication/preprint rights separate from upstream code MIT; not redistributed",
+      "read_sections": [
+        "III",
+        "IV/Table I",
+        "V/Tables II-III"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "archive": "models/minisegway/v1_hardware/build_run/firmware/identity_history/before_installation_revision_2642777402a0",
+  "release_files_sha256": {
+    "companionbot_g474.map": "9d067d7a3bfff98a57635ba2745f9f4a5d958477ac4f785ae7bf8330087e3df8",
+    "companionbot_g474.bin": "f5db5c482421c1be3023af673cceee83a2e05896441b06c0c4bccb2a50ad6384",
+    "release_manifest.json": "61b16c882d5b46688fe381c4fbecef161f8d3a95371f26c13ad333ec17a06a84",
+    "companionbot_g474.elf": "94aafa636bae6b0c77f0cc161ec872b1fbaeb6b28ad44b06632d9101a1f85442",
+    "companionbot_g474.hex": "0965c7db67c4131f68a8a2a1cae97be3981a4129b1460285a36ed35dcae18089",
+    "calibration.h": "2642777402a036d6c77f4ae22c41331abc18685c1a4ddd399d779913e667a202",
+    "licenses/ST_LSM6DSOX_BSD3.txt": "b54f36a43cf9b8f6292c8f0f3b4c267ebd59859587e0152c94305bc81dda68bc",
+    "licenses/ST_TEMPLATES.txt": "06a8a2c4dd0516964772c2629b18cdfc68b5e9f472ffe10c24dcc55850188bab",
+    "licenses/CMSIS_APACHE2.txt": "44fd163ed2e04fe99f519f1093c2c39b21d9cc9371071de902ff0c2c8c3c57dc",
+    "licenses/ST_HAL_BSD3.txt": "376c82bcef0be563bf59b93d05cfdd4b6295e4660b55b31dd8a883bf1d6637f7"
+  },
+  "exact_release_copy": true,
+  "source_calibration_sha256": "2642777402a036d6c77f4ae22c41331abc18685c1a4ddd399d779913e667a202",
+  "real_hardware_verified": false,
+  "canonical_source_sha256": "270fe5a41a83d24b1ae29239737831ab40e6f5583bc039fed5b28af1bd4cbbc7"
+}

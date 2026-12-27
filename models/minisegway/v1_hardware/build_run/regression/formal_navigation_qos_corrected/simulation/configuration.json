@@ -1,0 +1,43 @@
+{
+  "scenario": {
+    "name": "spatial_navigation",
+    "duration_s": 60.0,
+    "linear_velocity_schedule": [
+      {
+        "time_s": 0.0,
+        "command": 0.0
+      }
+    ],
+    "yaw_rate_schedule": [
+      {
+        "time_s": 0.0,
+        "command": 0.0
+      }
+    ]
+  },
+  "epoch": "23f6519f0044488dbefdd848cf01c1ce",
+  "geometry_id": "077a4c8ecdd59d3963486ff3742b22c0ae9e917cb42a6271315ca8f4219dfac8",
+  "physics_dt_s": 0.001,
+  "control_dt_s": 0.002,
+  "state_period_s": 0.02,
+  "frozen_checks": {
+    "physics_dt_1ms": true,
+    "controller_dt_2ms": true,
+    "payload_id_period_20ms": true,
+    "stage4c_ekf_period_10ms": true,
+    "q_actuator_off": true,
+    "slip_off": true,
+    "slope_enter_frozen": true,
+    "slope_exit_frozen": true
+  },
+  "imu_dropout_at_s": -1.0,
+  "world": "bookstore",
+  "world_assets": null,
+  "viewer_requested": false,
+  "route_file": null,
+  "visual_config": null,
+  "rgbd_config": null,
+  "allocation_policy": "finite_mapping_cyclic_gc_deferred",
+  "Q_actuator": false,
+  "hardware_execution_ready": false
+}

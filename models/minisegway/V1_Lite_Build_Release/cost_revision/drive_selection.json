@@ -1,0 +1,166 @@
+{
+  "configuration_id": "v1-lite-a-jga25-drv8833-2s-20261107",
+  "status": "SELECTED_SPECIFICATIONS_WITH_INCOMING_CALIBRATION",
+  "hardware_verified": false,
+  "motor": {
+    "name": "JGA25-371 low-current encoder version, 12V 201rpm 21.3:1",
+    "quantity": 2,
+    "voltage_nominal_v": 12,
+    "gear_ratio": 21.3,
+    "no_load_rpm": 201,
+    "no_load_current_a": 0.046,
+    "rated_speed_rpm": 168,
+    "rated_current_a": 0.3,
+    "rated_torque_nm": 0.051975245,
+    "stall_current_a_typical": 1,
+    "stall_torque_nm_typical": 0.259876225,
+    "mass_kg_each": 0.099,
+    "shaft_diameter_m": 0.004,
+    "shaft_free_length_m": 0.012,
+    "face_hole_pitch_m": 0.017,
+    "face_thread": "2xM3; screw engagement <=3mm unless supplier drawing explicitly differs",
+    "gearbox_length_m": 0.019,
+    "encoder_motor_single_channel_cycles_nominal": 12,
+    "counts_per_output_rev_nominal": 1022.4,
+    "encoder_supply_v": 3.3,
+    "encoder_wire_order_manufacturer": [
+      "red MOTOR+",
+      "black MOTOR-",
+      "green encoder GND",
+      "blue encoder VCC",
+      "yellow A",
+      "white B"
+    ],
+    "encoder_condition": "Seller must confirm12 single-channel cycles/motor-rev and3.3V operation;11PPR or high-current2.6A versions are different SKUs. One wheel turn calibrates true counts before any arm.",
+    "model_R_ohm_estimate": 12,
+    "model_Ke_v_s_rad_estimate": 0.543871057,
+    "model_Kt_wheel_nm_a_estimate": 0.204626949,
+    "model_Kt_basis": "Conservative rated-point slope:0.53kgcm/(0.3-0.046)A; typical stall slope0.259876Nm/A recorded separately. Neither is measured.",
+    "command_no_load_compensation_a": 0,
+    "continuous_software_current_target_a": 0.3,
+    "supply_actual": "2S Li-ion6.0..8.4V; deliberate voltage derating, no12V motor boost",
+    "sources": [
+      "https://www.aslongdcmotor.com/photo/aslongdcmotor/document/26548/25mm%20Micro%20Spur%20Gear%20Motor_PDF00.pdf",
+      "https://www.openimpulse.com/blog/products-page/25d-gearmotors/jga25-371-dc-gearmotor-encoder-201-rpm-12-v-2/"
+    ]
+  },
+  "driver": {
+    "name": "Baud-Dance DRV8833PWPR dual module,12 exposed pins,150mohm sense resistors",
+    "quantity": 1,
+    "dimensions_m": [
+      0.0181,
+      0.0155
+    ],
+    "supply_voltage_v": [
+      2.7,
+      10
+    ],
+    "continuous_per_channel_a_module_claim": 1.5,
+    "peak_per_channel_a_module_claim": 2,
+    "factory_current_regulation_typical_a": 1.333333333,
+    "factory_current_regulation_basis": "R1=R2=0.150ohm; TI typical200mV threshold, not guaranteed thermal/current tolerance",
+    "nSLEEP_pullup": "33kohm to module VCC; external1kohm pulldown and independently opening switch required",
+    "nFAULT": "open-drain; external10kohm pullup to MCU3.3V;PC6",
+    "inputs": {
+      "IN1": "PA8 TIM1_CH1",
+      "IN2": "PA9 TIM1_CH2",
+      "IN3": "PA10 TIM1_CH3",
+      "IN4": "PA11 TIM1_CH4",
+      "SLEEP": "PB10 through independent kill",
+      "FAULT": "PC6"
+    },
+    "input_mode": "20kHz sign-dependent drive/coast; both CCR zero before opposite polarity is enabled; no100ms artificial reverse hold",
+    "unavailable_feedback": "No current-mirror or actualNm feedback: NaN/unavailable, never copied from request",
+    "procurement_condition": "Must have SLEEP and FAULT exposed and150mohm R1/R2; generic1.85..3.3CNY module listing alone does not establish these features. Search official Baud-Dance shop or seller-supplied identical schematic/photo. Suggested20CNY purchase cap is a budget ceiling, not observed price.",
+    "sources": [
+      "https://docs.baud-dance.com/assets/files/DRV8833%E6%A8%A1%E5%9D%97%E5%8E%9F%E7%90%86%E5%9B%BE-a3d00737bfc0170c6cb3ffe63b29d80f.pdf",
+      "https://docs.baud-dance.com/assets/files/DRV8833%E6%A8%A1%E5%9D%97%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C-bdb21ef50b81668ffb11b5575a0dd9e1.pdf",
+      "https://docs.baud-dance.com/docs/stm32/example/PWM_DRV8833/",
+      "https://item.taobao.com/item.htm?id=697575142917"
+    ]
+  },
+  "geometry": {
+    "wheel_radius_m": 0.0325,
+    "wheel_width_m": 0.026,
+    "track_width_m": 0.18,
+    "wheel_hub": "WHEELTEC65x26mm rubber wheel with matching4mm clamping hex hub; engage>=8mm; wheel force line<=20mm from motor gearbox face",
+    "lower_plate_size_m": [
+      0.17,
+      0.12,
+      0.004
+    ],
+    "upper_plate_size_m": [
+      0.17,
+      0.12,
+      0.004
+    ],
+    "lower_plate_bottom_z_m": -0.022,
+    "upper_plate_bottom_z_m": 0.092,
+    "standoff_clear_length_m": 0.11,
+    "motor_output_face_y_m": [
+      -0.07,
+      0.07
+    ],
+    "motor_mount": "25mm metal L bracket with2xM3/17mm face; matching supplied foot slots preferred. Simple PETG counterpart included as manufacturable fallback, not a new shaft mechanism.",
+    "imu_position_m": [
+      -0.025,
+      -0.024,
+      -0.01
+    ],
+    "mass_cap_kg": 1.0,
+    "payload_allowed_kg": 0,
+    "stock_plate_source": "https://www.qianshuixing.com/ (search170*120*4MM acrylic chassis); rectangular stock plus4 corner holes and supplied bracket foot slots, noCNC shaft/pillow block/coupling train",
+    "revision_note": "Before any Lite synthesis/run: replaced unverified65x15mm request with sourced65x26mm commodity wheel; track180mm gives5mm nominal tire/bracket clearance and20mm force lever. Original176/160 proposals were not experimental plants."
+  },
+  "price_evidence": [
+    {
+      "kind": "search_index_asking_price",
+      "query_date": "2026-11-07",
+      "item": "JGA25 encoder motor family, voltage/SKU selector requires low-current201rpm confirmation",
+      "price_cny": 35,
+      "url": "https://tao.hooos.com/goods_561115981417.html",
+      "seller": "\u6df1\u5733\u5e02\u65b0\u534e\u901a\u7535\u673a\u5382\u6e90\u5934\u5e97",
+      "not_a_recent_transaction": true
+    },
+    {
+      "kind": "search_index_asking_price",
+      "query_date": "2026-11-07",
+      "item": "Two-wheel encoded balancing chassis, not automatically same motor SKU",
+      "price_cny": 89,
+      "url": "https://tao.hooos.com/goods_0kk2gMOS7t6XDxoh00Xt2t6-0Rakk7FYxG4g2aHv.html",
+      "seller": "\u5927\u9c7c\u7535\u5b50",
+      "use": "frame price comparison; cannot silently substitute included TT/520 motors"
+    },
+    {
+      "kind": "maker_material_estimate",
+      "source_date": "2026-07-01",
+      "item": "Two-wheel acrylic chassis+pillars",
+      "range_cny": [
+        25,
+        50
+      ],
+      "url": "https://qifudev.com/project/p8-balance-car/",
+      "not_observed_market_transaction": true
+    },
+    {
+      "kind": "search_index_asking_price",
+      "query_date": "2026-11-07",
+      "item": "genericDRV8833,not confirmed Baud-Dance version",
+      "price_cny": 1.85,
+      "url": "https://tao.hooos.com/goods_ZJ3BvrQI6tPJ22YyPaHBw5TVt6-nMYPPWFQK34xxYjF5.html"
+    },
+    {
+      "kind": "search_index_asking_price",
+      "query_date": "2026-11-07",
+      "item": "genericDRV8833,not confirmed Baud-Dance version",
+      "price_cny": 2.38,
+      "url": "https://tao.k7dj.com/goods-jW9bQJZC0tJ7ejdKP5UBKOhJte-8ZkvvmFYZ4WxoOau6.html"
+    }
+  ],
+  "load_check": {
+    "rated_radial_load_manufacturer": null,
+    "method": "New<=1kg assembly only, no payload. Calculate per-side static reaction and4mm shaft bending using hub force line<=20mm from output face. Structural screen only, not bearing life certification.",
+    "incoming_acceptance": "Reject loose/bent shaft or excessive new axial/radial play. Support chassis and hand-turn; after low-speed protected balance compare bearing play/noise/temperature. Wheel engagement must be close to gear face, no outward extension. If assembled mass exceeds1kg, remove payload/nonessential gear rather than retaining old heavy chassis.",
+    "safety_boundary": "No assumption that the earlier2.89kg/4.56kg construction can directly hang on these motors. No heavy wheels or lever arms. Actual shaft material/bearing lifetime is not claimed verified."
+  }
+}

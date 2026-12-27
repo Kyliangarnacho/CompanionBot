@@ -1,0 +1,146 @@
+[
+  {
+    "name": "base",
+    "material": "6061-T6",
+    "size_mm": [
+      280,
+      290,
+      3
+    ],
+    "mass_kg_calculated": 0.6549686409294506,
+    "volume_mm3": 242580.97812201874,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "feb9363dec1c7236ce0d6e101f18ed4ef2991a7c45c1cac06076b0c2b7b103b8",
+    "dxf_sha256": "9450f1094af32d6e732b26556e05c513ab5a6bf2de69db2bd282d64841881295",
+    "fabrication_status": "HOLD until motor clamp and fastener dry fit, all power gates separate"
+  },
+  {
+    "name": "power",
+    "material": "6061-T6",
+    "size_mm": [
+      280,
+      190,
+      3
+    ],
+    "mass_kg_calculated": 0.4226673007949845,
+    "volume_mm3": 156543.44473888315,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "423447494401b1ed0ebf92a95374728f6c56d4cb291114cc020a40dbca64a712",
+    "dxf_sha256": "6bcf38f67e64cd31ecb180dea843eea8e459bc814970c50daebea86b7cad6987",
+    "fabrication_status": "HOLD until motor clamp and fastener dry fit, all power gates separate"
+  },
+  {
+    "name": "electronics",
+    "material": "6061-T6",
+    "size_mm": [
+      280,
+      190,
+      3
+    ],
+    "mass_kg_calculated": 0.42658670728602244,
+    "volume_mm3": 157995.0767726009,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "750c73bb42af1e25336e1423b65cb5a48bd4ada3eac2734301ccd2a7cf6109da",
+    "dxf_sha256": "58336b2823d7acea08ff8baa3729ff9f268b8ee82253503fd26598e6bfbac253",
+    "fabrication_status": "HOLD until motor clamp and fastener dry fit, all power gates separate"
+  },
+  {
+    "name": "tray",
+    "material": "6061-T6",
+    "size_mm": [
+      280,
+      190,
+      3
+    ],
+    "mass_kg_calculated": 0.42762950052999005,
+    "volume_mm3": 158381.2964925889,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "af051694d8aed8b5d82c1b0980c800a6926c156e1216b634fb6d18f5f654bc3c",
+    "dxf_sha256": "aa49ca237b6f28a3275a3fcece374530d7d7ca358046abc479b398790b13d2ff",
+    "fabrication_status": "HOLD until motor clamp and fastener dry fit, all power gates separate"
+  },
+  {
+    "name": "motor_shim_left_front",
+    "material": "6061-T6",
+    "size_mm": [
+      46,
+      8,
+      7
+    ],
+    "mass_kg_calculated": 0.006354016975827425,
+    "volume_mm3": 2353.339620676824,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "24b02cb5e25e641813de822fcc45902ae48845060044c2985ebf3c5a5a9e8b4c",
+    "dxf_sha256": "f19160093335cff5e765e79ed62d25cb5a31c80316ffb495f9419c07c3f7cc06",
+    "fabrication_status": "dimensioned own machining part; both37mm clamps contact gearbox y51..75; dry fit required"
+  },
+  {
+    "name": "motor_shim_left_rear",
+    "material": "6061-T6",
+    "size_mm": [
+      46,
+      8,
+      7
+    ],
+    "mass_kg_calculated": 0.006354016975827425,
+    "volume_mm3": 2353.339620676824,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "1acb91c38f72f275d735763a3b15b9b2cce93afbe00616b6f67ebb3826fa9854",
+    "dxf_sha256": "d61eaec8c9d9255913373db90c9c16673582b19a7ce69ee44bd3eb7b4f180c11",
+    "fabrication_status": "dimensioned own machining part; both37mm clamps contact gearbox y51..75; dry fit required"
+  },
+  {
+    "name": "motor_shim_right_front",
+    "material": "6061-T6",
+    "size_mm": [
+      46,
+      8,
+      7
+    ],
+    "mass_kg_calculated": 0.006354016975827425,
+    "volume_mm3": 2353.339620676824,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "4fcd6812ab3aa4d71303c91e863114053a85363a83b80cbc1e5c8490d6b5f192",
+    "dxf_sha256": "f11d63caee3873713aee1670746361c2f7340fb356277b40f688e011d28abe38",
+    "fabrication_status": "dimensioned own machining part; both37mm clamps contact gearbox y51..75; dry fit required"
+  },
+  {
+    "name": "motor_shim_right_rear",
+    "material": "6061-T6",
+    "size_mm": [
+      46,
+      8,
+      7
+    ],
+    "mass_kg_calculated": 0.006354016975827425,
+    "volume_mm3": 2353.339620676824,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "61a6a73aecc1b94af575511ab763ad678c6e91c9c12abec824e0b77501cc3669",
+    "dxf_sha256": "80c55defdf2c98cdf322f7b485f8169bb216770c80645064a14298b1a251e689",
+    "fabrication_status": "dimensioned own machining part; both37mm clamps contact gearbox y51..75; dry fit required"
+  },
+  {
+    "name": "camera_platform",
+    "material": "6061-T6",
+    "size_mm": [
+      40,
+      90,
+      3
+    ],
+    "mass_kg_calculated": 0.028605257569229107,
+    "volume_mm3": 10594.539840455225,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "19ecd76d0910bacea864733aed8cd19c3b6fe1274cd9ada513f2e610fb085f08",
+    "dxf_sha256": "c2d765c20957357fe4a7289bfa3f03f6fa9c8ea96c767657e3432ec685c3fb89",
+    "fabrication_status": "camera screw projection check before assembly"
+  }
+]

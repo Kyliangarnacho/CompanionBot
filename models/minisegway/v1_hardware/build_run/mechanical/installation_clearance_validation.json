@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-06",
+  "fixed_pairs": [
+    {
+      "pair": "IMU/left_motor",
+      "volume_mm3": 0.0
+    },
+    {
+      "pair": "IMU/right_motor",
+      "volume_mm3": 0.0
+    },
+    {
+      "pair": "camera/platform",
+      "volume_mm3": 0.0
+    },
+    {
+      "pair": "Nucleo/platform",
+      "volume_mm3": 0.0
+    },
+    {
+      "pair": "Nucleo/Pi",
+      "volume_mm3": 0.0
+    },
+    {
+      "pair": "IMU/power_plate",
+      "volume_mm3": 0.0
+    }
+  ],
+  "min_nominal_clearances_mm": {
+    "IMU_to_motor_top": 2.2,
+    "IMU_to_power_plate": 11.2,
+    "Nucleo_to_camera_platform_x": 3.75,
+    "Nucleo_to_Pi_x": 26.25,
+    "M4_rod_below_base": 5,
+    "M4_rod_above_tray": 6.5
+  },
+  "clamps": [
+    {
+      "abs_y_center_mm": 57,
+      "contact_range_mm": [
+        53,
+        61
+      ],
+      "gearbox_range_mm": [
+        51,
+        75
+      ],
+      "inside_gearbox": true
+    },
+    {
+      "abs_y_center_mm": 68,
+      "contact_range_mm": [
+        64,
+        72
+      ],
+      "gearbox_range_mm": [
+        51,
+        75
+      ],
+      "inside_gearbox": true
+    }
+  ],
+  "rods": {
+    "length_mm": 270,
+    "z_range_mm": [
+      -32,
+      238
+    ]
+  },
+  "scope": "Specific placement correction and exact exported own-platform intersection against simplified supplied-component envelopes; not complete physical assembly qualification",
+  "before_evidence": "../audit/installation_clearance_before/",
+  "no_control_or_driver_parameters_changed": true
+}

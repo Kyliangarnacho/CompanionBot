@@ -1,0 +1,2303 @@
+{
+  "scope": "Offline artifact/source audit; PASS does not mean DESIGN_READY",
+  "audit_passed": true,
+  "engineering_decision": "HOLD",
+  "HARDWARE_VERIFIED": false,
+  "baseline_files_checked": 1839,
+  "baseline_files_unchanged": 1826,
+  "reviewed_changed_paths": [
+    "CURRENT_STATE.md",
+    "docs/HARDWARE_V1.md",
+    "firmware/boards/nucleo_g474re/MDK-ARM/companionbot_g474.uvprojx",
+    "firmware/boards/nucleo_g474re/hardware_calibration.h",
+    "models/minisegway/v1_hardware/BOM.csv",
+    "models/minisegway/v1_hardware/RELEASE_CHECKLIST.md",
+    "models/minisegway/v1_hardware/VALIDATION_PLAN.md",
+    "models/minisegway/v1_hardware/final_report.md",
+    "models/minisegway/v1_hardware/hardware_design.md",
+    "models/minisegway/v1_hardware/hardware_parameters.json",
+    "models/minisegway/v1_hardware/learning_log.md",
+    "models/minisegway/v1_hardware/qualification.json",
+    "models/minisegway/v1_hardware/upstream_decisions.md"
+  ],
+  "unexpected_changes": [],
+  "missing_baseline_files": [],
+  "strict_json_files_checked": 49,
+  "canonical_bom_rows": 49,
+  "broken_links": [],
+  "artifacts": [
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/campaign_scope.json",
+      "sha256": "a4d9b41695fc143a5851d897c78878e5689a050fc2eebe57528c4809fb969914"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch+0.npz",
+      "sha256": "c336dfc00bd69c64d50c21c525bca32784977553a8d644e5c28075bdd8136085"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch+0.xml",
+      "sha256": "aabb809b28fdd5cd47467bb810774636ddbdf4c6ced620bc60cc765b4adb0a08"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch+2.npz",
+      "sha256": "de5da32a0b336db25232024723e7d2aac0bf3f9a1553656ef9ea65fe49c04337"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch+2.xml",
+      "sha256": "aabb809b28fdd5cd47467bb810774636ddbdf4c6ced620bc60cc765b4adb0a08"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch+5.npz",
+      "sha256": "2377ae9d5aeeb64fa1a1e629c4bdc12fb9fbd0fe7bc2167a48d71029dd6adf22"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch+5.xml",
+      "sha256": "aabb809b28fdd5cd47467bb810774636ddbdf4c6ced620bc60cc765b4adb0a08"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch-2.npz",
+      "sha256": "dbd0c2e26f8826aad005b86aa819102dde6438caa53fa0e48436827fb0bf4454"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch-2.xml",
+      "sha256": "aabb809b28fdd5cd47467bb810774636ddbdf4c6ced620bc60cc765b4adb0a08"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch-5.npz",
+      "sha256": "39fddf6721dd30279176bb07190498a4448a52c5761c2462429875e56584190d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch-5.xml",
+      "sha256": "aabb809b28fdd5cd47467bb810774636ddbdf4c6ced620bc60cc765b4adb0a08"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch+0.npz",
+      "sha256": "18b6b46e7d901f6557d8da689c62cdf2f376876f098dc00d5218438fab1d0080"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch+0.xml",
+      "sha256": "bb022dd2b488ccf69b4ce7ba123fb86914c29b34d19a7cd36c7ec8b1f48f7507"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch+2.npz",
+      "sha256": "758fe9417a13c815a23e477aec8189afc3e9d5d376129ca54538c38cee0ff834"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch+2.xml",
+      "sha256": "bb022dd2b488ccf69b4ce7ba123fb86914c29b34d19a7cd36c7ec8b1f48f7507"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch+5.npz",
+      "sha256": "3f3f21f652cb3b46377a9c3063159fb99065fc97eab1db91b64f0783dd37c23c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch+5.xml",
+      "sha256": "bb022dd2b488ccf69b4ce7ba123fb86914c29b34d19a7cd36c7ec8b1f48f7507"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch-2.npz",
+      "sha256": "1e7e88df6456dc7e6d4ffc9ad9cfc8e39b50211f5d10ad5304da6712d1c9f977"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch-2.xml",
+      "sha256": "bb022dd2b488ccf69b4ce7ba123fb86914c29b34d19a7cd36c7ec8b1f48f7507"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch-5.npz",
+      "sha256": "defb46dd5cd35918a90c4c408750368418c96aae78f776148c91e83e0a79ac1f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch-5.xml",
+      "sha256": "bb022dd2b488ccf69b4ce7ba123fb86914c29b34d19a7cd36c7ec8b1f48f7507"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch+0.npz",
+      "sha256": "fce5093da1b8e803e2627e843668ad6f4a5e176067b035f50aba46542f108619"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch+0.xml",
+      "sha256": "87b1274aa69128767d251612d4128d0092546cbc65f993bf49b0b6c6ec24f1cc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch+2.npz",
+      "sha256": "cbf452945dafe4d01efbb18b2a03512a6dabfd7b6b772b2388c687ccf5d61780"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch+2.xml",
+      "sha256": "87b1274aa69128767d251612d4128d0092546cbc65f993bf49b0b6c6ec24f1cc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch+5.npz",
+      "sha256": "03dea8954bbf883cbc2820e12189bda45a75c2bfba0c41aeb7396ea79954f4f7"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch+5.xml",
+      "sha256": "87b1274aa69128767d251612d4128d0092546cbc65f993bf49b0b6c6ec24f1cc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch-2.npz",
+      "sha256": "69944497c3c4c388d42e834448ffaa35d2a09d3220371a9021cc69bafc7580a5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch-2.xml",
+      "sha256": "87b1274aa69128767d251612d4128d0092546cbc65f993bf49b0b6c6ec24f1cc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch-5.npz",
+      "sha256": "21d0e882f3b72428e906d8aa49f882a9548ff979c96fa6306f083b405f7ee1b4"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch-5.xml",
+      "sha256": "87b1274aa69128767d251612d4128d0092546cbc65f993bf49b0b6c6ec24f1cc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch+0.npz",
+      "sha256": "3015b4f5d3b10ad69bc00aa396ad13ef0391504b5753c7a248f7c6c17f730513"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch+0.xml",
+      "sha256": "fbe59c2865d6876136f2ce9cf897b2b485cd561acfd746e3e8266bc0e8e9558e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch+2.npz",
+      "sha256": "5239cf654fa8d74740f0e701a6c8530268fa704c72c6e4502c3fdf404a132fcc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch+2.xml",
+      "sha256": "fbe59c2865d6876136f2ce9cf897b2b485cd561acfd746e3e8266bc0e8e9558e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch+5.npz",
+      "sha256": "28613956ecf1353744ca00fb9b01caa706740935b1ff27e4bc2668e50d28effd"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch+5.xml",
+      "sha256": "fbe59c2865d6876136f2ce9cf897b2b485cd561acfd746e3e8266bc0e8e9558e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch-2.npz",
+      "sha256": "5a443a8e7cacdb429fc3ee797f3907e2bbcd14d13c04407f3d0b029115f3e7e8"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch-2.xml",
+      "sha256": "fbe59c2865d6876136f2ce9cf897b2b485cd561acfd746e3e8266bc0e8e9558e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch-5.npz",
+      "sha256": "72496b6cc376a5cf2eec16ead54e3a26907699615375e6febe3a7eb6257871c6"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch-5.xml",
+      "sha256": "fbe59c2865d6876136f2ce9cf897b2b485cd561acfd746e3e8266bc0e8e9558e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch+0.npz",
+      "sha256": "0c20610b3026c62da9127b1226a4e05a2d44f0290a69777fbfbbd2dcbee27691"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch+0.xml",
+      "sha256": "7edb74a9122cf7c393e20ed0b79cd3be624c4c6508cf7aabe4e458d4e561001c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch+2.npz",
+      "sha256": "2e73acbde3fda39207579d6a33b961f7f5b4435194bfba85ca67a7b1bd1cbd19"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch+2.xml",
+      "sha256": "7edb74a9122cf7c393e20ed0b79cd3be624c4c6508cf7aabe4e458d4e561001c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch+5.npz",
+      "sha256": "e68091657cf0faf7adeebb6fa98f67cd0ad5a0d93e2895025da186868b1ea3a5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch+5.xml",
+      "sha256": "7edb74a9122cf7c393e20ed0b79cd3be624c4c6508cf7aabe4e458d4e561001c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch-2.npz",
+      "sha256": "00e435be360bf24bd18184f2d34d352d2c18f551217995b58de31ddf75933189"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch-2.xml",
+      "sha256": "7edb74a9122cf7c393e20ed0b79cd3be624c4c6508cf7aabe4e458d4e561001c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch-5.npz",
+      "sha256": "2e068e935f71fb3d7463169023b0cd83bd593eb946da5b3f5b7597b0c37305b5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch-5.xml",
+      "sha256": "7edb74a9122cf7c393e20ed0b79cd3be624c4c6508cf7aabe4e458d4e561001c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/correction_input.json",
+      "sha256": "bfeb587d04bad89b4cf851480730db2843dc43192ed9191194407a418732e218"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch+0.npz",
+      "sha256": "44194ec40f3d8a908e6c18261d3e6f99bfbff2c09b309456d431f0865ce53d07"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch+0.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch+2.npz",
+      "sha256": "662b6b2a961b3233cba519796694e5f8f01921351b65e53c2d13b619a84f6387"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch+2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch+5.npz",
+      "sha256": "9287c653915e128d6c0d3ca6face0260c0527a77431e7c795f4bb41b6daaa7d2"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch+5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch-2.npz",
+      "sha256": "ffb231850a001d6588704aeb3b69bd97758dccf096a7fa4204e38f9930e6b56d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch-2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch-5.npz",
+      "sha256": "300fcba3811ca69351e9f230e64cd41b68797be0ce95e03967e790e787a8094c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch-5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch+0.npz",
+      "sha256": "6b5038f9b31110be8b87448eb3f7c7665713bba32bd61178bd239739fa779d06"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch+0.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch+2.npz",
+      "sha256": "e4bb22920f5f44c1d2bd7b2d9d3d80484af81fea9f36831ea1dabc2c0db5766e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch+2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch+5.npz",
+      "sha256": "1c241e6f2f228499fc004d2867d1b949dad1e7a5cec08dac1b9e6da5748b519c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch+5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch-2.npz",
+      "sha256": "4d1d4b3af24efe47172cca7373f0b61d6a6c97857bc528775b235392c605a8a1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch-2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch-5.npz",
+      "sha256": "58a1a16c10b28515fc19081549a1848124e72413f20e6772b1fdb005619c4b29"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch-5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch+0.npz",
+      "sha256": "d64d2279bdec50b0d394666404284ca994e8d46e8915279c15dab7d98f77cc3f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch+0.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch+2.npz",
+      "sha256": "908f0ad49e391d18dcea5a2b2afe60301f6b1063898986b45481d5b22689c705"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch+2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch+5.npz",
+      "sha256": "e243451b8ff0321f0fd6d2e345926a4da49934bb550183d7706533cb417eaf87"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch+5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch-2.npz",
+      "sha256": "1bc5adf76b7aaa347452bf32bc4573a6608d62c228ea603ee4ad80925d71b168"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch-2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch-5.npz",
+      "sha256": "730efb150d2d1c6ce2a3d14d983b820a49fe3bc5972bf9a05b6cd4dff871d2f6"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch-5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch+0.npz",
+      "sha256": "aca0103e70852c55f524b7b4d0e4179d15722b9a113f81836c70ad71d0df4eff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch+0.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch+2.npz",
+      "sha256": "64eea37b83da79a3eacb1b159a19c603f8cbc07ab1f4ae81df86b5cf0ee30170"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch+2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch+5.npz",
+      "sha256": "bb7e16c1d2ccbd2c7e72e29de87126ff9fae0cd6faacf30a565caeacc3ca7057"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch+5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch-2.npz",
+      "sha256": "a5f09a6b3d51d76fa991c2eb1b850779f28327a651abad90b48e9b1993501db6"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch-2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch-5.npz",
+      "sha256": "f6090c87f38f21c3d1a8a06b0469483527ef479b6e3b50c36e2263eea0967df7"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch-5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hardware_control_r1.json",
+      "sha256": "aaa9f756d11fbf9f413bd782ffa423474f14602cdc362c1a4ce668755366aef1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/historical_audit.json",
+      "sha256": "bd763c24ea0367506eccf8ec6ddcd5daa37f184d76b0ca3713be3049e62f67ca"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch+0.npz",
+      "sha256": "39eca55eadcc2940a41b69f0800bdd31119217edcac347a31c3ac3e667a35423"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch+0.xml",
+      "sha256": "1cd4d5f7957be9a8943f1434dd7bcabafc60f80b14a50e19217d13f0734e0016"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch+2.npz",
+      "sha256": "1861055842f84bb2df462414f86d4361eb24b5ac8d23e218f3c4b19bb30cb474"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch+2.xml",
+      "sha256": "1cd4d5f7957be9a8943f1434dd7bcabafc60f80b14a50e19217d13f0734e0016"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch+5.npz",
+      "sha256": "a457998e26e9bbb3bdd6737ec39e67a25207f37cbafc41eb09c24dd8053e489f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch+5.xml",
+      "sha256": "1cd4d5f7957be9a8943f1434dd7bcabafc60f80b14a50e19217d13f0734e0016"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch-2.npz",
+      "sha256": "937fa5fc13b22166aaea354968ff2609c426046849625d3a34cd581e2c0c2b19"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch-2.xml",
+      "sha256": "1cd4d5f7957be9a8943f1434dd7bcabafc60f80b14a50e19217d13f0734e0016"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch-5.npz",
+      "sha256": "01d0e1a7a21b9a146e976e9da34838e89fa4f5e23b61a7cfd36dac8d5dfe81e9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch-5.xml",
+      "sha256": "1cd4d5f7957be9a8943f1434dd7bcabafc60f80b14a50e19217d13f0734e0016"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch+0.npz",
+      "sha256": "9de5602fdd6447fc7602f178a736bde2658359ea44d95dca1e2caff1a767ee64"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch+0.xml",
+      "sha256": "9c536419d6d87501c42beef424586c525bec48194ee120429fac0f6a7e51175f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch+2.npz",
+      "sha256": "6e9432859531de0331e0dcc318291fcaf7d76fd9d39d5c37f99e4a33bc545edb"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch+2.xml",
+      "sha256": "9c536419d6d87501c42beef424586c525bec48194ee120429fac0f6a7e51175f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch+5.npz",
+      "sha256": "56b53b96919cab061d4640134b058bd3a4c348bffb9a7d28160134c41aaee73b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch+5.xml",
+      "sha256": "9c536419d6d87501c42beef424586c525bec48194ee120429fac0f6a7e51175f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch-2.npz",
+      "sha256": "47f77396f7ddfb8357cecbdf012d0584152ef0ed7cd85cf897480ebe88d633cd"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch-2.xml",
+      "sha256": "9c536419d6d87501c42beef424586c525bec48194ee120429fac0f6a7e51175f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch-5.npz",
+      "sha256": "d856008e4a5b99def576821ef80864e144c0154fdea16e426bfcad8151c24c8f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch-5.xml",
+      "sha256": "9c536419d6d87501c42beef424586c525bec48194ee120429fac0f6a7e51175f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch+0.npz",
+      "sha256": "c014a676200327f2bd548627270cc86729dd91f2ad2f44ac4be616e327ebce9c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch+0.xml",
+      "sha256": "d2776f34375bfc81e067bf1b644fa381ca51d336639cc2088467f308d8c848ff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch+2.npz",
+      "sha256": "7b41b355c4fe62f3136a184c14bb7e4093029549e17ca01d2ed1962a6c36dec7"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch+2.xml",
+      "sha256": "d2776f34375bfc81e067bf1b644fa381ca51d336639cc2088467f308d8c848ff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch+5.npz",
+      "sha256": "be2a261289c7748f3e16a37826aaa08bbd86ee95281d984024fe5e3269c6287d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch+5.xml",
+      "sha256": "d2776f34375bfc81e067bf1b644fa381ca51d336639cc2088467f308d8c848ff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch-2.npz",
+      "sha256": "4ab993f14d4ab95e5a2a94596b2d90956ef060829a03ed2b1d1776e45a506252"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch-2.xml",
+      "sha256": "d2776f34375bfc81e067bf1b644fa381ca51d336639cc2088467f308d8c848ff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch-5.npz",
+      "sha256": "8fecd54f3e37867690f07d939d94c583ca9575c33d2f31f0a8cd460d31d72650"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch-5.xml",
+      "sha256": "d2776f34375bfc81e067bf1b644fa381ca51d336639cc2088467f308d8c848ff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch+0.npz",
+      "sha256": "302b412dcfced9cf3e289372d203b016395d09640928a3d268113c998dc741ce"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch+0.xml",
+      "sha256": "ee27f0c5a53cc490b3b3a096dabd45875ef64927997a9a215654f20eafdf5ca9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch+2.npz",
+      "sha256": "b1021d67d2b76290f1cd3efac95f93b29ec477a9bd2b244c93060d15a1c310f6"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch+2.xml",
+      "sha256": "ee27f0c5a53cc490b3b3a096dabd45875ef64927997a9a215654f20eafdf5ca9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch+5.npz",
+      "sha256": "66de247ad1b4cce2d8cc6e9d27bc84d2040366387a173ecd41574cf9fad77631"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch+5.xml",
+      "sha256": "ee27f0c5a53cc490b3b3a096dabd45875ef64927997a9a215654f20eafdf5ca9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch-2.npz",
+      "sha256": "e5949f0b46929059de5dec3c40471b40f5ebaff6662dc05f5e9c566c7f620519"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch-2.xml",
+      "sha256": "ee27f0c5a53cc490b3b3a096dabd45875ef64927997a9a215654f20eafdf5ca9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch-5.npz",
+      "sha256": "f5b1a703b79cf2728458e9056684722142473823b82f8dc91aaae6db8f15a1fb"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch-5.xml",
+      "sha256": "ee27f0c5a53cc490b3b3a096dabd45875ef64927997a9a215654f20eafdf5ca9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch+0.npz",
+      "sha256": "2bf2a1a09210d9fa7ed31367143f2e03d7a1871f61884650a40cfce6d87e9678"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch+0.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch+2.npz",
+      "sha256": "6e08f28dfeb4c7524491240dbb5a2099f0f4fca6facc35328a3fb003cf3b7ebe"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch+2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch+5.npz",
+      "sha256": "677acbd4af608d59f7f86681009cdfd3d3ff64ae76afc8dd39921e5ba9b9a12a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch+5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch-2.npz",
+      "sha256": "5ff74a93aa8c16d6bfd39cac36fc087db587553dcb57801e79dc21cf30380ac6"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch-2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch-5.npz",
+      "sha256": "6517af8394be0b80ffccaf24027f1f4167cc51248b253116342d314df43a470a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch-5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch+0.npz",
+      "sha256": "a27ccf6365e03402b6e88443cafbb2bbc5b667ac0e234fa153c67dd71684d96a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch+0.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch+2.npz",
+      "sha256": "165eff0c2c2ba3bde9b34cc70fc640bafb2812abc7479dc4991abbf625a3a53f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch+2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch+5.npz",
+      "sha256": "13173e936d5ece012e7b64a52b558b3ed9b981f0bf8e17ea02bb371444ffb244"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch+5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch-2.npz",
+      "sha256": "86f79ee6a5ac2850188186c944d5779f6fcea7f307d73f9ecc313746fcca07d9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch-2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch-5.npz",
+      "sha256": "c8fb9136f4a4c437fa1c36049b3dd4456dcbd03df3356d14255926cd6ce1305e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch-5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch+0.npz",
+      "sha256": "1da3e15f0bd29549f6d71a74f43fe9918524e1c3f968dc56d4adf309f6b6426b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch+0.xml",
+      "sha256": "ae484797174c0b35605a3ba3d37c8994023a1200995edfdaec9b395c97ac63e1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch+2.npz",
+      "sha256": "ac59a13e781a035b6f0ae7cb40414c0159bee547ee113d9b3e05aa5fe969b222"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch+2.xml",
+      "sha256": "ae484797174c0b35605a3ba3d37c8994023a1200995edfdaec9b395c97ac63e1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch+5.npz",
+      "sha256": "2f9a6de69f075f5ecd180f2827c6ccb629cef23d54c1229b00553a0de66e0979"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch+5.xml",
+      "sha256": "ae484797174c0b35605a3ba3d37c8994023a1200995edfdaec9b395c97ac63e1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch-2.npz",
+      "sha256": "84a84f89ff1dd08e57bd9f2e97905235538d0765bd803c2e63b698d7cd0a8691"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch-2.xml",
+      "sha256": "ae484797174c0b35605a3ba3d37c8994023a1200995edfdaec9b395c97ac63e1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch-5.npz",
+      "sha256": "7c3a7156d01fc360c619bb2c8e8927e6e2388f71adb1f7ee371d5243340d9669"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch-5.xml",
+      "sha256": "ae484797174c0b35605a3ba3d37c8994023a1200995edfdaec9b395c97ac63e1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch+0.npz",
+      "sha256": "5a96f24c92274749587ec9ca53d70235306f6f2f5d5896a0aff864eaebf4185a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch+0.xml",
+      "sha256": "fc90d226cbd86c8b3bbd7eb4c6de740d8e21b13ea50e9a5406ed2438429edc94"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch+2.npz",
+      "sha256": "167a4c7845066fc4b2a3aee68be2a81d22d727ae7729ca9391352f4b16281b3b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch+2.xml",
+      "sha256": "fc90d226cbd86c8b3bbd7eb4c6de740d8e21b13ea50e9a5406ed2438429edc94"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch+5.npz",
+      "sha256": "544cee549c0ada3d8b127fa8630af84973c1646b3ca3931c73ff98ddbcab7d97"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch+5.xml",
+      "sha256": "fc90d226cbd86c8b3bbd7eb4c6de740d8e21b13ea50e9a5406ed2438429edc94"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch-2.npz",
+      "sha256": "abbf2fcdfecd25b28aec28ce42746cfca9db1375aa3751233d73d98fada96528"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch-2.xml",
+      "sha256": "fc90d226cbd86c8b3bbd7eb4c6de740d8e21b13ea50e9a5406ed2438429edc94"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch-5.npz",
+      "sha256": "69f53b5dc8a1c097de192da14b84c128df4e40c2354c037dc997f0c7d982d88c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch-5.xml",
+      "sha256": "fc90d226cbd86c8b3bbd7eb4c6de740d8e21b13ea50e9a5406ed2438429edc94"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch+0.npz",
+      "sha256": "d64d2279bdec50b0d394666404284ca994e8d46e8915279c15dab7d98f77cc3f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch+0.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch+2.npz",
+      "sha256": "908f0ad49e391d18dcea5a2b2afe60301f6b1063898986b45481d5b22689c705"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch+2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch+5.npz",
+      "sha256": "8760da0118a58f4772042453e2082f376b575cd2119ed5b9e07193371e85e698"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch+5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch-2.npz",
+      "sha256": "553eb3a5d0d2fe1bac064d9a8a42782ef534e162a49dc1f3d28029306c4bf794"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch-2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch-5.npz",
+      "sha256": "56787e0f2ef2e0c7479d6959f8a7077938d6b7bdccf0b5dadd71317d54457b95"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch-5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch+0.npz",
+      "sha256": "aca0103e70852c55f524b7b4d0e4179d15722b9a113f81836c70ad71d0df4eff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch+0.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch+2.npz",
+      "sha256": "64eea37b83da79a3eacb1b159a19c603f8cbc07ab1f4ae81df86b5cf0ee30170"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch+2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch+5.npz",
+      "sha256": "bd661b2dc55b4879222f4066359c0e20ebca3685b2bc38b9eec030e31ba3dac1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch+5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch-2.npz",
+      "sha256": "9dde18d7b6fe9f99c4978639db23cd75082c795c100f2d8cc25529eb69158428"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch-2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch-5.npz",
+      "sha256": "a246067f18b835647a545f8fc1bf6a9a3e0d13a1f107f039b15173cc99986105"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch-5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch+0.npz",
+      "sha256": "808d5331196c146cca5d25e95cc6f0f3b8a92bc63024fdfa2d77ea567892d52f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch+0.xml",
+      "sha256": "6e2c1b8a3b566f4153efef45da79d61d018d0ede428e6d2ca9609345f04af861"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch+2.npz",
+      "sha256": "90d2686a99461e7b9581c8e6c3745ba5d4a2c414ad76ec722405b885261102c0"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch+2.xml",
+      "sha256": "6e2c1b8a3b566f4153efef45da79d61d018d0ede428e6d2ca9609345f04af861"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch+5.npz",
+      "sha256": "1a90c2b90959c5dfe9f34b90bd61d3d36ec96476f4985318d56d09963524024d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch+5.xml",
+      "sha256": "6e2c1b8a3b566f4153efef45da79d61d018d0ede428e6d2ca9609345f04af861"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch-2.npz",
+      "sha256": "dbe1563b90806676678cce08d13c4b54e04c0e60926c8a4fd2de6b1f0e34418f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch-2.xml",
+      "sha256": "6e2c1b8a3b566f4153efef45da79d61d018d0ede428e6d2ca9609345f04af861"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch-5.npz",
+      "sha256": "35f21e390578055257b43e26dd1856a75f2ae95d9960d08df8f5566e245fdd14"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch-5.xml",
+      "sha256": "6e2c1b8a3b566f4153efef45da79d61d018d0ede428e6d2ca9609345f04af861"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/parameters_input.json",
+      "sha256": "6a2a6fd96393fda72b6285f2b78aa88e0460d017442a2ae765680fa5878e3618"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch+0.npz",
+      "sha256": "e3826fee1e3c8d65e70386d976fd3d2011745366d3d6cf49200ea66cb6e8b139"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch+0.xml",
+      "sha256": "cca098748a470f9fc27810cd57c32ba45d97d61be94a6852f9cbf99c93e29db5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch+2.npz",
+      "sha256": "3c32b330c102137569a16e64192f43958e99c57fe65b5161a06bd4e5b253f14c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch+2.xml",
+      "sha256": "cca098748a470f9fc27810cd57c32ba45d97d61be94a6852f9cbf99c93e29db5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch+5.npz",
+      "sha256": "84a320f831d4b433f0d6815a699d5fbe0c158c44ab194be3b8578053d9969443"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch+5.xml",
+      "sha256": "cca098748a470f9fc27810cd57c32ba45d97d61be94a6852f9cbf99c93e29db5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch-2.npz",
+      "sha256": "98a12b59fd81a8c12b13e63d58d9d69f7b25fd272db15cc355cb8fe388ca81c3"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch-2.xml",
+      "sha256": "cca098748a470f9fc27810cd57c32ba45d97d61be94a6852f9cbf99c93e29db5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch-5.npz",
+      "sha256": "73c933bc4688e5dcb20fa20b4095c50f9e40b94f89c74e741938454a142eb386"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch-5.xml",
+      "sha256": "cca098748a470f9fc27810cd57c32ba45d97d61be94a6852f9cbf99c93e29db5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch+0.npz",
+      "sha256": "aca0103e70852c55f524b7b4d0e4179d15722b9a113f81836c70ad71d0df4eff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch+0.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch+2.npz",
+      "sha256": "64eea37b83da79a3eacb1b159a19c603f8cbc07ab1f4ae81df86b5cf0ee30170"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch+2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch+5.npz",
+      "sha256": "bd661b2dc55b4879222f4066359c0e20ebca3685b2bc38b9eec030e31ba3dac1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch+5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch-2.npz",
+      "sha256": "9dde18d7b6fe9f99c4978639db23cd75082c795c100f2d8cc25529eb69158428"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch-2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch-5.npz",
+      "sha256": "a246067f18b835647a545f8fc1bf6a9a3e0d13a1f107f039b15173cc99986105"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch-5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch+0.npz",
+      "sha256": "185b42ae3a9ee770606b1833b921b93ec6259dfd228e533ef6e005839ffdd233"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch+0.xml",
+      "sha256": "3b89daedfb79062a7ddab6122e782d0e9e371b2f47e9a9d78ecfcecceb24232e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch+2.npz",
+      "sha256": "9c8fbada81bb042f8c3e842bfd727807503e11b633748039986eed25d748afa6"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch+2.xml",
+      "sha256": "3b89daedfb79062a7ddab6122e782d0e9e371b2f47e9a9d78ecfcecceb24232e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch+5.npz",
+      "sha256": "485100baf6ada77aae682ac151ce9f46ad51556a09d5d83f72baf729ebbb8b5e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch+5.xml",
+      "sha256": "3b89daedfb79062a7ddab6122e782d0e9e371b2f47e9a9d78ecfcecceb24232e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch-2.npz",
+      "sha256": "0a152ee43f77cfd43afcb682b9124447759fd3c8242a6bac6ef60e96adcf7221"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch-2.xml",
+      "sha256": "3b89daedfb79062a7ddab6122e782d0e9e371b2f47e9a9d78ecfcecceb24232e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch-5.npz",
+      "sha256": "091d0d9d437b1afe145eeb970b1c176848f0ab6a2ef181e84603b5812e3d6f95"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch-5.xml",
+      "sha256": "3b89daedfb79062a7ddab6122e782d0e9e371b2f47e9a9d78ecfcecceb24232e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch+0.npz",
+      "sha256": "aca0103e70852c55f524b7b4d0e4179d15722b9a113f81836c70ad71d0df4eff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch+0.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch+2.npz",
+      "sha256": "64eea37b83da79a3eacb1b159a19c603f8cbc07ab1f4ae81df86b5cf0ee30170"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch+2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch+5.npz",
+      "sha256": "bd661b2dc55b4879222f4066359c0e20ebca3685b2bc38b9eec030e31ba3dac1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch+5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch-2.npz",
+      "sha256": "9dde18d7b6fe9f99c4978639db23cd75082c795c100f2d8cc25529eb69158428"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch-2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch-5.npz",
+      "sha256": "a246067f18b835647a545f8fc1bf6a9a3e0d13a1f107f039b15173cc99986105"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch-5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/preregistration_input.json",
+      "sha256": "720f6e974478058144dbfaf989021f8e4202265a02dcce6378be13ac05649cd2"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch+0.npz",
+      "sha256": "2b158b85667b95492c471592a09e90151cf291fb8fa926146654673a91866dee"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch+0.xml",
+      "sha256": "3cd9caba9f062d1430dcb58e96e2f8436b0deda8ef7456437709d3d5d1cb8369"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch+2.npz",
+      "sha256": "1fd44d9a5f6151a8aa2e70a75e98b30d67640b8fb3c50a64b76d64451201f276"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch+2.xml",
+      "sha256": "3cd9caba9f062d1430dcb58e96e2f8436b0deda8ef7456437709d3d5d1cb8369"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch+5.npz",
+      "sha256": "a129aeff713ca7110928c81633fd1a7485db2c8c7aa119d062cdd40fe81af39b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch+5.xml",
+      "sha256": "3cd9caba9f062d1430dcb58e96e2f8436b0deda8ef7456437709d3d5d1cb8369"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch-2.npz",
+      "sha256": "4bd1f8bcbee3276e03743aa148d7f0dc84e2d0f125e7dceaa86dd4f63a1b8535"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch-2.xml",
+      "sha256": "3cd9caba9f062d1430dcb58e96e2f8436b0deda8ef7456437709d3d5d1cb8369"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch-5.npz",
+      "sha256": "4357a08b8bb038081737edefed79cc46ea19598adf5dc8444fdd7c417a142eac"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch-5.xml",
+      "sha256": "3cd9caba9f062d1430dcb58e96e2f8436b0deda8ef7456437709d3d5d1cb8369"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch+0.npz",
+      "sha256": "7a4dbaec74d4b4222cbedee23feda2277e91ecafd611c498fedc1f9808cfd28e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch+0.xml",
+      "sha256": "2d722a7d06672ad718bcde38da381798b6c5c2cab75dd38d7097b344acc4b28a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch+2.npz",
+      "sha256": "3ac6d63d0badfa4090c642767b19476998117d5693bbca6e84ebf74a9e68a56d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch+2.xml",
+      "sha256": "2d722a7d06672ad718bcde38da381798b6c5c2cab75dd38d7097b344acc4b28a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch+5.npz",
+      "sha256": "c867ef8d0c1d859b140fdb5c02a8677edbf0714d69bcdd5a371b12f902d1fe24"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch+5.xml",
+      "sha256": "2d722a7d06672ad718bcde38da381798b6c5c2cab75dd38d7097b344acc4b28a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch-2.npz",
+      "sha256": "f108f5c9a9e54e20da434b6eabf2cae74dfdef60ed9a66630e1e3bab8d14d13d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch-2.xml",
+      "sha256": "2d722a7d06672ad718bcde38da381798b6c5c2cab75dd38d7097b344acc4b28a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch-5.npz",
+      "sha256": "2f9b05a7780fddf962a1add63bc0d3ed57bd645ef1485f953a629ff48893878d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch-5.xml",
+      "sha256": "2d722a7d06672ad718bcde38da381798b6c5c2cab75dd38d7097b344acc4b28a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/source_manifest.json",
+      "sha256": "7e7a97d1612ea77171c30990021a64585de7f76ec848ee098ed6a85c6a1fcfa5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/summary.json",
+      "sha256": "d4e93a3200b44e70fd44a02e8b10647e6c9d507df23b1dedef4cf24bb645e7cc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch+0.npz",
+      "sha256": "2662b0e06eecdd46e900a3d4132e72a0c20583ebd0e06be7eb9239ee62b129d8"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch+0.xml",
+      "sha256": "aabb809b28fdd5cd47467bb810774636ddbdf4c6ced620bc60cc765b4adb0a08"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch+2.npz",
+      "sha256": "2ab825be16d875b8f99761061f5d4bcc8bd735f48748635b9aebf1206123f9f9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch+2.xml",
+      "sha256": "aabb809b28fdd5cd47467bb810774636ddbdf4c6ced620bc60cc765b4adb0a08"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch+5.npz",
+      "sha256": "3fb8e3f92bd91500923801b4b874a8cb2394458cb447c063d74d1da0252198b8"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch+5.xml",
+      "sha256": "aabb809b28fdd5cd47467bb810774636ddbdf4c6ced620bc60cc765b4adb0a08"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch-2.npz",
+      "sha256": "bb73037e21153202f6db440f3de5e087bb8dfe6410a982564d4e190367be207a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch-2.xml",
+      "sha256": "aabb809b28fdd5cd47467bb810774636ddbdf4c6ced620bc60cc765b4adb0a08"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch-5.npz",
+      "sha256": "aff28ad8e3cea0abb97ce88be08afa307d574d4ab860c692ce5afc464b168dc7"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch-5.xml",
+      "sha256": "aabb809b28fdd5cd47467bb810774636ddbdf4c6ced620bc60cc765b4adb0a08"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch+0.npz",
+      "sha256": "b3972e3e18a63d727b8ff03b4d7a6bd73f9a6f43b812aab3422871881cc6e36b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch+0.xml",
+      "sha256": "bb022dd2b488ccf69b4ce7ba123fb86914c29b34d19a7cd36c7ec8b1f48f7507"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch+2.npz",
+      "sha256": "866a70998f9f25f33575832ba06c487d2edcc62f35c71c01d92162cde639c52b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch+2.xml",
+      "sha256": "bb022dd2b488ccf69b4ce7ba123fb86914c29b34d19a7cd36c7ec8b1f48f7507"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch+5.npz",
+      "sha256": "c8326afbc33ad7b0fcc56e28c4b7f6b5bc5d17b5ea60d9ad28d588f640e5f002"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch+5.xml",
+      "sha256": "bb022dd2b488ccf69b4ce7ba123fb86914c29b34d19a7cd36c7ec8b1f48f7507"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch-2.npz",
+      "sha256": "5214b9b175f36e550306826505ffe50c5151345a3388e7e6aa82904a89323213"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch-2.xml",
+      "sha256": "bb022dd2b488ccf69b4ce7ba123fb86914c29b34d19a7cd36c7ec8b1f48f7507"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch-5.npz",
+      "sha256": "4cab00ee061a485b05cfd2bee1eb535c65114257db585c02fe25865174bbf436"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch-5.xml",
+      "sha256": "bb022dd2b488ccf69b4ce7ba123fb86914c29b34d19a7cd36c7ec8b1f48f7507"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch+0.npz",
+      "sha256": "d19d597e71cbc784e82ee879bc162e393cb16511881d83f1e7e1b0c63ae34a2f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch+0.xml",
+      "sha256": "87b1274aa69128767d251612d4128d0092546cbc65f993bf49b0b6c6ec24f1cc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch+2.npz",
+      "sha256": "b8847a2eda5f43357c482855f1b4e38aa8eeac374a6904feddf18e3ebf2af0ac"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch+2.xml",
+      "sha256": "87b1274aa69128767d251612d4128d0092546cbc65f993bf49b0b6c6ec24f1cc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch+5.npz",
+      "sha256": "b43653c6659452ac7187841bbaa60798aaddc5e18d3fb96e1ea97e7ddd4cee34"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch+5.xml",
+      "sha256": "87b1274aa69128767d251612d4128d0092546cbc65f993bf49b0b6c6ec24f1cc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch-2.npz",
+      "sha256": "c2141eeff0909b8d4b1a2d389c42f8533dc3625a5f35b089bb79b6643883a077"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch-2.xml",
+      "sha256": "87b1274aa69128767d251612d4128d0092546cbc65f993bf49b0b6c6ec24f1cc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch-5.npz",
+      "sha256": "45fcb10f91501c98974f0be82c6484296f3989a942693a6d0667278ea6c8b0fe"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch-5.xml",
+      "sha256": "87b1274aa69128767d251612d4128d0092546cbc65f993bf49b0b6c6ec24f1cc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch+0.npz",
+      "sha256": "9a7373805d84653cdd5b38c9013c211d6f504e5f71c917fca58d1c5451360f59"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch+0.xml",
+      "sha256": "fbe59c2865d6876136f2ce9cf897b2b485cd561acfd746e3e8266bc0e8e9558e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch+2.npz",
+      "sha256": "886aaa167f7e0addf97f407ba609c887193c17f0f2202447a64f922b6c2dd96f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch+2.xml",
+      "sha256": "fbe59c2865d6876136f2ce9cf897b2b485cd561acfd746e3e8266bc0e8e9558e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch+5.npz",
+      "sha256": "fac4d685fcdfb9fe20e22e6ed9bf13ef7d07ae133110a1bd9002b56464e5e94c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch+5.xml",
+      "sha256": "fbe59c2865d6876136f2ce9cf897b2b485cd561acfd746e3e8266bc0e8e9558e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch-2.npz",
+      "sha256": "21ad268ef009fd8745bdcd9c592df16c81caad2b609ea8794b9556c6c1f6da6b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch-2.xml",
+      "sha256": "fbe59c2865d6876136f2ce9cf897b2b485cd561acfd746e3e8266bc0e8e9558e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch-5.npz",
+      "sha256": "03dbfb571299b23d647823a5600d17300257bb966d6d2ca030a57803c8384f29"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch-5.xml",
+      "sha256": "fbe59c2865d6876136f2ce9cf897b2b485cd561acfd746e3e8266bc0e8e9558e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch+0.npz",
+      "sha256": "10525ff0871e745e5131e6d6176af5930f1bcc830ae38ea697d3a01493232221"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch+0.xml",
+      "sha256": "7edb74a9122cf7c393e20ed0b79cd3be624c4c6508cf7aabe4e458d4e561001c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch+2.npz",
+      "sha256": "6e72a91cf405911d222f7650c03405d43f56a27a100e84b2d59658546448a728"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch+2.xml",
+      "sha256": "7edb74a9122cf7c393e20ed0b79cd3be624c4c6508cf7aabe4e458d4e561001c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch+5.npz",
+      "sha256": "1d7e9e47dc9f03eb33f1f96a69934fc0834f044f6f131400ba57ece2286ce8f2"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch+5.xml",
+      "sha256": "7edb74a9122cf7c393e20ed0b79cd3be624c4c6508cf7aabe4e458d4e561001c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch-2.npz",
+      "sha256": "56436938cd824d94fd41a4a7114f96d5e5ab425580004ecf0400a7c19759314e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch-2.xml",
+      "sha256": "7edb74a9122cf7c393e20ed0b79cd3be624c4c6508cf7aabe4e458d4e561001c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch-5.npz",
+      "sha256": "6b30574ae1066e6c26179dacb32d8b2d45b54161ac6eb4a21e0773e1709dfc5e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch-5.xml",
+      "sha256": "7edb74a9122cf7c393e20ed0b79cd3be624c4c6508cf7aabe4e458d4e561001c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch+0.npz",
+      "sha256": "88bbe89479793721b310f99ad43eab89255f29b3d877f3bd411155b1060f5d78"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch+0.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch+2.npz",
+      "sha256": "5c8735cc296794eefaf69f048df59522c3ed13b2ad351d9346f095124de86752"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch+2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch+5.npz",
+      "sha256": "8b2c23b2485718cdb2d94b23178dd313147895c70a19d235eaf9a326c3ca7b67"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch+5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch-2.npz",
+      "sha256": "f43b77b65622cec665987f4e78cada3af901ab8516779b474d1926b13d866cf3"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch-2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch-5.npz",
+      "sha256": "3fa95ce7d60482f566397dc1ebdc90dffcc9ac00db6863cfce01ba963eeb8e8f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch-5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch+0.npz",
+      "sha256": "0d5d7f76c6f2a1280f42f1a071cb8f1fd98ca27e7a15baf46d1fdfaca42f34f4"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch+0.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch+2.npz",
+      "sha256": "b8a26c0e6059a4eb8f03454fbb89f2d480f5ff6be63be7c5a579d506fcad245a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch+2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch+5.npz",
+      "sha256": "ac1a3ea62f1f534709aa6357102be9ab56c3816a4af64026b36016b1bea10c16"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch+5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch-2.npz",
+      "sha256": "0d77c4ab5cf136520aa5908b4a6102aa54138ee2794cf587062eb7d34cc8eae9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch-2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch-5.npz",
+      "sha256": "5256e669e8d92e75b02d2a8b45714a1167521ee20895d00a281ab676fc9fe3f5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch-5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch+0.npz",
+      "sha256": "39f06f5f4b1868f68b7011c1954b92e058a7a92a98f35c6a494409307360b92a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch+0.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch+2.npz",
+      "sha256": "ad995713011f5ce1d5caa651e840e409005332aa9c2269e35ec414a0bd2c1546"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch+2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch+5.npz",
+      "sha256": "42259c71a4f14caa1210e61a974b1384d688b47325ce798beb2b550418db6d35"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch+5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch-2.npz",
+      "sha256": "f6f7cbd20922109e5130c6e008d7450ba1380f62bacac5885a4a65eba0157d17"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch-2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch-5.npz",
+      "sha256": "128fb1aaa369bdc43526766997faa21c4b2363da797a64db5281538969b33968"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch-5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch+0.npz",
+      "sha256": "be19c6ba5674c7f61745e4dbce39e3df5cf8bab1296658608e77cf0d3e8e782b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch+0.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch+2.npz",
+      "sha256": "137a0c5142f7d3ebe7ce3436d9bde57393754e6fd6eafb131b2e29a0b7bd66a0"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch+2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch+5.npz",
+      "sha256": "62daf4040992a74542a52d7329793ff20f794aacc55a6646ef6228bf7811968f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch+5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch-2.npz",
+      "sha256": "336910cc99f8035ccf1ebd1120a29e4bf829ce5f5b8679f0cee9b8fa76eb32cb"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch-2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch-5.npz",
+      "sha256": "ca319e4d34925ccd8aae248e5cebeaabf3a8419a6c0bb5909fc4f375e8306d1d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch-5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hardware_control_r1.json",
+      "sha256": "463fae18fe1a6387d91fae64f3d141cf0c06124b515d9d6c405e6e816245129a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/historical_audit.json",
+      "sha256": "bd763c24ea0367506eccf8ec6ddcd5daa37f184d76b0ca3713be3049e62f67ca"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch+0.npz",
+      "sha256": "54818fdc54ae71b35ab4620058f213d60745bcb7695bc3e81f62d30fe67856d1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch+0.xml",
+      "sha256": "1cd4d5f7957be9a8943f1434dd7bcabafc60f80b14a50e19217d13f0734e0016"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch+2.npz",
+      "sha256": "10a66ca24a321ed40793d253299f48a01c05000e3003f27774a44eff36a41a8b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch+2.xml",
+      "sha256": "1cd4d5f7957be9a8943f1434dd7bcabafc60f80b14a50e19217d13f0734e0016"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch+5.npz",
+      "sha256": "54bf56e5797a914c622f8dbe3eb1106462357044ee90fe3cdcae9a553f3773b7"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch+5.xml",
+      "sha256": "1cd4d5f7957be9a8943f1434dd7bcabafc60f80b14a50e19217d13f0734e0016"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch-2.npz",
+      "sha256": "09bfbbd6137d7aa4a97ddc935d26fe2d764092c6cca21df8f2e65b0fdea3d4f4"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch-2.xml",
+      "sha256": "1cd4d5f7957be9a8943f1434dd7bcabafc60f80b14a50e19217d13f0734e0016"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch-5.npz",
+      "sha256": "c2ec298ad86de28084ad1c5d032f5ca3b0048f448224d151663ed2da5ae18259"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch-5.xml",
+      "sha256": "1cd4d5f7957be9a8943f1434dd7bcabafc60f80b14a50e19217d13f0734e0016"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch+0.npz",
+      "sha256": "fad85215b1e8d4c35facebe02d8b65eb4faadd9534ff0cdff93f6b2580866d71"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch+0.xml",
+      "sha256": "9c536419d6d87501c42beef424586c525bec48194ee120429fac0f6a7e51175f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch+2.npz",
+      "sha256": "2e67453336f1c59faf2a20681a32b510eb1b5957013f31b4969e4c7447ae0d3d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch+2.xml",
+      "sha256": "9c536419d6d87501c42beef424586c525bec48194ee120429fac0f6a7e51175f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch+5.npz",
+      "sha256": "263b7c956750fcac52995483327d3b0fd345029672dbf788c663e0a8ec4c6616"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch+5.xml",
+      "sha256": "9c536419d6d87501c42beef424586c525bec48194ee120429fac0f6a7e51175f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch-2.npz",
+      "sha256": "8c4f8c2859fd36ed787275f2bd51111b65dea90b2c3e7c89b42cfcc51d887eb0"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch-2.xml",
+      "sha256": "9c536419d6d87501c42beef424586c525bec48194ee120429fac0f6a7e51175f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch-5.npz",
+      "sha256": "62a97f51b491f3461f5d8a364010fceb4c3da786c3ea13461e32cfa92cba73e8"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch-5.xml",
+      "sha256": "9c536419d6d87501c42beef424586c525bec48194ee120429fac0f6a7e51175f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch+0.npz",
+      "sha256": "3c4c6e9a6cfc9c579b96ccd25b1c515f9b4a0ba53c86b9a93d5b764a025809a4"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch+0.xml",
+      "sha256": "d2776f34375bfc81e067bf1b644fa381ca51d336639cc2088467f308d8c848ff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch+2.npz",
+      "sha256": "49adae963f405d738d1ca75ae8f45aebb0b3158b2e62aee45521cac9841a7f38"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch+2.xml",
+      "sha256": "d2776f34375bfc81e067bf1b644fa381ca51d336639cc2088467f308d8c848ff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch+5.npz",
+      "sha256": "a8c800d6966467f8f940703d0a7311fb7674c5550617ab8d4df93bd69b9bf4f0"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch+5.xml",
+      "sha256": "d2776f34375bfc81e067bf1b644fa381ca51d336639cc2088467f308d8c848ff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch-2.npz",
+      "sha256": "1520269e16106754fc3758599d385b2ecf690c7369a767c9542d2452052cb78a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch-2.xml",
+      "sha256": "d2776f34375bfc81e067bf1b644fa381ca51d336639cc2088467f308d8c848ff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch-5.npz",
+      "sha256": "9c8eb45d95b2a283656289e86750ea26bd454099843b5ed3f46645d52e1c566b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch-5.xml",
+      "sha256": "d2776f34375bfc81e067bf1b644fa381ca51d336639cc2088467f308d8c848ff"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch+0.npz",
+      "sha256": "ca559bd88114a966450123019c2b4a4765e1df7d011c465001b226b080942e28"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch+0.xml",
+      "sha256": "ee27f0c5a53cc490b3b3a096dabd45875ef64927997a9a215654f20eafdf5ca9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch+2.npz",
+      "sha256": "94d3515add53ae959f47edb2ecbf3d7f0a9d24760870623acb571c5f5f13961e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch+2.xml",
+      "sha256": "ee27f0c5a53cc490b3b3a096dabd45875ef64927997a9a215654f20eafdf5ca9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch+5.npz",
+      "sha256": "12fa74a6940dbcdc1911a4ce4ef4d83f2711a9500723598d5444db89250b013b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch+5.xml",
+      "sha256": "ee27f0c5a53cc490b3b3a096dabd45875ef64927997a9a215654f20eafdf5ca9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch-2.npz",
+      "sha256": "fe12f31ffd3d70610babcd21268dbd740d03910c0950c8e9b87c07b4a6de05bb"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch-2.xml",
+      "sha256": "ee27f0c5a53cc490b3b3a096dabd45875ef64927997a9a215654f20eafdf5ca9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch-5.npz",
+      "sha256": "b2fe7814e821d93ea5dd5dcc8b6720b6ad3e5149919f2934b712185e7a1940b5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch-5.xml",
+      "sha256": "ee27f0c5a53cc490b3b3a096dabd45875ef64927997a9a215654f20eafdf5ca9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch+0.npz",
+      "sha256": "c4f2fdd4ebde6f8e2adf29254f565540b2262cb7d2a806e1673b9a56aa26dab6"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch+0.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch+2.npz",
+      "sha256": "375845d8439a01f0bdf9d83be910356e032f7a01fec00f546361682ba22d93f6"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch+2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch+5.npz",
+      "sha256": "f8e53f328d37b619c1dbe63ed06c7eb1df282358861fddde7774f4a990effd24"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch+5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch-2.npz",
+      "sha256": "6720f0ea338505b6656223606c45a5744574e699237c6d21e0868cd281699297"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch-2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch-5.npz",
+      "sha256": "c08e2bc85691048c93d3a52caad394a355b7828ea26ae4465865d1dafb2d6484"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch-5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch+0.npz",
+      "sha256": "d5e8ee7f038a0f89d1b3430dd549c5caf76fab99af45d70b9570e90f88f91f3a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch+0.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch+2.npz",
+      "sha256": "da1866f490311ed6ea627b695dd4e423839bb365e70f61a67fed69b054df485c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch+2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch+5.npz",
+      "sha256": "8be08e5bb82d39be04a79dd30791c6236460363bdc040bb2512f7ddce876435b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch+5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch-2.npz",
+      "sha256": "8490b83903768d6dd8f99889443b03922039837614d8707e87ece09d8bdaf72c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch-2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch-5.npz",
+      "sha256": "20fe3289ec8cae6eecf506fe52bfce242a5ac8427af07c718ad046951dfe7ab5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch-5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch+0.npz",
+      "sha256": "841efd53e88faf86ed3e305d8b5c51a4082a25c86f7930553725ea84d94e5758"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch+0.xml",
+      "sha256": "ae484797174c0b35605a3ba3d37c8994023a1200995edfdaec9b395c97ac63e1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch+2.npz",
+      "sha256": "52cd90b4303f73a226aaed8e965274a1f8d651129f55eb2913d07873c2faf885"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch+2.xml",
+      "sha256": "ae484797174c0b35605a3ba3d37c8994023a1200995edfdaec9b395c97ac63e1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch+5.npz",
+      "sha256": "867ef394f0073cc8fdd3a8d0cb4c56926907e3dcdc888a692b44fbf244b63884"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch+5.xml",
+      "sha256": "ae484797174c0b35605a3ba3d37c8994023a1200995edfdaec9b395c97ac63e1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch-2.npz",
+      "sha256": "5d7e6171f35972c34312ed3888c90a8fec3cc43e55bb7e58dcfbb8a236f85dab"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch-2.xml",
+      "sha256": "ae484797174c0b35605a3ba3d37c8994023a1200995edfdaec9b395c97ac63e1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch-5.npz",
+      "sha256": "f9054fdffde056588add262b1f6f713d04e6205a8f472fd71220104067bbea80"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch-5.xml",
+      "sha256": "ae484797174c0b35605a3ba3d37c8994023a1200995edfdaec9b395c97ac63e1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch+0.npz",
+      "sha256": "e83fc498536de6263b7c912386d2cc8cd04e243873ffcbed39ec439fe16d692f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch+0.xml",
+      "sha256": "fc90d226cbd86c8b3bbd7eb4c6de740d8e21b13ea50e9a5406ed2438429edc94"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch+2.npz",
+      "sha256": "b298f93d96d08bac84fa5c8107bce868af6ea9c243f2ba12e1dbbd05cf26df42"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch+2.xml",
+      "sha256": "fc90d226cbd86c8b3bbd7eb4c6de740d8e21b13ea50e9a5406ed2438429edc94"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch+5.npz",
+      "sha256": "0571f4ef0ad33a99fa7e6ad679f469fbf11e8e87c9ed4cebf55a0caa0b32e5f9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch+5.xml",
+      "sha256": "fc90d226cbd86c8b3bbd7eb4c6de740d8e21b13ea50e9a5406ed2438429edc94"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch-2.npz",
+      "sha256": "ccffc05a863eda38d30c55f7415f386a39f744f7302a66d428d300cc27be558b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch-2.xml",
+      "sha256": "fc90d226cbd86c8b3bbd7eb4c6de740d8e21b13ea50e9a5406ed2438429edc94"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch-5.npz",
+      "sha256": "cc891646667748d0a85f5484d4fee67db91be6dca54f518247ebb4fa565d8a96"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch-5.xml",
+      "sha256": "fc90d226cbd86c8b3bbd7eb4c6de740d8e21b13ea50e9a5406ed2438429edc94"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch+0.npz",
+      "sha256": "39f06f5f4b1868f68b7011c1954b92e058a7a92a98f35c6a494409307360b92a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch+0.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch+2.npz",
+      "sha256": "ad995713011f5ce1d5caa651e840e409005332aa9c2269e35ec414a0bd2c1546"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch+2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch+5.npz",
+      "sha256": "7b8cd975966643169c6b911ec68868631804fe779d20d73606821d0804179baa"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch+5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch-2.npz",
+      "sha256": "5246b2d5d85db73f918ff4a3347a35558603b10743d3090b00cae30cc9e1b27a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch-2.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch-5.npz",
+      "sha256": "e9f6ceaa81b4e0303eb37bf7684781b8f254026c22af67d6d40f5d064a5f7200"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch-5.xml",
+      "sha256": "f63a4ab840f5beb8ccfbf27ff75d1ccc29f6d47df166ba7bdb7a017ec5670f1e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch+0.npz",
+      "sha256": "be19c6ba5674c7f61745e4dbce39e3df5cf8bab1296658608e77cf0d3e8e782b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch+0.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch+2.npz",
+      "sha256": "137a0c5142f7d3ebe7ce3436d9bde57393754e6fd6eafb131b2e29a0b7bd66a0"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch+2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch+5.npz",
+      "sha256": "e92ca967e2246d2c8972536c5192a9298ba2fde1b8e2bfe6305c75cf845d4fc0"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch+5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch-2.npz",
+      "sha256": "5947d2ec7459270c6709b13953bc75106c9bcc076049a08cc4cef0cc8b4dd96c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch-2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch-5.npz",
+      "sha256": "9e9d6e70507345b1ac1de33fc7532bcc55bb716bb34acc8303b6f6834fcf13e2"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch-5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch+0.npz",
+      "sha256": "f818c6e0bd8e5e95e2535866cbfd642daecdfcb4b131943d0788352138469823"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch+0.xml",
+      "sha256": "6e2c1b8a3b566f4153efef45da79d61d018d0ede428e6d2ca9609345f04af861"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch+2.npz",
+      "sha256": "be5dd62217593bf2d16838a53326c5e92dc9426041fdcbe3eee589ec9821385d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch+2.xml",
+      "sha256": "6e2c1b8a3b566f4153efef45da79d61d018d0ede428e6d2ca9609345f04af861"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch+5.npz",
+      "sha256": "ebc20bcf9a58eb2f9590f43a6e32d0cfe1aa38fa88bfeb9ca1e61f6d9fca4469"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch+5.xml",
+      "sha256": "6e2c1b8a3b566f4153efef45da79d61d018d0ede428e6d2ca9609345f04af861"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch-2.npz",
+      "sha256": "e3aa83eb6ad41c022ba231d1d23bd405c60a5bc9aa6724d2a11bdb1ecf81e858"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch-2.xml",
+      "sha256": "6e2c1b8a3b566f4153efef45da79d61d018d0ede428e6d2ca9609345f04af861"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch-5.npz",
+      "sha256": "05bc863c1253b0b62eae37b5cd5624699b7ad0c81797c012813b46e3d676bd03"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch-5.xml",
+      "sha256": "6e2c1b8a3b566f4153efef45da79d61d018d0ede428e6d2ca9609345f04af861"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/parameters_input.json",
+      "sha256": "6a2a6fd96393fda72b6285f2b78aa88e0460d017442a2ae765680fa5878e3618"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch+0.npz",
+      "sha256": "83b86917506a6ddbb607308e50675d8f48faf6ae78bd31e4c4d9f0ae352bb2e7"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch+0.xml",
+      "sha256": "cca098748a470f9fc27810cd57c32ba45d97d61be94a6852f9cbf99c93e29db5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch+2.npz",
+      "sha256": "b4c7325600d22ba8899a38706538dcd00208501149fcf306142d04688390ed5f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch+2.xml",
+      "sha256": "cca098748a470f9fc27810cd57c32ba45d97d61be94a6852f9cbf99c93e29db5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch+5.npz",
+      "sha256": "3b905ee20f079a7b82fcb405372b6ac10c1de06465c587b46c1602c8b23e1962"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch+5.xml",
+      "sha256": "cca098748a470f9fc27810cd57c32ba45d97d61be94a6852f9cbf99c93e29db5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch-2.npz",
+      "sha256": "e911fd93af38631366ea4e81073e8f4e3ab34c28454f23c132f17dd00e5f90a3"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch-2.xml",
+      "sha256": "cca098748a470f9fc27810cd57c32ba45d97d61be94a6852f9cbf99c93e29db5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch-5.npz",
+      "sha256": "783ce111a741055333242d5ccf6d49802fa3e941aa421ea453105fc7eba7cb0a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch-5.xml",
+      "sha256": "cca098748a470f9fc27810cd57c32ba45d97d61be94a6852f9cbf99c93e29db5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch+0.npz",
+      "sha256": "be19c6ba5674c7f61745e4dbce39e3df5cf8bab1296658608e77cf0d3e8e782b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch+0.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch+2.npz",
+      "sha256": "137a0c5142f7d3ebe7ce3436d9bde57393754e6fd6eafb131b2e29a0b7bd66a0"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch+2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch+5.npz",
+      "sha256": "e92ca967e2246d2c8972536c5192a9298ba2fde1b8e2bfe6305c75cf845d4fc0"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch+5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch-2.npz",
+      "sha256": "5947d2ec7459270c6709b13953bc75106c9bcc076049a08cc4cef0cc8b4dd96c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch-2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch-5.npz",
+      "sha256": "9e9d6e70507345b1ac1de33fc7532bcc55bb716bb34acc8303b6f6834fcf13e2"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch-5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch+0.npz",
+      "sha256": "7a30f6961ba2ffa705a7b6561153343ed640dda44b522190d4f9999af9bc3325"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch+0.xml",
+      "sha256": "3b89daedfb79062a7ddab6122e782d0e9e371b2f47e9a9d78ecfcecceb24232e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch+2.npz",
+      "sha256": "ebc857a67eedf20bf57dcf6f37d7787489d52772c50206accfdcae4742b985d1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch+2.xml",
+      "sha256": "3b89daedfb79062a7ddab6122e782d0e9e371b2f47e9a9d78ecfcecceb24232e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch+5.npz",
+      "sha256": "afed36fde36119a640f3e0d9999beabc1bfb420e747ca8c1ad7fca742be8796b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch+5.xml",
+      "sha256": "3b89daedfb79062a7ddab6122e782d0e9e371b2f47e9a9d78ecfcecceb24232e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch-2.npz",
+      "sha256": "c2984adb17ae22fb0da0ebd90d8d6814a6cb0ae0b0ea0aa28fad940e004f4926"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch-2.xml",
+      "sha256": "3b89daedfb79062a7ddab6122e782d0e9e371b2f47e9a9d78ecfcecceb24232e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch-5.npz",
+      "sha256": "fc7971c585a51e74e55726b5bce21c62409a27d88c408a9a1490db8f86cc3bb4"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch-5.xml",
+      "sha256": "3b89daedfb79062a7ddab6122e782d0e9e371b2f47e9a9d78ecfcecceb24232e"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch+0.npz",
+      "sha256": "be19c6ba5674c7f61745e4dbce39e3df5cf8bab1296658608e77cf0d3e8e782b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch+0.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch+2.npz",
+      "sha256": "137a0c5142f7d3ebe7ce3436d9bde57393754e6fd6eafb131b2e29a0b7bd66a0"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch+2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch+5.npz",
+      "sha256": "e92ca967e2246d2c8972536c5192a9298ba2fde1b8e2bfe6305c75cf845d4fc0"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch+5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch-2.npz",
+      "sha256": "5947d2ec7459270c6709b13953bc75106c9bcc076049a08cc4cef0cc8b4dd96c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch-2.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch-5.npz",
+      "sha256": "9e9d6e70507345b1ac1de33fc7532bcc55bb716bb34acc8303b6f6834fcf13e2"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch-5.xml",
+      "sha256": "8edde992de9d3c12dd6990b5247dd6c4d1a2a1d961f0fce86f3cd6ecbab32b51"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/preregistration_input.json",
+      "sha256": "ac400bd96386d51e0846175dac14d178fd531ba28018e4243d31b2b1dc9d67c5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch+0.npz",
+      "sha256": "5c94c6c01882d017eb251251dd79928edbe9fe849bb5c108edf7e700fffab2fa"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch+0.xml",
+      "sha256": "3cd9caba9f062d1430dcb58e96e2f8436b0deda8ef7456437709d3d5d1cb8369"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch+2.npz",
+      "sha256": "47cea7d7969b0d37f223d07c8384b9efeae945657a2fea651e6679bed8d7b8bb"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch+2.xml",
+      "sha256": "3cd9caba9f062d1430dcb58e96e2f8436b0deda8ef7456437709d3d5d1cb8369"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch+5.npz",
+      "sha256": "884af5f919733b1b0e7c63a6a979d592f87711d3d0869fbf7a2c89ba99339374"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch+5.xml",
+      "sha256": "3cd9caba9f062d1430dcb58e96e2f8436b0deda8ef7456437709d3d5d1cb8369"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch-2.npz",
+      "sha256": "7ddc798310759143d6d4771de9a1f10bbf8b3e026d59b5aa4013b7d91a10ab5d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch-2.xml",
+      "sha256": "3cd9caba9f062d1430dcb58e96e2f8436b0deda8ef7456437709d3d5d1cb8369"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch-5.npz",
+      "sha256": "64de1c59d0249dfc9891e0934e1c634894ec2ec20f4d787ecf1e03b6c29d86a0"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch-5.xml",
+      "sha256": "3cd9caba9f062d1430dcb58e96e2f8436b0deda8ef7456437709d3d5d1cb8369"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch+0.npz",
+      "sha256": "b85f109527b68064a8041f59ab4093e8535155949511ecffe74b7765a6ce9bc5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch+0.xml",
+      "sha256": "2d722a7d06672ad718bcde38da381798b6c5c2cab75dd38d7097b344acc4b28a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch+2.npz",
+      "sha256": "d2784176e8c3f2fdf474c7098103f7b31c5c32962874c2bb85814b1e0941f91c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch+2.xml",
+      "sha256": "2d722a7d06672ad718bcde38da381798b6c5c2cab75dd38d7097b344acc4b28a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch+5.npz",
+      "sha256": "7334579f50840c1d7fcb91bc762bc5e2e46f4aec4f78266e9f4b21e2a529fd68"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch+5.xml",
+      "sha256": "2d722a7d06672ad718bcde38da381798b6c5c2cab75dd38d7097b344acc4b28a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch-2.npz",
+      "sha256": "7699be8d1c1ae5dc245766013cfa25f1d19aa88b354f4cd3e3d88069a42c9bed"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch-2.xml",
+      "sha256": "2d722a7d06672ad718bcde38da381798b6c5c2cab75dd38d7097b344acc4b28a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch-5.npz",
+      "sha256": "29078a089e340759b132867f58ad679b4f2f66125826347c57d70d10049735e9"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch-5.xml",
+      "sha256": "2d722a7d06672ad718bcde38da381798b6c5c2cab75dd38d7097b344acc4b28a"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/source_manifest.json",
+      "sha256": "8d98b6aca507c9581fc7e2268416069e80ddb92509995bedbe6fd80fbfe1f00f"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/summary.json",
+      "sha256": "723f687dd23c0d962d3e3de16e849f453bdbac9350d74e5429690fe2f939caf4"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/evidence_integrity.json",
+      "sha256": "0582eb5803955ae150ecac621d37dd6ffc6ffad6004257bddab220b647f763a7"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/finite_correction_registration.json",
+      "sha256": "bfeb587d04bad89b4cf851480730db2843dc43192ed9191194407a418732e218"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/preregistration.json",
+      "sha256": "ac400bd96386d51e0846175dac14d178fd531ba28018e4243d31b2b1dc9d67c5"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/verification/posthoc_equilibria.json",
+      "sha256": "e132302c57e0ebaf81651e289a64508b556bbd94fed43b37f5870016033a7cd1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/verification/verification.json",
+      "sha256": "c50dfde881e98e1c24bcd34a41df1fcffc2afc428fd516f26be6084506c167dc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/BOM_delta.csv",
+      "sha256": "b681d5e01fa77ddef9c98e7ada1010f095593a154b162437996d1063a01e12b8"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/artifact_release_manifest.json",
+      "sha256": "17eb0fff2caac66651ae245aa99a9f5806bee45575df7d7947d6b5e91f29ae25"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/artifact_sha256.json",
+      "sha256": "3b3fb10b51e2c5720cd5becbf17c827d3cc887d62a5107c41e770d01e898fa72"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/braking_energy.json",
+      "sha256": "2ce1d3568cdd721581830da67fb0c86c767b8c6f677adfee4a34896b0180ca4c"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/candidate_parameters.json",
+      "sha256": "ea0544722a6b77e493cdb1ac6627468026e241f8b28b36a6c73984a8c6215e34"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/connection_design.json",
+      "sha256": "c1e86d1d3639b2e6b895460ba616ceb51dda4611f8c8a5868974e410000ccbf3"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/connector_cavity_terminal_crimp.csv",
+      "sha256": "d8b6b5d163dd70f1fadd24ce4f7c202110300110de942741f7d295b5904c463d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/net_connections.csv",
+      "sha256": "592c8a090ad9cbc2af23612d093ba605b2f33d9ccb64317d05baabe8c0db73c4"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/power_connector_schedule.csv",
+      "sha256": "38a8716bc878dc4e7c48dcdf6df85d52f7a8656756d926d057aee17f7a78b1d1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/safety_truth_table.csv",
+      "sha256": "600d6bbf4123b06a831560f9449aecc34b8bb983f8bcf513a0ac94f75c5f2d43"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/source_manifest.json",
+      "sha256": "51cd0337662315d18ac8fb1826c76b72d65ba2a5562c3475b4f2d79d445dc596"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/verification.json",
+      "sha256": "b9e87eae4deeecbf418f9de92bb01d159ae71be5fbfd4e5bb47eb445317b098d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/BOM_delta.csv",
+      "sha256": "e7e6e323b09f1846a93e6ef0012d2ec7c4bfd76e729416c592fab9fbdb7087e1"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/base_DRAFT.dxf",
+      "sha256": "7515be8e2b09ce0ee9ebe70cf175c6f5b2db906bc426068fd773974deb4c90fc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/base_DRAFT.step",
+      "sha256": "6f264efc524c8cf09a0e94229b9fa48410a5929fb898a3621300fa525ca1641b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/cad_validation.json",
+      "sha256": "ba53012c05f1b616ddd8fee2a58673bb72b9b59fed27573831c9cd4b4adac012"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/design_parameters.json",
+      "sha256": "131417fd811c1b635e04d9ec65da84ff995244f8117c099f0c56bf9703e40f86"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/electronics_DRAFT.dxf",
+      "sha256": "ec9904a1a04f96ec00a4ceefbe004f76bfd96bcc3742af80aead1ce872e43c4d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/electronics_DRAFT.step",
+      "sha256": "b7a4d16ac90ff0ae9c04202b0feb2fbe903f4e4015a403dc4daa9b89d1c41b2b"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/hole_table.csv",
+      "sha256": "79565cfdef0ae2ec9b31d8911d01a1a30c15d489470dd13a9e25d427e00ba0de"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/load_calculations.json",
+      "sha256": "17a951654afac13c907a04109f742caea3f34e97f6fa7a8b471bb226d29536e0"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/plate_assembly_DRAFT.step",
+      "sha256": "1c981011221948342451fef8721a9bb1b8019ed73d40e2d40f4a3afa2ea93cfc"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/power_DRAFT.dxf",
+      "sha256": "23b4b9623efa3141a23dea46b9c135eb9eea68e6c29a467b7d3bffe503238f02"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/power_DRAFT.step",
+      "sha256": "811f7b88729f30a546db365992cfb467242a2298db302bc07feb59a7865792cf"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/release_manifest.json",
+      "sha256": "fcefd02e5c196cf0613f5752b1983df01008273396cab7b06905b1f7f1002b21"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/sources.json",
+      "sha256": "d0b1adfb58b2aa416cc13c53b275a20af4089863da2f973d099494683cc3f9e0"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/tray_DRAFT.dxf",
+      "sha256": "f0bf02be796422e0dccb0aee53dfa0183a4a084e152926e00da0bec62c91bd21"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/tray_DRAFT.step",
+      "sha256": "ab41ac379d7cf5b358163195b311852f0c467c5970d98b1285e4c4ccc9f0a5a8"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/unknown_interfaces.csv",
+      "sha256": "d5bf1374ac332412d4e81ba3a53ea93a351ca1c319317002e934c51ce3ecd932"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,64 @@
+{
+  "project": "Human-Aware Navigation — Observable Encounter V1",
+  "registered_utc": "2026-10-28T05:05:49.677486+00:00",
+  "scope": "headless host MuJoCo and installed ROS software; no hardware certification",
+  "input_sha256": {
+    "models/minisegway/social_navigation/config/acceptance.json": "c6a5a49ee7fdd1ae9b580a2c7a9977db9ff1543aa8a6c483b6113ed85afd6bd9",
+    "models/minisegway/spatial_runtime_integrity/config/rgbd_qualification.json": "f7236e0293ba8210f3b7a0dd3bce16c87d41f7740e08b35f25af0cb8ab3403e4",
+    "ros2_ws/src/companionbot_bringup/config/social_motion_qualification.json": "ebdac9e08177fa3e4dc9c227677f9cbdc4afbe94fc323da220a0a8536a1e1e89",
+    "ros2_ws/src/companionbot_bringup/config/nav2.yaml": "218164dd677666e581309dabb54d52e4c8d433ae86527d24b99d910a57f0544c",
+    "models/minisegway/rgbd_foundation/config/rgbd_runtime.json": "97c98eba784ed5155ff960b8abd3b685a75ddb07de6e4d6a5049cc1721dbc522",
+    "yolo26n.pt": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef"
+  },
+  "canonical_acceptance": "models/minisegway/social_navigation/config/acceptance.json",
+  "canonical_geometry_quality": "models/minisegway/spatial_runtime_integrity/config/rgbd_qualification.json",
+  "work_packages": {
+    "WP1": {
+      "input": "original Bookstore/actor/animation/camera; historical 12run source",
+      "registration": "encounters.json fixed development/heldout six classes before campaign",
+      "decision": "report per-person actual visible pixels, occlusion class and sampled time denominator; preserve scenes failing collision or visibility; no post-result route tuning",
+      "stop": "one fixed campaign, plus finite historical visibility reconstruction; no dataset expansion"
+    },
+    "WP2": {
+      "input": "same RGB/depth/K and separate exact-source independent skin labels",
+      "registration": "geometry candidate config owned by RGB-D work package before evaluation",
+      "policies": [
+        "A production ROI",
+        "B preregistered narrow ROI",
+        "C one depth-connected foreground candidate"
+      ],
+      "decision": "independent geometry + negative rejection + full online continuity required for promotion",
+      "stop": "failed candidate remains research only; no further algorithms/parameter search"
+    },
+    "WP3": {
+      "input": "new fixed visible scenes with original online detector/native gate/TF/Costmaps",
+      "modes_hz": [
+        8,
+        15
+      ],
+      "resolution": "640x480; at most one D435 supported reduced mode if 15Hz overload demonstrated",
+      "decision": "original 200ms source/host TTL and >=95% per-visible-person actual fresh costmap cycles; report all queues/gaps/resources",
+      "stop": "no TTL/time modification, retained stale positions or prediction; failure retains NO-GO"
+    },
+    "WP4": {
+      "input": "installed Jazzy Nav2, original SocialLayer and typed observations in non-motion fixture",
+      "decision": "actual planner-read source deadline, cache clear and conditional replan/Action semantics; update-time freshness insufficient",
+      "stop": "native interface counterexample establishes NO-GO; no planner/controller/framework rewrite or bypass layer"
+    },
+    "WP5": {
+      "enabled": false,
+      "condition": "all WP2/3/4 and original safety/authority/braking gates measured PASS before enabling",
+      "modes": [
+        "BASELINE",
+        "SHADOW",
+        "SOCIAL"
+      ],
+      "seed": 42,
+      "replications": 3,
+      "decision": "canonical unchanged physical safety/social-value limits and independent physical trajectories",
+      "stop": "any missing prerequisite prevents SOCIAL motion"
+    }
+  },
+  "historical_fault_policy": "capture new producer/DDS/reader evidence if reproduced; finite diagnosis only, historical A/B not open-ended targets",
+  "production_social_motion_qualified": false
+}

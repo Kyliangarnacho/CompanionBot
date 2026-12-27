@@ -1,0 +1,153 @@
+{
+  "access_date": "2026-11-01",
+  "third_party_source_or_CAD_copied_into_repository": false,
+  "licensing": "Manufacturer documentation copyright retained by publishers; links only. ST/HAL per existing upstream.lock notices, read from ignored cache. Own calculations and symbols only in this directory.",
+  "web_documents": [
+    {
+      "id": "drv8874",
+      "url": "https://www.ti.com/lit/ds/symlink/drv8874.pdf",
+      "revision": "SLVSF66A December2019",
+      "read_sections": "6.5,7.3.2,7.3.3,IMODE table6,current timing and application; mature hardware implementation"
+    },
+    {
+      "id": "pololu4035",
+      "url": "https://www.pololu.com/product/4035",
+      "revision": "access2026-11-01",
+      "read_sections": "PH/EN,carrier current/thermal,pin table,0J1862 schematic"
+    },
+    {
+      "id": "pololu_schematic",
+      "url": "https://www.pololu.com/file/0J1862/drv887x-single-brushed-dc-motor-driver-carrier-schematic.pdf",
+      "revision": "copyright2021",
+      "read_sections": "R2/R3/R4/PMODE/VREF/reverseFET"
+    },
+    {
+      "id": "g2",
+      "url": "https://www.pololu.com/product/2992",
+      "revision": "md31c current documentation",
+      "read_sections": "SLP default,CS,chop low accuracy,Hbridge truth,thermal fault boundary"
+    },
+    {
+      "id": "drv8876",
+      "url": "https://www.ti.com/lit/ds/symlink/drv8876.pdf",
+      "revision": "SLVSDS7B",
+      "read_sections": "current regulation/control family;carrier4036 thermal"
+    },
+    {
+      "id": "ref33",
+      "url": "https://www.ti.com/lit/gpn/REF33",
+      "revision": "SBOS392I April2026",
+      "read_sections": "pin table5-1,6.5,application/decoupling"
+    },
+    {
+      "id": "u2",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g08.pdf",
+      "revision": "SCES198N December2015",
+      "read_sections": "DCT pin table,Ioff,VCC operating and leakage limits"
+    },
+    {
+      "id": "level_buffer",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc14a.pdf",
+      "revision": "SCAS285AC April2022",
+      "read_sections": "D pin table,VCC/input operating"
+    },
+    {
+      "id": "meanwell",
+      "url": "https://www.meanwell.com/Upload/PDF/SD-50/SD-50-SPEC.PDF",
+      "revision": "2024-11-22",
+      "read_sections": "SD50A5 electrical/OVP/ripple/drawing"
+    },
+    {
+      "id": "efuse",
+      "url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+      "revision": "SLVSFC9C May2026",
+      "read_sections": "variant table,pins6.5,UVLO/OVLO,RCB,current and layout"
+    },
+    {
+      "id": "efuse_reference",
+      "url": "https://www.ti.com/lit/ug/slvuc01/slvuc01.pdf",
+      "revision": "SLVUC01 September2020",
+      "read_sections": "Fig3-1 actualschematic,layout,BOM,transient diodes"
+    },
+    {
+      "id": "ltc4365",
+      "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/4365fa.pdf",
+      "revision": "RevB",
+      "read_sections": "reverse input back-to-back FET application;not adopted"
+    },
+    {
+      "id": "shunt",
+      "url": "https://www.pololu.com/product/3778",
+      "revision": "access2026-11-01",
+      "read_sections": "simplifiedschematic,resistor/thermal/pulse caveats"
+    },
+    {
+      "id": "battery",
+      "url": "https://www.bioennopower.com/products/12v-6ah-lifepo4-battery-pvc",
+      "revision": "access2026-11-01",
+      "read_sections": "current/envelope/PCM,no guaranteed regen envelope found"
+    },
+    {
+      "id": "pi5",
+      "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+      "revision": "access2026-11-01",
+      "read_sections": "power/USB+fan budget and PD behavior"
+    },
+    {
+      "id": "molex_receptacle",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43025/430250400_sd.pdf",
+      "revision": "430250000-SD A 2018-06-01",
+      "read_sections": "all sizes,terminal orientation,first circuit identifier"
+    },
+    {
+      "id": "molex_plug",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43020/430200601_sd.pdf?inline=",
+      "revision": "SDA43020 shared drawing approved2016-10-07",
+      "read_sections": "part table,43031 terminals,sectiontext;incomplete face extraction so HOld"
+    },
+    {
+      "id": "crimp",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationtoolingspecificationpdf/638/63819/ATS-638190000-001.pdf",
+      "revision": "ATS638190000 RevG2016-06-23",
+      "read_sections": "pp1-3 exactterminals wireOD strip crimp pull tooloperation"
+    },
+    {
+      "id": "powerpole",
+      "url": "https://www.andersonpower.com/content/dam/app/ecommerce/product-pdfs/DS-PP1545.pdf",
+      "revision": "access2026-11-01",
+      "read_sections": "standard housing red1327 black1327G6;1331contacts"
+    },
+    {
+      "id": "powerpole_tool",
+      "url": "https://www.andersonpower.com/content/dam/app/ecommerce/product-pdfs/CAT-PPMP.pdf",
+      "revision": "access2026-11-01",
+      "read_sections": "1331 12..16AWG tool1309G2/G8"
+    }
+  ],
+  "local_read_sources": [
+    {
+      "path": "firmware/upstream.lock.json",
+      "sha256": "ca0a4e167741631f5aec50aa1024732f1ed52f3dd6d047c99f3535516f4c4252"
+    },
+    {
+      "path": "firmware/imu.upstream.lock.json",
+      "sha256": "d5dfb24c4205af9449ba722fb4f6dc1867d9c454a5352dfd4bc0b4957de1b2c4"
+    },
+    {
+      "path": "firmware/boards/nucleo_g474re/board_math.c",
+      "sha256": "9f6837b9d046f7295be48f2ff557c983380072e0a349c093c71e4ee7dd5cd3c0"
+    },
+    {
+      "path": "ros2_ws/src/companionbot_control/native/src/mcu.c",
+      "sha256": "92837c3f45f2fb704056840628f0e1e61642194c03805d9b07167ab1a1313f96"
+    },
+    {
+      "path": ".venv/embedded/upstream/STM32CubeG4/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim.c",
+      "sha256": "149483742fdb2700253190fd8dbf1bfa5ce06dff5026d851a0c7cbb87ec49e3e"
+    },
+    {
+      "path": ".venv/embedded/upstream/STM32CubeG4/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c",
+      "sha256": "46d673a0f806f0148dbf873af0e02aeeba0c785c4a754dec4805d1640bb79679"
+    }
+  ]
+}

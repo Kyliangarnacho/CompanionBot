@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "generated_from": "models/minisegway/v1_hardware/hardware_parameters.json",
+  "source_sha256": "064b362027ea096c1bd8cbeebf9acc54bac624e5502db301d8a465e1a0859197",
+  "driver": {
+    "candidate_id": "drv8874-4035-ref3318-r1",
+    "selected_for_detailed_design_not_procurement_release": true,
+    "manufacturer": "Pololu/TI",
+    "sku": "4035 / DRV8874PWPR",
+    "supply_operating_v": [
+      4.5,
+      37
+    ],
+    "logic_v": 3.3,
+    "pwm_hz": 20000,
+    "carrier_continuous_room_open_air_a": 2.1,
+    "control_mode": "PH/EN: PMODE soldered locally to GND before nSLEEP rises",
+    "protection_mode": "IMODE Hi-Z: fixed-off-time chop; OCP latched; nFAULT excludes normal chopping",
+    "board_changes": [
+      "Remove R2 10k SLEEP-to-VREF",
+      "Remove R4 20k IMODE-to-GND; IMODE no harness wire",
+      "Replace R3 with verified 2490ohm 0.1%",
+      "Solder PMODE directly to local GND",
+      "Fit local REF3318 and 3.40k/10.0k 0.1% VREF divider",
+      "Fit local 1k SLEEP pulldown; 10k EN/PH pulldowns"
+    ],
+    "current_sense_offset_v": 0.0,
+    "current_sense_v_per_a": 1.1205,
+    "current_sense_semantics": "Low-side mirror magnitude; no signed torque or universal coverage; preserve sampling validity",
+    "vref_v_nominal": 1.3432835820895523,
+    "vref_total_design_tolerance_fraction": 0.01,
+    "current_mirror_spec_tolerance_1_to_2a_fraction": 0.06,
+    "r_ipropi_ohm": 2490.0,
+    "r_ipropi_tolerance_fraction": 0.001,
+    "hardware_trip_nominal_a": 1.1988251513516754,
+    "hardware_trip_static_min_a": 1.1185389137637445,
+    "hardware_trip_static_max_a": 1.2893887535037083,
+    "software_current_target_a_candidate": 1.1,
+    "static_bound_is_absolute_peak_bound": false,
+    "timing_typical_us_only": {
+      "blanking": 1.1,
+      "deglitch": 0.6,
+      "sense_delay": 1.6
+    },
+    "dynamic_peak_bound_a": null,
+    "dynamic_peak_boundary": "Motor inductance and max switching/current-regulation timing unavailable; measure overshoot before physical arm. No guarantee from typical delay.",
+    "continuously_safe_motor_current_rating": false,
+    "motor_current_basis": "1.375A is 25% stall general manufacturer recommendation, not certified winding thermal rating",
+    "production_default_changed": false,
+    "requires_hal_profile": "offset0/gain1.1205, PH/EN, current target1.1A, independent qualification; no default arm",
+    "release": "HOLD: complete assembled motor current/thermal and board modification qualification required"
+  },
+  "power": {
+    "converter": "MeanWell SD-50A-5 retained",
+    "converter_native_ovp_v": [
+      5.75,
+      6.75
+    ],
+    "protection_candidate": "TI TPS259470LRPWR, input5.03V, independent Pi branch5A; sensor branch separate",
+    "not_second_supply_topology": true,
+    "sense_resistors_tolerance_fraction": 0.001,
+    "ov_divider_top_bottom_ohm": [
+      32700,
+      10000
+    ],
+    "ov_trip_static_min_v": 5.04368090909091,
+    "ov_trip_static_max_v": 5.230216426426427,
+    "uv_divider_top_bottom_ohm": [
+      30900,
+      10000
+    ],
+    "uv_enable_nominal_v": 4.9079999999999995,
+    "uv_disable_nominal_v": 4.4581,
+    "r_on_max_ohm_over_temperature": 0.045,
+    "pi_branch_at5a_drop_v_max": 0.225,
+    "wire_connector_resistance_design_budget_ohm": 0.005,
+    "pi_end_voltage_at5_03v_5a_worst_resistance_v": 4.78,
+    "converter_ripple_spec_v_pp": 0.1,
+    "converter_setpoint_calibration_error_budget_v": 0.01,
+    "normal_input_peak_v": 5.09,
+    "normal_input_peak_below_min_ov_trip": false,
+    "protection_path_release": "HOLD: fails guaranteed no-nuisance-trip input window; steady voltage calculation alone does not qualify startup/inrush/UV transient. No automatic filter/threshold tuning.",
+    "usb_supply": "GPIO primary feed is candidate only; never parallel USB-C primary supply; downstream external5V may backfeed Pi through data USB unless VBUS path qualified",
+    "usb_pd_5a_source_negotiated": false,
+    "pi5_usb_default_without_pd_a": 0.6,
+    "pi5_usb_qualified_override_max_a": 1.6,
+    "usb_and_fan_shared": true,
+    "usb_fan_budget_a": {
+      "d435": 0.7,
+      "a1": 0.6,
+      "nucleo_vcp": 0.3,
+      "active_cooler": 0.2
+    },
+    "usb_fan_sum_a": 1.8,
+    "usb_fan_budget_within1_6a": false,
+    "usb_budget_boundary": "D4350.7A conservative envelope; A1 .6A and Nucleo .3A current budgets need startup measurement. Fan shares1.6A; existing1.6A USB sum leaves no fan margin.",
+    "total5v_budget_a_conservative": 6.8,
+    "total5v_budget_w": 34.68,
+    "total5v_basis": "Existing Pi allocation5A plus USB1.6A plus fan.2A is conservative and may double-count part of Pi board total. Must measure board vs ports separately; never claim arithmetic proves boot.",
+    "normal_measurements_before_pi": "Electronic load0→5A/USB enumeration simultaneous; Pi-end4.75..5.25V incl startup/dropout; OVP converter-fault injected into dummy load, reverse feed, fuse coordination, thermal envelope"
+  },
+  "production_default_unchanged": true
+}

@@ -1,5 +1,7 @@
 # Native Migration Audit
 
+2026-10-26 基线复核：下文“当前真实运行链”保留的是 **2026-10-23 迁移前审计快照**，不是现生产图。正式 navigation 的 `NavigationMotionAdapter` 只绑定 C++ `MotionAuthority`；`build_navigation_reference` 唯一构造 C++ `NavigationRuntime` / `TwoPathProducer`，后者调用共享 C99 `cb_mcu_safety` / `cb_mcu_step`。rclcpp ingress 与独立 C++ `spatial_state` 已为真实消费者。Python 权限/packet 对照仅在 `tests/oracles` 显式加载；mapping 保留有限预授权冻结实验，不构成第二个正式运动入口。现实现与验证边界见 [final_report](final_report.md) 和 [运行合同](../../../docs/RUNTIME_ARCHITECTURE.md)。本轮 RGB-D 观测不参与上述 motion authority。
+
 审计日期：2026-10-23；依据当前工作区，不以历史文件名判断实现是否有效。本审计先于本工程原生运行层实现建立，后续用真实构建、parity 与 profiling 补充决策。实体执行和 Pi/STM32 性能未经认证，`hardware_execution_ready=false`。
 
 ## 当前真实运行链

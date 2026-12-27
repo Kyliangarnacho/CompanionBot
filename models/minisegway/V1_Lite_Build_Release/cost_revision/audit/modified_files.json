@@ -1,0 +1,133 @@
+{
+  "scope": "only this cost revision; pre-existing dirty workspace is retained",
+  "source_files": [
+    {
+      "path": "CURRENT_STATE.md",
+      "sha256": "f6e0d65cdc9afe9de1153144b2159324380d2bc84390d5cecd8f3066c37cf69f"
+    },
+    {
+      "path": "README.md",
+      "sha256": "1d8c3d35f2a0ae596c8aa749130076e620f36bd67cb4a785a38732c51b48e323"
+    },
+    {
+      "path": "docs/HARDWARE_V1.md",
+      "sha256": "3f5c2675a884f828b89961e03163544cb15564d84035dd4868a9dfc4fbc93ac9"
+    },
+    {
+      "path": "firmware/CMakeLists.txt",
+      "sha256": "38e04df6cae433734ac46463e0610e4ed7372b3e888a97c8461ca059714bed0f"
+    },
+    {
+      "path": "firmware/app/app.c",
+      "sha256": "099d999c31a65068bd94fc33b21d9fc556ba428afc99e501614070494542fc15"
+    },
+    {
+      "path": "firmware/app/identity.c",
+      "sha256": "f2eacf94d8cb1ebb856c3a611385b53c8e2d7355b78755cd7677ecc4bab2e250"
+    },
+    {
+      "path": "firmware/app/local_operator.c",
+      "sha256": "bd086873b6319c8ee1ed719b20577ea7799547d6c38c23f84c69c9288ee8a9ee"
+    },
+    {
+      "path": "firmware/app/local_operator.h",
+      "sha256": "155b1304b55c91c3bca6099e6c7d8d63d87b07d5e72ca86546d8c356d6b80a8e"
+    },
+    {
+      "path": "firmware/boards/nucleo_g474re/Core/Inc/main.h",
+      "sha256": "d745df5115f12933e02f653dc4f721c425a3c2392971ff2efc2178c5ac112f79"
+    },
+    {
+      "path": "firmware/boards/nucleo_g474re/Core/Inc/stm32g4xx_hal_conf.h",
+      "sha256": "1ea0da1955c2d4b5efe6ce2743723ee9631d365f22ad473509d0a1164cf2f52d"
+    },
+    {
+      "path": "firmware/boards/nucleo_g474re/Core/Src/main.c",
+      "sha256": "d9ab97a9813d24a83ad3cf10e16580db323e660baae6363c21ddc89387750419"
+    },
+    {
+      "path": "firmware/boards/nucleo_g474re/Core/Src/stm32g4xx_hal_msp.c",
+      "sha256": "e1cdfbe5577674b60fd288aaa1f01513d32d5da4d790d61708054ebc3fea64ab"
+    },
+    {
+      "path": "firmware/boards/nucleo_g474re/board_io.c",
+      "sha256": "09f25e150edcc6121c232d881320298b62f6ffc020e6468c4d5e61ece8a38e40"
+    },
+    {
+      "path": "firmware/boards/nucleo_g474re/board_io.h",
+      "sha256": "326220cc06071862871656c839c7edea85fac6c55e7d382644817f9123378abb"
+    },
+    {
+      "path": "firmware/boards/nucleo_g474re/board_math.c",
+      "sha256": "ea9e0f116611f1532c7a034a3fc55ac64663962b216bb893febfc47cc339f688"
+    },
+    {
+      "path": "firmware/boards/nucleo_g474re/board_math.h",
+      "sha256": "7017fe3cda22990a61d992f9327e0132804b8771cba21593e989a3452323da5f"
+    },
+    {
+      "path": "firmware/boards/nucleo_g474re/board_profile.h",
+      "sha256": "7cbd74f3affcf9b2e4670bad4ba2143dc68b821dad6315d6bd729ea659be58fa"
+    },
+    {
+      "path": "firmware/boards/nucleo_g474re/companionbot_g474_lite.ioc",
+      "sha256": "832d7f1ade8698984da05a88234046e85ce561470d55ff0c46b076656d185a5d"
+    },
+    {
+      "path": "firmware/test/CMakeLists.txt",
+      "sha256": "7a9e9c57f5be5ce8ca743805b7fbe6f63889b90d04dd867927a611861fa97261"
+    },
+    {
+      "path": "firmware/test/lite_board_host_test.c",
+      "sha256": "3b7be663bc4334ab7a7a3de52f4e5fcb0e2505ac3e901c3d1a84559eaaa584c3"
+    },
+    {
+      "path": "firmware/test/local_app_host_test.c",
+      "sha256": "97f9945f7e2520f8dcafe675a29f0500fcc098a255e9fa99497f2aa9f7727564"
+    },
+    {
+      "path": "firmware/test/local_operator_test.c",
+      "sha256": "7907ddee4fe3bb26966aefb0cb7e8ec0140af337c84a3232989169767cf0de82"
+    },
+    {
+      "path": "ros2_ws/src/companionbot_bringup/companionbot_bringup/hardware_profile.py",
+      "sha256": "7576937c0c80ba203295854b3fad63d1007ca8ff309022b145a2c50689e74a08"
+    },
+    {
+      "path": "tests/test_hardware_profile.py",
+      "sha256": "45be2b17c23aea351496141a0d32c748950d1f701a9a6a05624be2fd147ec4a3"
+    },
+    {
+      "path": "tools/embedded/configure_hardware.py",
+      "sha256": "64afe52dc6169fd9b2c1e63da97734852e3453b4872b0252c3be00d7ef30e927"
+    },
+    {
+      "path": "tools/embedded/generate_board_projects.py",
+      "sha256": "064afdf03f430f08446e26aa8a74d4fe54a4aff4dc7509626f0dc13080b53abd"
+    },
+    {
+      "path": "tools/hardware/check_lite_cost_nominal.py",
+      "sha256": "d998806a5beaa6d7b8562692d0496d221c9d1de54d67aa51915fc6002c7cb49c"
+    },
+    {
+      "path": "tools/hardware/closure_dynamics.py",
+      "sha256": "3cee9aef622e8967814d7ec1581e20958c59e79279464a01925d05667064b551"
+    },
+    {
+      "path": "tools/hardware/commission.py",
+      "sha256": "eca091f7d63d018c2509df19f7d1a67d9c2272a37ea07d933e71edee028ad403"
+    },
+    {
+      "path": "tools/hardware/export_runtime_geometry.py",
+      "sha256": "a254b3a2822f856076ee71f7f93fec2c40888d6808eeba3ad17080b6ffc968b5"
+    }
+  ],
+  "release_artifacts": "cost_revision/audit/delivery_inventory.json",
+  "critical_functions": {
+    "board_io": "physicalIMU/TIM/ADC/faults -> SI/control-horizon validity and voltage/PWM model -> actualunknown/disable or acceptedcommand",
+    "local_operator": "physicalbuttonedges -> bounded original640B references and authenticlocalheartbeat -> sameSafetySTOP, noUARTtakeover",
+    "generate_lite": "canonical+singleK+explicitOwnercommissioning -> validatedindependentheader -> noarm/flash",
+    "load_profile": "specificLitehardware+realcalibration -> validate physicalgates without inventingFullspatialpub -> originalruntime",
+    "check_lite_cost_nominal": "fixedmassbudget/typicals -> oneZOH/DARE and one8sC99sensorizedcase -> retainedstrictsettlingFAIL,nohardwareclaim"
+  }
+}

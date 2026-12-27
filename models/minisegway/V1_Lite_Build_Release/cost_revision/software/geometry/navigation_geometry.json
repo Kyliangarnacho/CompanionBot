@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "source": "models/minisegway/V1_Lite_Build_Release/cost_revision/hardware_parameters.json",
+  "source_sha256": "6a5c9e42dfb9402f219ff37091b654277e1ec3ac780774985863ee3d5f6f1f77",
+  "method": "canonical component envelope corner bound; design budget, not measured",
+  "physical_radius_bound_m": 0.1540957494546816,
+  "geometric_margin_m": 0.02,
+  "robot_radius_m": 0.1740957494546816
+}

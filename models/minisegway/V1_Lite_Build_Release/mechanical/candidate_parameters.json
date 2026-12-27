@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "configuration_id": "v1-lite-candidate-mechanical-20261106",
+  "status": "CANDIDATE_UNQUOTED_NOT_MANUFACTURING_RELEASE",
+  "units": "SI",
+  "geometry": {
+    "wheel_radius_m": 0.045,
+    "wheel_width_m": 0.015,
+    "track_width_m": 0.354,
+    "base_plate_dimensions_m": [
+      0.22,
+      0.32,
+      0.003
+    ],
+    "plate_z_m": [
+      -0.0265,
+      0.036,
+      0.111
+    ],
+    "motor_output_face_y_m": [
+      -0.08,
+      0.08
+    ]
+  },
+  "components": [
+    {
+      "name": "base_plate",
+      "mass_kg": 0.5702400000000001,
+      "center_xyz_m": [
+        0,
+        0,
+        -0.0265
+      ],
+      "envelope_xyz_m": [
+        0.22,
+        0.32,
+        0.003
+      ],
+      "rotating": false,
+      "basis": "6061 density2700kg/m3 × unperforated stock dimensions; upper bound before holes",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "electronics_plate",
+      "mass_kg": 0.21384,
+      "center_xyz_m": [
+        0,
+        0,
+        0.111
+      ],
+      "envelope_xyz_m": [
+        0.22,
+        0.18,
+        0.002
+      ],
+      "rotating": false,
+      "basis": "6061 density2700kg/m3 × unperforated stock dimensions; upper bound before holes",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "power_plate",
+      "mass_kg": 0.21384,
+      "center_xyz_m": [
+        0,
+        0,
+        0.036
+      ],
+      "envelope_xyz_m": [
+        0.22,
+        0.18,
+        0.002
+      ],
+      "rotating": false,
+      "basis": "6061 density2700kg/m3 × unperforated stock dimensions; upper bound before holes",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "motor_-1",
+      "mass_kg": 0.205,
+      "center_xyz_m": [
+        0,
+        -0.045,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.037,
+        0.07,
+        0.037
+      ],
+      "rotating": false,
+      "basis": "mass205g from FIT0186 manufacturer; 70mm body envelope only estimated pending dimension drawing",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "wheel_-1",
+      "mass_kg": 0.07,
+      "center_xyz_m": [
+        0,
+        -0.177,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.09,
+        0.015,
+        0.09
+      ],
+      "rotating": true,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "shaft_hub_coupling_-1",
+      "mass_kg": 0.1,
+      "center_xyz_m": [
+        0,
+        -0.145,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.028,
+        0.1,
+        0.028
+      ],
+      "rotating": true,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "KP08_-1_0.125",
+      "mass_kg": 0.07,
+      "center_xyz_m": [
+        0,
+        -0.125,
+        -0.01
+      ],
+      "envelope_xyz_m": [
+        0.055,
+        0.013,
+        0.029
+      ],
+      "rotating": false,
+      "basis": "KP08 nominal manufacturer catalog envelope and70g; purchased exact revision unconfirmed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "KP08_-1_0.15",
+      "mass_kg": 0.07,
+      "center_xyz_m": [
+        0,
+        -0.15,
+        -0.01
+      ],
+      "envelope_xyz_m": [
+        0.055,
+        0.013,
+        0.029
+      ],
+      "rotating": false,
+      "basis": "KP08 nominal manufacturer catalog envelope and70g; purchased exact revision unconfirmed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "bearing_shims_-1",
+      "mass_kg": 0.0386,
+      "center_xyz_m": [
+        0,
+        -0.1375,
+        -0.02
+      ],
+      "envelope_xyz_m": [
+        0.055,
+        0.038,
+        0.01
+      ],
+      "rotating": false,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "motor_L_bracket_-1",
+      "mass_kg": 0.028,
+      "center_xyz_m": [
+        0,
+        -0.07,
+        -0.005
+      ],
+      "envelope_xyz_m": [
+        0.05,
+        0.035,
+        0.05
+      ],
+      "rotating": false,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "motor_1",
+      "mass_kg": 0.205,
+      "center_xyz_m": [
+        0,
+        0.045,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.037,
+        0.07,
+        0.037
+      ],
+      "rotating": false,
+      "basis": "mass205g from FIT0186 manufacturer; 70mm body envelope only estimated pending dimension drawing",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "wheel_1",
+      "mass_kg": 0.07,
+      "center_xyz_m": [
+        0,
+        0.177,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.09,
+        0.015,
+        0.09
+      ],
+      "rotating": true,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "shaft_hub_coupling_1",
+      "mass_kg": 0.1,
+      "center_xyz_m": [
+        0,
+        0.145,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.028,
+        0.1,
+        0.028
+      ],
+      "rotating": true,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "KP08_1_0.125",
+      "mass_kg": 0.07,
+      "center_xyz_m": [
+        0,
+        0.125,
+        -0.01
+      ],
+      "envelope_xyz_m": [
+        0.055,
+        0.013,
+        0.029
+      ],
+      "rotating": false,
+      "basis": "KP08 nominal manufacturer catalog envelope and70g; purchased exact revision unconfirmed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "KP08_1_0.15",
+      "mass_kg": 0.07,
+      "center_xyz_m": [
+        0,
+        0.15,
+        -0.01
+      ],
+      "envelope_xyz_m": [
+        0.055,
+        0.013,
+        0.029
+      ],
+      "rotating": false,
+      "basis": "KP08 nominal manufacturer catalog envelope and70g; purchased exact revision unconfirmed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "bearing_shims_1",
+      "mass_kg": 0.0386,
+      "center_xyz_m": [
+        0,
+        0.1375,
+        -0.02
+      ],
+      "envelope_xyz_m": [
+        0.055,
+        0.038,
+        0.01
+      ],
+      "rotating": false,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "motor_L_bracket_1",
+      "mass_kg": 0.028,
+      "center_xyz_m": [
+        0,
+        0.07,
+        -0.005
+      ],
+      "envelope_xyz_m": [
+        0.05,
+        0.035,
+        0.05
+      ],
+      "rotating": false,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "Pi5_activecooler_card",
+      "mass_kg": 0.085,
+      "center_xyz_m": [
+        -0.055,
+        0,
+        0.132
+      ],
+      "envelope_xyz_m": [
+        0.085,
+        0.056,
+        0.035
+      ],
+      "rotating": false,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "nucleo_g474re",
+      "mass_kg": 0.05,
+      "center_xyz_m": [
+        0.045,
+        0,
+        0.132
+      ],
+      "envelope_xyz_m": [
+        0.083,
+        0.07,
+        0.02
+      ],
+      "rotating": false,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "battery_3s",
+      "mass_kg": 0.25,
+      "center_xyz_m": [
+        0,
+        0,
+        0.057
+      ],
+      "envelope_xyz_m": [
+        0.1,
+        0.06,
+        0.045
+      ],
+      "rotating": false,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "dcdc_dfr1025",
+      "mass_kg": 0.05,
+      "center_xyz_m": [
+        -0.08,
+        0,
+        0.055
+      ],
+      "envelope_xyz_m": [
+        0.052,
+        0.037,
+        0.025
+      ],
+      "rotating": false,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "drivers_and_safety",
+      "mass_kg": 0.1,
+      "center_xyz_m": [
+        0.079,
+        0,
+        0.055
+      ],
+      "envelope_xyz_m": [
+        0.055,
+        0.055,
+        0.03
+      ],
+      "rotating": false,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "imu_carrier",
+      "mass_kg": 0.015,
+      "center_xyz_m": [
+        0,
+        0,
+        0.024
+      ],
+      "envelope_xyz_m": [
+        0.06,
+        0.04,
+        0.01
+      ],
+      "rotating": false,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "columns_fasteners_harness",
+      "mass_kg": 0.18,
+      "center_xyz_m": [
+        0,
+        0,
+        0.065
+      ],
+      "envelope_xyz_m": [
+        0.21,
+        0.17,
+        0.13
+      ],
+      "rotating": false,
+      "basis": "engineering allowance; NOT measured or supplier guaranteed",
+      "measured_mass_kg": null
+    }
+  ],
+  "total_mass_kg": 2.89112,
+  "all_actual_mass_and_com_unmeasured": true,
+  "unresolved": [
+    "Exact domestic90mm wheel+8mm clamping hub supplier SKU/load rating",
+    "Exact KP08/shaft/coupling retailer and supplied drawing",
+    "FIT0186 body length/shaft center offset/full mechanical drawing",
+    "Power module/battery/E-stop mounting supplied dimensions",
+    "No full fastener/cable/assembly strength or actual mechanical test"
+  ],
+  "sources": [
+    {
+      "url": "https://www.dfrobot.com.cn/goods-701.html",
+      "purpose": "FIT0186 mass and shaft/mounting description; no complete manufacturing datum supplied"
+    },
+    {
+      "url": "https://deyuanzc.com/show-113.html",
+      "purpose": "manufacturer KP08 family; KP006 is30mm bore not6mm"
+    },
+    {
+      "url": "https://www.yang-bearing.com/data/upload/pdf/20171122/1511305149.pdf",
+      "purpose": "KP08 nominal8mm bore/h15/L55/J42/W13/H29/M4/70g"
+    }
+  ]
+}

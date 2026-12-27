@@ -1,0 +1,39 @@
+{
+  "configuration_id": "v1-build-run-r1",
+  "driver": "Pololu4035 DRV8874 modified per driver_configuration.md",
+  "firmware_profile_selected": true,
+  "physical_output_authorized": false,
+  "procurement_release": "HOLD",
+  "critical_open_items": [
+    {
+      "id": "PI_5V_WINDOW",
+      "component": "SD-50A-5 + TPS259470L candidate",
+      "issue": "5.09V normal input peak exceeds5.04368V minimumOV trip; worst5A output4.78V; previous candidate rejected",
+      "required": "protected5V module or revised guaranteed circuit within4.75..5.25V at Pi incl startup/OV/reverse; dummy-load qualification before Pi"
+    },
+    {
+      "id": "REGEN_SOA",
+      "component": "Pololu3778 1.5ohm15W x2",
+      "issue": "no guaranteed pulse SOA for~171W at16V; battery full-charge absorption unknown",
+      "required": "manufacturer allowable pulse/energy/repetition envelope or rated absorber; do not connect motors pending approval"
+    },
+    {
+      "id": "DRV_PROTECTION",
+      "component": "modified4035+REF3318",
+      "issue": "static trip1.11854..1.28939A is not dynamic peak or winding thermal qualification",
+      "required": "verify removal/mode/refs first, limited inductive dummy-load peak/thermal test; then guarded motor test"
+    },
+    {
+      "id": "USB_FAN_BUDGET",
+      "component": "Pi5 USB+activecooler/D435/A1/Nucleo",
+      "issue": "existing1.8A exceeds1.6A sharedUSB/fan budget",
+      "required": "qualified separately powered nonbackfeeding USBhub or documented revised budget including startup; no simple GPIO current override"
+    },
+    {
+      "id": "LOOM_TERMINATION",
+      "component": "43020 plug/keyed shells and relay sockets",
+      "issue": "actual shell matingface,relay socket terminal and finished cable routes not qualified",
+      "required": "continuity against net_connections.csv and actual OEM terminal drawing before any power"
+    }
+  ]
+}

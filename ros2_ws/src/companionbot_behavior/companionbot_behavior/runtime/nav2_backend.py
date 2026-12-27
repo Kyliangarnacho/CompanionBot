@@ -33,6 +33,7 @@ class Nav2NavigationBackend:
         from companionbot_interfaces.srv import NavigationControl
         from lifecycle_msgs.srv import GetState
         self.binding = load_bindings(bindings)
+        self.execution_backend = "nav2_simulation" if use_sim_time else "nav2_hardware"
         self.destinations = frozenset(self.binding["destinations"])
         self.tasks, self.handles, self.monitors = {}, {}, {}
         self.source_epoch, self.sequence, self.control_sequence = uuid4().hex, 0, 0
@@ -123,7 +124,7 @@ class Nav2NavigationBackend:
         previous = self.tasks.get(task_id)
         result = Feedback(status=status, reason=reason, task_id=task_id, intent=Intent.GUIDE_TO,
             destination_id=destination or (previous.destination_id if previous else None),
-            backend="nav2_simulation", contract_version=2, source_id="nav2:action",
+            backend=self.execution_backend, contract_version=2, source_id="nav2:action",
             source_epoch=self.source_epoch, sequence=self.sequence, observed_at_s=time.perf_counter(),
             progress=progress if progress is not None else (previous.progress if previous else None))
         self.tasks[task_id] = result; retain_tasks(self.tasks)
@@ -272,13 +273,14 @@ class NavigationRobotBackend:
     """Existing Supervisor robot side of the same native motion authority."""
     def __init__(self, navigation):
         self.navigation, self.tasks, self.sequence = navigation, {}, 0
+        self.execution_backend = navigation.execution_backend
         self.follow_monitors = {}
         self.active_follow = None
 
     def follow_event(self, task_id, status, reason):
         self.sequence += 1
         result = Feedback(status=status, reason=reason, task_id=task_id, intent=Intent.FOLLOW,
-            backend="nav2_simulation", contract_version=2, source_id="native:follow_authority",
+            backend=self.execution_backend, contract_version=2, source_id="native:follow_authority",
             source_epoch=self.navigation.source_epoch, sequence=self.sequence,
             observed_at_s=time.perf_counter())
         self.tasks[task_id] = result
@@ -302,7 +304,7 @@ class NavigationRobotBackend:
             self.navigation.publish_targets()
         now = time.perf_counter()
         return RobotSnapshot(observed_at_s=requested_at, connected=connected, execution_ready=ready, safety_ok=safe,
-            master_locked=master_locked, backend="nav2_simulation", contract_version=2,
+            master_locked=master_locked, backend=self.execution_backend, contract_version=2,
             source_id="nav2:authority_check", source_epoch=self.navigation.source_epoch,
             sequence=self.sequence, received_at_s=now)
 
@@ -323,7 +325,7 @@ class NavigationRobotBackend:
         command = "STOP" if request.intent == Intent.STOP_REQUEST else "WAIT"
         answer = await self.navigation.control(task_id, command)
         result = Feedback(status="ACCEPT" if answer.accepted else "FAILED", reason=answer.reason,
-            task_id=task_id, intent=request.intent, backend="nav2_simulation", contract_version=2,
+            task_id=task_id, intent=request.intent, backend=self.execution_backend, contract_version=2,
             source_id="nav2:authority_check", source_epoch=self.navigation.source_epoch,
             sequence=self.sequence, observed_at_s=time.perf_counter())
         self.tasks[task_id] = result

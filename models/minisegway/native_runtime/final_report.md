@@ -1,5 +1,7 @@
 # Native Runtime Modernization & Visual Companion Integration
 
+后续状态（2026-10-26）：原生运行 owner、HARD_STOP、原 SLAM/Nav2/Agent 已在 [Native Baseline / RGB-D Foundation](../rgbd_foundation/final_report.md) 有限收口并保留严格 metadata FAIL。本文以下视觉路线与性能记录作为原工程历史证据保存；单目与自制双目现为 Legacy/Research、无生产 motion-valid，未完成视觉 FOLLOW，后续不在本报告扩展算法。
+
 状态：**工程进行中，不能据本文宣称最终验收通过**。更新至2026-10-26。当前工作基于 WSL2 Ubuntu 24.04 / ROS 2 Jazzy、项目 Python3.12 venv、MuJoCo3.2、Ruckig0.19.4。`hardware_execution_ready=false`；无 Pi5/STM32 实体认证、烧录或 GUI 操作。本文是本工程唯一 final_report，后续统一更新。正本为`/home/kylian/projects/CompanionBot/models/minisegway/native_runtime/`；桌面`stage report/Native_Runtime/`仅保存当前进展的独立副本，交付状态与SHA以正本`results/session_20261023/report_delivery_current.json`为准，不代表工程已完成。
 
 ## 目标与保护合同

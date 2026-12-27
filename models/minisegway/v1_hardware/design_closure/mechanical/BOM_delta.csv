@@ -1,0 +1,6 @@
+id,component,quantity,status,source,release_note
+M04_CORRECTION,Pololu1999 25.4mm diameter x9.2mm thick,2,retain_candidate_only,https://www.pololu.com/product/1999/specs,correct old12mm text; no load qualification
+M01_LOAD,Pololu4753 direct wheel mount,2,REJECT_A,https://www.pololu.com/product/4753/faqs,Static radial load exceeds practical upper advice1.5kgf
+B01,SKF626-2RSH 6x19x6mm,4,B_EVALUATED_NOT_SELECTED,https://cdn.skfmediahub.skf.com/api/public/0901d196802809de/pdf_preview_medium/0901d196802809de_pdf_preview_medium.pdf,C2340N/C0950N; sufficient rating alone does not make assembly fit
+B02,NBK MOM-15-6-6 Oldham coupling,2,B_EVALUATED_NOT_SELECTED,https://www.nbk1560.com/en/products/coupling/couplicon/oldham/MOM/MOM-15/MOM-15-6-6/,OD15 L16.6; body3.3Nm; Dshaft slip and periodic grease qualification absent
+P_DRAFT,Own6061-T6 plates280x190x3,4,DRAFT_HOLD,design_parameters.json,STEP andDXF own partial features; full manufacturing interfaces absent

@@ -1,0 +1,46 @@
+{
+  "review_date": "2026-11-06",
+  "scope": "one finite release consistency and delivered simplified-envelope check; no control/device research",
+  "canonical_sha256": "270fe5a41a83d24b1ae29239737831ab40e6f5583bc039fed5b28af1bd4cbbc7",
+  "consistency_checks": {
+    "track_canonical_CAD_and_Pi_agree": true,
+    "Pi_source_hash_current": true,
+    "firmware_source_hash_current": true,
+    "firmware_release_header_matches_live": true,
+    "firmware_release_binary_hashes_match": true,
+    "driver_profile_and_current_match": true,
+    "firmware_output_qualifications_inhibited": true,
+    "mechanical_hashes_current": true,
+    "electrical_hashes_current": true,
+    "BOM_rows_unique_and_all_HOLD": true,
+    "wheel_hub_interface_final_zero_intersection": true
+  },
+  "simplified_assembly_placement_collisions": [
+    {
+      "a": "IMU_envelope",
+      "b": "left_delivered_motor_envelope",
+      "volume_mm3": 453.4506580873551,
+      "meaning": "Current delivered simplified assembly overlaps; actual housing/rigid IMU support interface not cleared"
+    },
+    {
+      "a": "IMU_envelope",
+      "b": "right_delivered_motor_envelope",
+      "volume_mm3": 453.4506580873551,
+      "meaning": "Current delivered simplified assembly overlaps; actual housing/rigid IMU support interface not cleared"
+    },
+    {
+      "a": "camera_envelope",
+      "b": "camera_platform_blank",
+      "volume_mm3": 1012.5000000000001,
+      "meaning": "Canonical nominal camera bottom162.5mm vs platform top163mm; actual allowed mounting plane not cleared"
+    }
+  ],
+  "known_proxy_limitations": [
+    "M4 rods in assembly are260mm schematic proxies; BOM cut length270mm, final fastener stack/end clearance unresolved",
+    "BOM mixed screw/washer line quantities are totals with exact split in required_characteristics",
+    "Canonical component masses are incomplete assembly budgets, not complete weighed/as-built mass"
+  ],
+  "procurement_release": "HOLD",
+  "complete_assembly_release": false,
+  "physical_verification": false
+}

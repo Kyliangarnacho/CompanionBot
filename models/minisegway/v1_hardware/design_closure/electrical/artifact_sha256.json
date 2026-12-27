@@ -1,0 +1,17 @@
+{
+  "BOM_delta.csv": "b681d5e01fa77ddef9c98e7ada1010f095593a154b162437996d1063a01e12b8",
+  "artifact_release_manifest.json": "17eb0fff2caac66651ae245aa99a9f5806bee45575df7d7947d6b5e91f29ae25",
+  "audit.md": "17a750223df68adb62fbbf4adaf0adb8d72cdd2278744020f83659a0d588d18c",
+  "braking_energy.json": "2ce1d3568cdd721581830da67fb0c86c767b8c6f677adfee4a34896b0180ca4c",
+  "candidate_parameters.json": "ea0544722a6b77e493cdb1ac6627468026e241f8b28b36a6c73984a8c6215e34",
+  "connection_design.json": "c1e86d1d3639b2e6b895460ba616ceb51dda4611f8c8a5868974e410000ccbf3",
+  "connector_cavity_terminal_crimp.csv": "d8b6b5d163dd70f1fadd24ce4f7c202110300110de942741f7d295b5904c463d",
+  "net_connections.csv": "592c8a090ad9cbc2af23612d093ba605b2f33d9ccb64317d05baabe8c0db73c4",
+  "power_connector_schedule.csv": "38a8716bc878dc4e7c48dcdf6df85d52f7a8656756d926d057aee17f7a78b1d1",
+  "power_safety-cache.lib": "350d2d140af2886f99a1f6bf3927d382f89c08bc5ae862ddc61d9f7a5022463d",
+  "power_safety.net": "5aaa31e4a3c0bf5a69d53345386f9e544fb9b47625a2eb6892f30a75c453a950",
+  "power_safety.sch": "7dcec7ec8c0f7bc3c781d6f40a86fdc277612cb5d3aec7a7f1bebbc3645b6d2b",
+  "safety_truth_table.csv": "600d6bbf4123b06a831560f9449aecc34b8bb983f8bcf513a0ac94f75c5f2d43",
+  "source_manifest.json": "51cd0337662315d18ac8fb1826c76b72d65ba2a5562c3475b4f2d79d445dc596",
+  "verification.json": "b9e87eae4deeecbf418f9de92bb01d159ae71be5fbfd4e5bb47eb445317b098d"
+}

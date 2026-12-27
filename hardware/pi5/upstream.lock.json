@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "realsense_ros": {
+    "url": "https://github.com/realsenseai/realsense-ros.git",
+    "ref": "4.56.4",
+    "package_version": "4.56.4",
+    "license": "Apache-2.0",
+    "commit": "bafc21080c5c8e259dadbb309797949aee0dd950"
+  },
+  "librealsense": {
+    "url": "https://github.com/realsenseai/librealsense.git",
+    "ref": "v2.56.5",
+    "package_version": "2.56.5",
+    "backend": "RSUSB",
+    "license": "Apache-2.0",
+    "commit": "38a41441971387197193ad3aeae3cefe6a11f2cb"
+  },
+  "sllidar_ros2": {
+    "url": "https://github.com/Slamtec/sllidar_ros2.git",
+    "ref": "34300099fadfc772965962dec837bf436706188f",
+    "package_version": "1.0.1",
+    "license": "BSD-2-Clause",
+    "commit": "34300099fadfc772965962dec837bf436706188f"
+  },
+  "note": "Exact upstream commits verified via GitHub tag refs; deployment fetches immutable commit and rejects mismatch. Tags/package versions are descriptive. No Pi5 native validation claim."
+}

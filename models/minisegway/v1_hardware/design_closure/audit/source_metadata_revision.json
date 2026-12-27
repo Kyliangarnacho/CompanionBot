@@ -1,0 +1,8 @@
+{
+  "source_snapshots": "canonical_inputs/<sha256>.json",
+  "intermediate_exact_bytes_recovered_after_fact": true,
+  "reconstruction": "Original pre-campaign canonical JSON plus first integrated status/design_closure metadata; serialized identically, digest equals both mechanical and electrical recorded input hashes. No measurements or numeric values reconstructed.",
+  "recovered_sha256": "064b362027ea096c1bd8cbeebf9acc54bac624e5502db301d8a465e1a0859197",
+  "physical_sections_identical_to_original_and_current": true,
+  "electrical_manifest_all_matches": true
+}

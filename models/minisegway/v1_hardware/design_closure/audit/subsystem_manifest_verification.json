@@ -1,0 +1,2338 @@
+{
+  "checked": 583,
+  "all_sha_matches": true,
+  "files": [
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/BOM_delta.csv",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/audit.md",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/base_DRAFT.dxf",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/base_DRAFT.step",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/cad_validation.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/design_parameters.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/electronics_DRAFT.dxf",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/electronics_DRAFT.step",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/generation_stdout.txt",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/hole_table.csv",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/load_calculations.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/plate_assembly_DRAFT.step",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/plate_drawings_DRAFT.pdf",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/power_DRAFT.dxf",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/power_DRAFT.step",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/sources.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/tray_DRAFT.dxf",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/tray_DRAFT.step",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/mechanical/unknown_interfaces.csv",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/audit.md",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_console.log",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/closure_dynamics_executed.py",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/cold_high_torque_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/combined_adverse_load1_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/correction_input.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/delayed_noisy_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/drv8874_min_trip_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hardware_control_r1.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/historical_audit.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/hot_low_efficiency_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/libboard_voltage.so",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_friction_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/low_supply_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/mass_inertia_high_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/nominal_load1_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/parameters_input.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_front_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/payload_rear_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/preregistration_input.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/rotor_inertia_high_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/source_manifest.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction/summary.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_correction_console.log",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/closure_dynamics_executed.py",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/cold_high_torque_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/combined_adverse_load1_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/delayed_noisy_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/drv8874_min_trip_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hardware_control_r1.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/historical_audit.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/hot_low_efficiency_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/libboard_voltage.so",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_friction_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/low_supply_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/mass_inertia_high_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/nominal_load1_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/parameters_input.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_front_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/payload_rear_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/preregistration_input.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0.25_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch+0.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch+0.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch+2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch+2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch+5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch+5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch-2.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch-2.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch-5.npz",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/rotor_inertia_high_load0_pitch-5.xml",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/source_manifest.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run/summary.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/campaign_r1_run_console.log",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/finite_correction_registration.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/preregistration.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/verification/libfresh_core.so",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/verification/nominal_rated_actuation.png",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/verification/pitch_comparison.png",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/verification/posthoc_equilibria.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/verification/verification.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/dynamics/verification_console.log",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/BOM_delta.csv",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/artifact_release_manifest.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/audit.md",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/braking_energy.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/candidate_parameters.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/connection_design.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/connector_cavity_terminal_crimp.csv",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/net_connections.csv",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/power_connector_schedule.csv",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/power_safety-cache.lib",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/power_safety.net",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/power_safety.sch",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/safety_truth_table.csv",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/source_manifest.json",
+      "matches": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/design_closure/electrical/verification.json",
+      "matches": true
+    }
+  ]
+}

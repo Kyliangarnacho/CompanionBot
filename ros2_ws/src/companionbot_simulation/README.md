@@ -16,3 +16,5 @@
 建图复用 SpatialSession：`runtime/mapping_motion.py` 只组合既有规划器、ReferenceBlock producer、packet_link、MCU receiver/safety 与独立 yaw freshness，固定 intent 由 bringup/config/mapping_route.json 维护。无 GT 运动反馈、无 DDS 闭环控制，物理状态仅用于原传感器生成和显式单向 post-hoc 文件；运行见 [建图合同](../../../docs/SLAM_MAPPING.md)。
 
 可选`visual_companion_config`在同一SpatialSession里加入有来源/许可的成熟人物原动画、机载RGB和既有独立模型管线，source/pitch只来自公开sensorized估计；人物GT和renderer depth不进入control。该研究路径的观测明确标为 `legacy_metric_depth_research_only`，不能授权 FOLLOW。渲染会降低仿真RTF，不能外推Pi/STM32实时性；hardware_execution_ready=false。
+
+RGB-D 正式传感器合同与无运动权限的人物观测见 [RGBD_PERCEPTION](../../../docs/RGBD_PERCEPTION.md)。`rgbd_config` 复用同一 SpatialSession、Bookstore 和异步私有 snapshot。旧 `visual_companion_config` 为 Legacy/Research，保留算法与证据，退出正式度量与运动有效性。

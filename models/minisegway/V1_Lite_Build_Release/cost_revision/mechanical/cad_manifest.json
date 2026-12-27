@@ -1,0 +1,23 @@
+{
+  "assembly.md": "9b702723f5d125fa81597990de60bd2910021b4c9ebad8a7b2198483914cbcfb",
+  "assembly.svg": "2055ad892a99f7762cc0e50d9d4f63352d3174026c1022bbacaecec75df3a435",
+  "cad_validation.json": "0109a29621c1621e3ec2d0b30f7aaced6a476ae09e989e75af4da72d89572aa1",
+  "component_budget.json": "d50dfce9865b7fd76fa14848cff94b66578a10bcf9bee0ef6f4821cb107661c7",
+  "design.json": "89ab29c5176d6f52fda0eb32c01e8a625056d52b35b9534bb13892da10f8070a",
+  "generate_layout.py": "ecac3863763876a5a8e50cbf07ce9962bdbeb40d311a05a183614e260605c9fc",
+  "generate_parts.py": "c39cf4645c0aa66814783de3662e915dad0372c102cdc28ce3b7d2275a76228f",
+  "hole_table.csv": "912aac54d904e3032575c9d6f6a07b3cdb98129d97871b594639713e693b3524",
+  "load_screen.json": "7ce33d9c207b46d7ebf5432a542cd8a2063dde655761e77375799202c58ed7ab",
+  "lower_plate.dxf": "8939d71dfedc5b3f2ca27c133233d0ad3d9214fc6777c2dd16acf5cad20a1d04",
+  "lower_plate.step": "e6fa5aacf2b213f6e185d0083dba769e129abaa9eb0a44c2b75f7a408a2d0b75",
+  "motor_bracket_left.step": "035ca1a848d4d04671d403e6580aa3f29a537db3df8dc77f1de0152be6cf9fb3",
+  "motor_bracket_left.stl": "89413751536afd466a9f69254cfc94ed18bd4be1c9789d69cd4f42f35626c892",
+  "motor_bracket_right.step": "5faab2b9d2aad11119c3dba893fbefa562ccc22c64cb842a4352e24b920653b1",
+  "motor_bracket_right.stl": "770cc7a605c154ca197a9918e1c9bad684234fc2471d7fd8e682d5a4f89f92b9",
+  "nucleo_edge_clip.step": "8c6108f8ab55f5b0d1cd56508fea8aa6cfbc2159a5996ea2c5a3f8aa731b74c6",
+  "nucleo_edge_clip.stl": "e059486fd2e8521e7bf5ec26901f94c4d9f53bc24ea679041644c568ea6c3610",
+  "own_parts_assembly.step": "5adfab5acb7c3542568f21f8a60e966ca700cd2d4eecd66aaf5c5e3c06e42888",
+  "placement_check.json": "4d3da9ff5141cd35fecd05fa95291d968d4cb361916c1bf4bfabd0890f9abe21",
+  "upper_plate.dxf": "3ddafc565acf0ad39766dd4279ff5e47f895747697db6dacb4bc20ef77e3108d",
+  "upper_plate.step": "b88055146a96d683f5f9d9c74275aed2f71a6bc0702436bb9a1f4db8e1a05ca7"
+}

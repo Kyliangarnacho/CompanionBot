@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "scope": "V1 Pi hardware runtime software integration; no physical equipment, flashing or motor execution",
+  "hardware_verified": false,
+  "software_e2e": {
+    "passed": true,
+    "evidence": "e2e_fixture_corrected/summary.json",
+    "entry_boundary": "original NavigationControl service and approved TwistStamped ingress (same service used by formal Agent/Nav2); Agent language model is outside this PTY fixture",
+    "device_boundary": "explicit PTY endpoint with shared native C99 cb_mcu_dispatch/cb_mcu_step; fixture-only IMU/encoder/driver/navigation observations; never used by the formal hardware profile",
+    "wire_version": 2,
+    "reference_bytes": 640,
+    "covered": [
+      "static bootstrap",
+      "task acquisition",
+      "moving reference and yaw accepted by C99",
+      "STOP and CANCEL to SAFE_HOLD",
+      "old unleased commands cannot resume",
+      "explicit fresh task can resume only owned stop",
+      "stale-source command rejected",
+      "original command expiry revokes authority",
+      "sensor loss revokes",
+      "sensor restoration cannot restore old task",
+      "MCU boot-session change requires process restart"
+    ]
+  },
+  "build": {
+    "passed": true,
+    "evidence": [
+      "companionbot_pi_build5.log",
+      "companionbot_pi_build8.log",
+      "build_amcl_reader.log"
+    ],
+    "scope": "9 workspace packages built, then affected C++ runtime and AMCL reader rebuilt; x86 host only, no Pi5-native build"
+  },
+  "targeted_checks": [
+    {
+      "evidence": "targeted_pytest.log",
+      "result": "22 passed: profile, original native authority and producer"
+    },
+    {
+      "evidence": "behavior_profile_pytest.log",
+      "result": "20 passed: profile, behavior, navigation contracts"
+    },
+    {
+      "evidence": "profile_final_pytest.log",
+      "result": "12 passed: final profile/behavior checks"
+    }
+  ],
+  "no_devices": {
+    "evidence": "no_devices/hardware_preflight.json",
+    "result": "DISARMED, formal entry rejects missing Pi5/devices/drivers; requested flag retained separately"
+  },
+  "geometry": {
+    "evidence": "geometry_validation.json",
+    "parameters": "../../hardware_parameters.json",
+    "template_directory": "geometry_template",
+    "qualified": false,
+    "radius_m": 0.045,
+    "track_m": 0.3126,
+    "encoder_indices": "left=0 right=1",
+    "unresolved": [
+      "measured wheel radius and polarity",
+      "measured mass and mounts",
+      "LiDAR and D435 extrinsics",
+      "sensor time calibration"
+    ]
+  },
+  "amcl_pose_delivery": {
+    "proven_mechanism": "AMCL 1.3.12 publishes its stationary initial pose once using reliable transient-local KeepLast(1); old volatile reader missed it after late discovery",
+    "comparison_evidence": "amcl_delivery/summary.json",
+    "retained_pose_source_stamp_s": 0.1,
+    "retained_samples": 1,
+    "volatile_samples": 0,
+    "fix": "match upstream retained QoS in the original C++ NavigationIngress; preserve original source stamp; current TF remains independently gated",
+    "primary_source": "https://raw.githubusercontent.com/ros-navigation/navigation2/1.3.12/nav2_amcl/src/amcl_node.cpp",
+    "formal_recheck": "../regression/formal_navigation_qos_corrected/summary.json",
+    "formal_recheck_result": "passed"
+  },
+  "retained_failures": [
+    {
+      "evidence": "e2e_initial/summary.json",
+      "cause": "sandbox localhost DDS socket EPERM; no device observations or commands"
+    },
+    {
+      "evidence": "e2e_host/summary.json",
+      "cause": "first scheduler sent a third reference too early for C99 active/next capacity; corrected bootstrap versus stream lead"
+    },
+    {
+      "evidence": "e2e_corrected/summary.json",
+      "cause": "unmapped candidate telemetry incorrectly replaced a recent qualified mapping; corrected bounded cache while still observing new real sensor faults"
+    },
+    {
+      "evidence": "e2e_final/summary.json",
+      "cause": "fixture incorrectly expected SAFE_HOLD within 1.4s and immediate lease revoke for rejected stale input; unchanged C99 brake actually settles about2.06s, and stale input rejection preserves a not-yet-expired lease. Fixed fixture observations only."
+    },
+    {
+      "evidence": "../regression/formal_navigation/summary.json",
+      "cause": "late volatile NavigationIngress missed AMCL single retained initial pose; no authority granted. Fixed reader QoS after actual retained/volatile comparison; no altered pose, 25s deadline or control tolerances."
+    }
+  ],
+  "remaining": [
+    "no physical Pi5/G474/IMU/encoder/driver verification",
+    "no real torque calibration or balancing",
+    "hardware profile defaults motion_enabled=false and task_navigation_enabled=false",
+    "physical sensor/geometry/actuator evidence must match profile geometry before motion transport",
+    "FOLLOW remains unavailable until original real visual qualification and observation path are accepted",
+    "LiDAR timing correction requires measured per-boot evidence; raw scans remain separate until accepted",
+    "full Agent-to-real-MCU physical run remains untested"
+  ],
+  "modified_files_sha256": {
+    "hardware/pi5/profile.json": "39733fd2948a9b17461ee3a2f8ccbd83fb24440632e71fcc84c562986ec862ac",
+    "ros2_ws/src/companionbot_control/CMakeLists.txt": "0b008ce73168d6c5212f7cb5645e1caf823bd87f033f4066dd24220fd234bc2e",
+    "ros2_ws/src/companionbot_control/package.xml": "51dab0e3def980a2283192919f32978e4aef7882167f0badc73ef311e7662dd6",
+    "ros2_ws/src/companionbot_control/include/companionbot_control/hardware_motion.hpp": "4c6e5b1ee032b04be7aff43a506ab9ff254833b4f27d5d35b2d51528dee14227",
+    "ros2_ws/src/companionbot_control/src/hardware_bindings.cpp": "b4cc77bd61e69e5408bfd02b602f1252e014edcd9aefe51fc225871f5539a755",
+    "ros2_ws/src/companionbot_control/src/hardware_motion.cpp": "e1aec864d853409a07d934015b1b5cf8b09881439322178b8e4c8331a5cdbb68",
+    "ros2_ws/src/companionbot_control/src/mcu_bridge.cpp": "13fc6e78d213d17e89b299fc2ce673b47e13b9ee72b3ae1db326771fa568973e",
+    "ros2_ws/src/companionbot_interfaces/msg/McuFrame.msg": "45e1511de1053b0411394a7f11f88540ddcb60765328d7877264977e0f62015e",
+    "ros2_ws/src/companionbot_behavior/companionbot_behavior/app.py": "07350da846cdf5268d8d38fa3938709c8fb288690e08ed85fc1911614a9ba2cd",
+    "ros2_ws/src/companionbot_behavior/companionbot_behavior/runtime/session.py": "ec15b9dbfe7f2d1d59cb191e52a06e1fd6104cf08bf6e0232042014ff99f57df",
+    "ros2_ws/src/companionbot_behavior/companionbot_behavior/runtime/nav2_backend.py": "2f425747e2c0a5925b960ce7bc2af3f9bc01137012df7dee8abcd521cb388e1a",
+    "ros2_ws/src/companionbot_bringup/setup.py": "c71ad0edb1ab85c3c62d128142a30746669f4dd4d32e0b3f78ff6a8cb4928c4c",
+    "ros2_ws/src/companionbot_bringup/companionbot_bringup/hardware_profile.py": "792cb1a6e62acfe3dc992c8e2905059e7e6dc4df0833cc730f7a709b26146d36",
+    "ros2_ws/src/companionbot_bringup/companionbot_bringup/hardware_lidar.py": "07c1f144ad238a4ff505a71e0b6f991eeed99d833d9640f0fc372ba90fa42b7d",
+    "ros2_ws/src/companionbot_bringup/launch/hardware.launch.py": "69c3b560c717ae364f8ed71e0335ac399cd7fe9f5c6c1344a08a0884509833d8",
+    "ros2_ws/src/companionbot_bringup/launch/navigation.launch.py": "d3ed534389a9ac2ccd17d2146d9173a53bc175494bd4d133132a4b9540ec4771",
+    "ros2_ws/src/companionbot_follow/src/navigation_ingress.cpp": "aee99f6287bd3970344099c984a94d0728b43257f9d161976fcefe5a347d3fbe",
+    "tools/hardware/export_runtime_geometry.py": "077c7154aaf110dc3471539846aaaf793c002b6984b002272b49cf2adf3d5f6f",
+    "tools/verification/verify_hardware_motion.py": "1161cb4b53e83ef8db8281099dc7a15376a6f02f114cb969dfdf750b08255de4",
+    "tools/verification/verify_native_navigation_ingress.py": "4f9ca5d7f6f61813298f437ab875055503ad266801fa2dee5d5d1cf9bccce72c",
+    "tests/test_hardware_profile.py": "97485d0875c604e459849a60dd402bcdbeee2f64d42e17e9e33183405b7be00d",
+    "tests/test_native_follow_behavior.py": "dfd0e1de840b254fd56fc9ce0a446ac7bd961716ab030403163e52ef1ad1b9ce"
+  },
+  "formal_agent_navigation_regression": {
+    "passed": true,
+    "evidence": "../regression/formal_navigation_qos_corrected/summary.json",
+    "scope": "formal app + offline original FunctionModel + actual Nav2/physics; no GUI/hardware",
+    "original_readiness_deadline_s": 25.0,
+    "scene_duration_s": 60.0,
+    "retained_pose_reader_callbacks": 66,
+    "completed_tasks": 2,
+    "repeated_destination_completed_with_new_task": true,
+    "control_gates": {
+      "checks": {
+        "finite": true,
+        "no_fall": true,
+        "no_runtime_gt_dependency": true,
+        "q_actuator_off": true,
+        "full_duration": true,
+        "zero_wheel_saturation": true,
+        "zero_differential_clipping": true,
+        "zero_final_guard_clipping": true
+      },
+      "passed": true
+    },
+    "posthoc_goal_checks": {
+      "gt_posthoc_only": true,
+      "initial_alignment_only": true,
+      "goals": [
+        {
+          "task_id": "42fa900e1d874115b66680a625424b52",
+          "destination_id": "service_desk",
+          "release_source_time_s": 23.040000000000003,
+          "position_error_m": 0.11121668887626343,
+          "position_error_after_3s_m": 0.10697063632978818,
+          "yaw_error_rad": 0.042311347209990746,
+          "yaw_error_after_3s_rad": 0.04035285831910085,
+          "passed": true
+        },
+        {
+          "task_id": "068578f6b67249beb75f26370a16b71e",
+          "destination_id": "service_desk",
+          "release_source_time_s": 24.740000000000002,
+          "position_error_m": 0.10024917537577695,
+          "position_error_after_3s_m": 0.11240029447108414,
+          "yaw_error_rad": 0.04064381848383891,
+          "yaw_error_after_3s_rad": 0.0394564588684414,
+          "passed": true
+        }
+      ],
+      "obstacle_contact_samples": 0,
+      "passed": true
+    },
+    "unexpected_takeovers": []
+  },
+  "installation_metadata_refresh": {
+    "geometry": {
+      "geometry_id": "5a3f5366d44eb1eb2019d5df8ace1275353baed6e0e5588df10f4a38b3cb5b00",
+      "radius_m": 0.045,
+      "track_m": 0.3126,
+      "nav_radius_m": 0.4112494408941692,
+      "imu_xyz_m": [
+        0,
+        0,
+        0.03
+      ],
+      "source_sha256": "3ae225bbf1ad1ce0381262f5f61654c471221a3931070d831449d181fa440023",
+      "contract_loaders_and_URDF_parse_passed": true,
+      "qualification": false
+    },
+    "previous_geometry": "geometry_history/before_installation_clearance/",
+    "reason": "measured CAD-envelope placement errors fixed: IMU/motor, camera/platform and Nucleo/platform; all templates remain unqualified",
+    "runtime_source_and_protocol_unchanged": true,
+    "no_extra_robot_simulation": true,
+    "final_metadata_note": "canonical procurement evidence index corrected, physical values unchanged"
+  }
+}

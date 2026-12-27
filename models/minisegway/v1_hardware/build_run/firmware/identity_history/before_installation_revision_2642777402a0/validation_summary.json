@@ -1,0 +1,36 @@
+{
+  "scope": "ARM cross-build and explicit host HAL fixtures; no real hardware",
+  "arm_build_passed": true,
+  "host_ctest_passed": true,
+  "host_ctest_cases": 42,
+  "calibration_pytest_passed": true,
+  "canonical_calibration_and_generated_board_projects_checked": true,
+  "template_roundtrip_byte_equal": true,
+  "release_manifest_sha256": "61b16c882d5b46688fe381c4fbecef161f8d3a95371f26c13ad333ec17a06a84",
+  "firmware_identity": "CompanionBot-v1-build-run-r1;wire=2;sensor=1;maintenance=1;driver=4035-ref3318;calibration-sha256=2642777402a036d6c77f4ae22c41331abc18685c1a4ddd399d779913e667a202",
+  "qualifications": {
+    "CALIBRATION_ACCEPTED": false,
+    "LQR_QUALIFIED": false,
+    "BENCH_QUALIFIED": false
+  },
+  "arm_memory_bytes": {
+    "ROM": 59728,
+    "main_RAM": 20576,
+    "CCM": 0
+  },
+  "flash_command_dry_run_only": true,
+  "physical_tests_performed": false,
+  "HARDWARE_VERIFIED": false,
+  "retained_failures": [
+    "calibration_pytest.log: pytest collection lacked ROS overlay",
+    "calibration_pytest_overlay.log: fixture still used old configuration_id; corrected fixture to canonical ID"
+  ],
+  "remaining": [
+    "DRV8874 modified carrier dynamic current/thermal protection",
+    "measured ADC reference/CS scaling and startup wake",
+    "physical IMU/encoder/motor polarity and latency",
+    "500Hz real MCU WCET/IRQ timing",
+    "physical boot/E-stop/driver reset/regen tests",
+    "torque identification and protected initial balance"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "registered_utc": "2026-10-28T06:48:28.087827+00:00",
+  "purpose": "functional 0-actor full RGB-D/Nav2 SHADOW regression; not resource or motion certification",
+  "runtime_config": "models/minisegway/observable_encounter_v1/config/dev_empty.json",
+  "duration_s": 12,
+  "domain_id": 153,
+  "original_shadow_fixture_expected_passed": false,
+  "reason": "original fixture requires a valid person/surface; that assertion is inapplicable to a genuinely empty scene",
+  "pass_conditions": [
+    "all underlying process exit_codes=0",
+    "simulation CLOSED and 6000 control samples",
+    "camera actually renders at original 8Hz",
+    "zero actor skin in generated model",
+    "original detector raw_person_count always zero",
+    "no position_valid observations",
+    "local/global social diagnostic grids empty",
+    "no authority acquisition or controls"
+  ],
+  "original_fixture_modified": false,
+  "social_motion_qualified": false
+}

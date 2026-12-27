@@ -1,0 +1,177 @@
+ M .gitignore
+ M CURRENT_STATE.md
+ M README.md
+ M docs/CROSS_LANGUAGE_EMBEDDED.md
+ M docs/RETAIL_NAVIGATION.md
+ M docs/RUNTIME_ARCHITECTURE.md
+ M docs/SPATIAL_STATE.md
+ M firmware/CMakeLists.txt
+ M firmware/README.md
+ M firmware/UPSTREAM.md
+ M firmware/app/app.c
+ M firmware/boards/nucleo_g474re/Core/Inc/main.h
+ M firmware/boards/nucleo_g474re/Core/Inc/stm32g4xx_hal_conf.h
+ M firmware/boards/nucleo_g474re/Core/Src/main.c
+ M firmware/boards/nucleo_g474re/Core/Src/stm32g4xx_hal_msp.c
+ M firmware/boards/nucleo_g474re/Core/Src/stm32g4xx_it.c
+ M firmware/boards/nucleo_g474re/MDK-ARM/companionbot_g474.uvprojx
+ M firmware/boards/nucleo_g474re/board_io.c
+ M firmware/boards/nucleo_g474re/board_io.h
+ M firmware/boards/nucleo_g474re/companionbot_g474.ioc
+ M firmware/reference_hardware.json
+ M firmware/test/CMakeLists.txt
+ M firmware/test/app_host_test.c
+ M models/minisegway/native_runtime/NATIVE_MIGRATION_AUDIT.md
+ M models/minisegway/native_runtime/final_report.md
+ M ros2_ws/README.md
+ M ros2_ws/src/companionbot_behavior/companionbot_behavior/app.py
+ M ros2_ws/src/companionbot_behavior/companionbot_behavior/runtime/nav2_backend.py
+ M ros2_ws/src/companionbot_behavior/companionbot_behavior/runtime/session.py
+ M ros2_ws/src/companionbot_bringup/launch/navigation.launch.py
+ M ros2_ws/src/companionbot_bringup/launch/retail_simulation.launch.py
+ M ros2_ws/src/companionbot_bringup/launch/spatial_simulation.launch.py
+ M ros2_ws/src/companionbot_bringup/package.xml
+ M ros2_ws/src/companionbot_bringup/setup.py
+ M ros2_ws/src/companionbot_control/CMakeLists.txt
+ M ros2_ws/src/companionbot_control/companionbot_control/runtime/embedded_link.py
+ M ros2_ws/src/companionbot_control/include/companionbot_control/spatial_state.hpp
+ M ros2_ws/src/companionbot_control/native/include/companionbot/wire.h
+ M ros2_ws/src/companionbot_control/package.xml
+ M ros2_ws/src/companionbot_control/src/mcu_bridge.cpp
+ M ros2_ws/src/companionbot_control/src/spatial_state.cpp
+ M ros2_ws/src/companionbot_control/src/spatial_state_node.cpp
+ M ros2_ws/src/companionbot_control/test/spatial_native_test.cpp
+ M ros2_ws/src/companionbot_follow/src/navigation_ingress.cpp
+ M ros2_ws/src/companionbot_interfaces/CMakeLists.txt
+ M ros2_ws/src/companionbot_interfaces/README.md
+ M ros2_ws/src/companionbot_interfaces/msg/McuFrame.msg
+ M ros2_ws/src/companionbot_perception/CMakeLists.txt
+ M ros2_ws/src/companionbot_perception/README.md
+ M ros2_ws/src/companionbot_perception/companionbot_perception/runtime/owner.py
+ M ros2_ws/src/companionbot_perception/companionbot_perception/runtime/session.py
+ M ros2_ws/src/companionbot_perception/package.xml
+ M ros2_ws/src/companionbot_simulation/README.md
+ M ros2_ws/src/companionbot_simulation/companionbot_simulation/core/visual_companion_scene.py
+ M ros2_ws/src/companionbot_simulation/companionbot_simulation/ros/spatial_sim.py
+ M ros2_ws/src/companionbot_simulation/companionbot_simulation/runtime/spatial_session.py
+ M ros2_ws/src/companionbot_simulation/companionbot_simulation/runtime/visual_companion.py
+ M scripts/build_firmware.sh
+ M scripts/demo_stage8_interaction.py
+ M tests/test_native_follow_behavior.py
+ M tools/embedded/generate_board_projects.py
+ M tools/verification/verify_native_navigation_ingress.py
+ M tools/verification/verify_spatial_protocol.py
+?? MUJOCO_LOG.TXT
+?? docs/HARDWARE_V1.md
+?? docs/RGBD_PERCEPTION.md
+?? docs/SOCIAL_NAVIGATION.md
+?? firmware/app/identity.c
+?? firmware/boards/nucleo_g474re/board_math.c
+?? firmware/boards/nucleo_g474re/board_math.h
+?? firmware/boards/nucleo_g474re/hardware_calibration.h
+?? firmware/imu.upstream.lock.json
+?? firmware/requirements-commissioning.txt
+?? firmware/test/board_hal_stub/
+?? firmware/test/board_host_test.c
+?? firmware/test/board_math_test.c
+?? hardware/
+?? models/minisegway/observable_encounter_v1/
+?? models/minisegway/rgbd_foundation/
+?? models/minisegway/social_navigation/
+?? models/minisegway/social_navigation_reliability/
+?? models/minisegway/spatial_runtime_integrity/
+?? models/minisegway/v1_hardware/
+?? ros2_ws/src/companionbot_bringup/companionbot_bringup/hardware_device_guard.py
+?? ros2_ws/src/companionbot_bringup/companionbot_bringup/hardware_lidar.py
+?? ros2_ws/src/companionbot_bringup/companionbot_bringup/hardware_profile.py
+?? ros2_ws/src/companionbot_bringup/companionbot_bringup/hardware_rgbd.py
+?? ros2_ws/src/companionbot_bringup/companionbot_bringup/social_navigation.py
+?? ros2_ws/src/companionbot_bringup/config/social_layer.yaml
+?? ros2_ws/src/companionbot_bringup/config/social_motion_qualification.json
+?? ros2_ws/src/companionbot_bringup/launch/hardware.launch.py
+?? ros2_ws/src/companionbot_control/include/companionbot_control/device_clock.hpp
+?? ros2_ws/src/companionbot_control/include/companionbot_control/hardware_motion.hpp
+?? ros2_ws/src/companionbot_control/src/hardware_bindings.cpp
+?? ros2_ws/src/companionbot_control/src/hardware_motion.cpp
+?? ros2_ws/src/companionbot_control/test/device_clock_test.cpp
+?? ros2_ws/src/companionbot_interfaces/msg/PersonDetection.msg
+?? ros2_ws/src/companionbot_interfaces/msg/PersonDetectionArray.msg
+?? ros2_ws/src/companionbot_interfaces/msg/PersonObservation.msg
+?? ros2_ws/src/companionbot_interfaces/msg/PersonObservationArray.msg
+?? ros2_ws/src/companionbot_interfaces/msg/RgbdFrameMetadata.msg
+?? ros2_ws/src/companionbot_perception/companionbot_perception/ros/rgbd_detector.py
+?? ros2_ws/src/companionbot_perception/native/include/companionbot_perception/host_clock.hpp
+?? ros2_ws/src/companionbot_perception/native/include/companionbot_perception/person_geometry.hpp
+?? ros2_ws/src/companionbot_perception/native/include/companionbot_perception/rgbd_contract.hpp
+?? ros2_ws/src/companionbot_perception/native/src/person_geometry.cpp
+?? ros2_ws/src/companionbot_perception/native/src/person_observation_node.cpp
+?? ros2_ws/src/companionbot_perception/native/src/person_observation_recorder.cpp
+?? ros2_ws/src/companionbot_perception/native/test/person_geometry_test.cpp
+?? ros2_ws/src/companionbot_perception/scripts/rgbd_detector.in
+?? ros2_ws/src/companionbot_simulation/companionbot_simulation/core/rgbd_scene.py
+?? ros2_ws/src/companionbot_simulation/companionbot_simulation/ros/rgbd_source.py
+?? ros2_ws/src/companionbot_simulation/companionbot_simulation/runtime/rgbd.py
+?? ros2_ws/src/companionbot_simulation/companionbot_simulation/runtime/spatial_trace.py
+?? ros2_ws/src/companionbot_social_navigation/
+?? scripts/flash_firmware.sh
+?? scripts/hardware_env.sh
+?? scripts/hardware_pi_build.sh
+?? scripts/hardware_pi_prepare.sh
+?? tests/test_commissioning_checks.py
+?? tests/test_encounter_rgbd_geometry.py
+?? tests/test_hardware_budget.py
+?? tests/test_hardware_calibration.py
+?? tests/test_hardware_profile.py
+?? tests/test_hardware_rgbd.py
+?? tests/test_observable_encounters.py
+?? tests/test_rgbd_performance_analysis.py
+?? tests/test_rgbd_posthoc_evaluation.py
+?? tests/test_rgbd_sensor.py
+?? tests/test_rgbd_surface_qualification.py
+?? tests/test_social_navigation_config.py
+?? tests/test_social_reliability_analysis.py
+?? tests/test_spatial_runtime_trace.py
+?? tests/test_stationary_hardware_proposal.py
+?? tools/embedded/configure_hardware.py
+?? tools/embedded/fetch_imu.py
+?? tools/embedded/firmware_identity.py
+?? tools/embedded/firmware_manifest.py
+?? tools/embedded/flash_firmware.py
+?? tools/embedded/motor_bench.py
+?? tools/hardware/
+?? tools/verification/analyze_rgbd_performance.py
+?? tools/verification/analyze_social_braking_prior.py
+?? tools/verification/analyze_social_reliability.py
+?? tools/verification/analyze_social_shadow.py
+?? tools/verification/analyze_spatial_runtime_trace.py
+?? tools/verification/audit_rgbd_baseline.py
+?? tools/verification/audit_rgbd_roi.py
+?? tools/verification/audit_social_release.py
+?? tools/verification/classify_encounter_occlusion.py
+?? tools/verification/encounter_rgbd_geometry.py
+?? tools/verification/evaluate_encounter_rgbd.py
+?? tools/verification/evaluate_rgbd_posthoc.py
+?? tools/verification/generate_rgbd_qualification.py
+?? tools/verification/observable_encounters.py
+?? tools/verification/qualify_encounter_rgbd_online.py
+?? tools/verification/qualify_rgbd_surfaces.py
+?? tools/verification/qualify_rgbd_timeliness.py
+?? tools/verification/run_encounter_rgbd_cadence.py
+?? tools/verification/summarize_observable_encounters.py
+?? tools/verification/summarize_rgbd_qualification.py
+?? tools/verification/summarize_spatial_runtime_campaign.py
+?? tools/verification/verify_hardware_motion.py
+?? tools/verification/verify_rgbd_pipeline.py
+?? tools/verification/verify_rgbd_protocol.py
+?? tools/verification/verify_rgbd_recorder.py
+?? tools/verification/verify_social_deadline_action.py
+?? tools/verification/verify_social_gate0.py
+?? tools/verification/verify_social_gate0_time.py
+?? tools/verification/verify_social_planning.py
+?? tools/verification/verify_social_regression.py
+?? tools/verification/verify_social_resource_pairs.py
+?? tools/verification/verify_social_scene_preflight.py
+?? tools/verification/verify_social_shadow.py
+?? tools/verification/verify_spatial_executor_order.cpp
+?? tools/verification/verify_spatial_executor_order.py
+?? tools/verification/verify_spatial_runtime_integrity.py

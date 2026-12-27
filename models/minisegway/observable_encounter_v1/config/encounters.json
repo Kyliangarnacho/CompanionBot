@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "purpose": "Fixed reproducible dynamic Bookstore encounters; offline labels never runtime input",
+  "registration": "Frozen before full visibility/detector campaign; positions selected from geometry-only corridor preflight",
+  "reference_run": "models/minisegway/spatial_runtime_integrity/results/stability_campaign/run_01_60s",
+  "camera_config": "models/minisegway/rgbd_foundation/config/rgbd_camera.json",
+  "sample_rate_hz": 2.0,
+  "sampled_denominator_only": true,
+  "source_actor_pose_quantum_s": 0.016,
+  "visible_pixel_definition": "Nearest actor-only native skinned depth agrees with same-source complete rendered depth within inherited diagnostic 0.01m and 0.2..8m range",
+  "visible_person_pixel_min": 1,
+  "usable_view_diagnostic_pixel_min": 100,
+  "collision_rule": "Original 0.2m radius/1.7m tall actor capsule must not penetrate any original world/robot/other actor geom; support floor excluded, exact MuJoCo distance queried at every16ms actor route update; no simulation contact-only shortcut",
+  "sustained_visible_requirement_s": 20.0,
+  "decision": "Preserve all scene outcomes; no route changes after campaign. 2Hz samples cannot certify 200ms freshness or continuous visibility.",
+  "scenes": [
+    {
+      "id": "dev_sustained",
+      "split": "development",
+      "kind": "sustained",
+      "runtime_config": "models/minisegway/observable_encounter_v1/config/dev_sustained.json",
+      "duration_s": 40.0,
+      "seed": 42,
+      "expected_qualification": "Actual visibility and collisions must be measured; routes never retuned from detector outcomes",
+      "runtime_config_sha256": "7116c0b9f4fc1acc8501b0afa293666e7c16618578008ff8cc19b08484301e6c"
+    },
+    {
+      "id": "dev_shelf_crossing",
+      "split": "development",
+      "kind": "shelf_crossing",
+      "runtime_config": "models/minisegway/observable_encounter_v1/config/dev_shelf_crossing.json",
+      "duration_s": 40.0,
+      "seed": 42,
+      "expected_qualification": "Actual visibility and collisions must be measured; routes never retuned from detector outcomes",
+      "runtime_config_sha256": "a6493a0f3c3a12ad181fe9a254bc20a1286a939857a695a07e6116d9e8539f1b"
+    },
+    {
+      "id": "dev_stop_wait_leave",
+      "split": "development",
+      "kind": "stop_wait_leave",
+      "runtime_config": "models/minisegway/observable_encounter_v1/config/dev_stop_wait_leave.json",
+      "duration_s": 40.0,
+      "seed": 42,
+      "expected_qualification": "Actual visibility and collisions must be measured; routes never retuned from detector outcomes",
+      "runtime_config_sha256": "c727c961050c70bd28d161d102170b5bfad54eb8ace06f96ac6793f5745f8de6"
+    },
+    {
+      "id": "dev_two_crossing",
+      "split": "development",
+      "kind": "two_crossing",
+      "runtime_config": "models/minisegway/observable_encounter_v1/config/dev_two_crossing.json",
+      "duration_s": 40.0,
+      "seed": 42,
+      "expected_qualification": "Actual visibility and collisions must be measured; routes never retuned from detector outcomes",
+      "runtime_config_sha256": "c99d5dc96f1ab95415c0280ee6d2de302a18e719a13dd54369009b42a027eeb1"
+    },
+    {
+      "id": "dev_empty",
+      "split": "development",
+      "kind": "empty",
+      "runtime_config": "models/minisegway/observable_encounter_v1/config/dev_empty.json",
+      "duration_s": 40.0,
+      "seed": 42,
+      "expected_qualification": "Actual visibility and collisions must be measured; routes never retuned from detector outcomes",
+      "runtime_config_sha256": "4113bd28dcdbaea3e5e8260f873bf9453a21e5b6362c65e9bbacf12f4f1db14d"
+    },
+    {
+      "id": "dev_visibility_loss",
+      "split": "development",
+      "kind": "visibility_loss",
+      "runtime_config": "models/minisegway/observable_encounter_v1/config/dev_visibility_loss.json",
+      "duration_s": 40.0,
+      "seed": 42,
+      "expected_qualification": "Actual visibility and collisions must be measured; routes never retuned from detector outcomes",
+      "runtime_config_sha256": "e56833a543c23dec0bd02df1b1831579491e33813643f7afdeeea138a3a71c69"
+    },
+    {
+      "id": "test_sustained",
+      "split": "heldout",
+      "kind": "sustained",
+      "runtime_config": "models/minisegway/observable_encounter_v1/config/test_sustained.json",
+      "duration_s": 40.0,
+      "seed": 42,
+      "expected_qualification": "Actual visibility and collisions must be measured; routes never retuned from detector outcomes",
+      "runtime_config_sha256": "c49d68ece54447cf3ed68de49e066cbbcaf06c781a46732a77c45ff10683d05e"
+    },
+    {
+      "id": "test_shelf_crossing",
+      "split": "heldout",
+      "kind": "shelf_crossing",
+      "runtime_config": "models/minisegway/observable_encounter_v1/config/test_shelf_crossing.json",
+      "duration_s": 40.0,
+      "seed": 42,
+      "expected_qualification": "Actual visibility and collisions must be measured; routes never retuned from detector outcomes",
+      "runtime_config_sha256": "4561f36b0cbed34b7b2de1d1b46215378d7ee5895a0d5c54d1974035c2bde49e"
+    },
+    {
+      "id": "test_stop_wait_leave",
+      "split": "heldout",
+      "kind": "stop_wait_leave",
+      "runtime_config": "models/minisegway/observable_encounter_v1/config/test_stop_wait_leave.json",
+      "duration_s": 40.0,
+      "seed": 42,
+      "expected_qualification": "Actual visibility and collisions must be measured; routes never retuned from detector outcomes",
+      "runtime_config_sha256": "f8a905fcfe293b0d24904583b1a54caccf41c0d90b0e8001d695f56fd5875a58"
+    },
+    {
+      "id": "test_two_crossing",
+      "split": "heldout",
+      "kind": "two_crossing",
+      "runtime_config": "models/minisegway/observable_encounter_v1/config/test_two_crossing.json",
+      "duration_s": 40.0,
+      "seed": 42,
+      "expected_qualification": "Actual visibility and collisions must be measured; routes never retuned from detector outcomes",
+      "runtime_config_sha256": "ba06f65542cfcfcd354c0f837035ee3ab78587c87036588533dcb618432a8dcb"
+    },
+    {
+      "id": "test_empty",
+      "split": "heldout",
+      "kind": "empty",
+      "runtime_config": "models/minisegway/observable_encounter_v1/config/test_empty.json",
+      "duration_s": 40.0,
+      "seed": 42,
+      "expected_qualification": "Actual visibility and collisions must be measured; routes never retuned from detector outcomes",
+      "runtime_config_sha256": "4113bd28dcdbaea3e5e8260f873bf9453a21e5b6362c65e9bbacf12f4f1db14d"
+    },
+    {
+      "id": "test_visibility_loss",
+      "split": "heldout",
+      "kind": "visibility_loss",
+      "runtime_config": "models/minisegway/observable_encounter_v1/config/test_visibility_loss.json",
+      "duration_s": 40.0,
+      "seed": 42,
+      "expected_qualification": "Actual visibility and collisions must be measured; routes never retuned from detector outcomes",
+      "runtime_config_sha256": "9aec65cd0b4ccdaba382347754ec612226d910b1fbc2cbeaa3540aa342b71d09"
+    }
+  ]
+}

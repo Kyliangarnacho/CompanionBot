@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "project": "Spatial Runtime Integrity and RGB-D Observation Qualification",
+  "status": "FINITE_ENGINEERING_COMPLETE_NO_GO",
+  "social_motion_qualified": false,
+  "formal_authorization_file_changed": false,
+  "motion_qualification_is_not_motion_authority": true,
+  "gate_a": {
+    "status": "BOUNDED_SOURCE_STABILITY_PASSED_HISTORICAL_CAUSES_UNRESOLVED",
+    "historical_a_actual_root_cause": null,
+    "historical_b_actual_root_cause": null,
+    "b_executor_clock_mechanism_reproduced": true,
+    "mechanism_is_historical_attribution": false,
+    "production_root_cause_fix": "none; opt-in bounded diagnostics only",
+    "source_gap_limit_ns": 120000000,
+    "independent_short_runs": 10,
+    "short_window_s": 60,
+    "independent_long_runs": 2,
+    "long_window_s": 180,
+    "total_source_duration_s": 960,
+    "source_snapshots": 48000,
+    "published_and_reader_accepted": 47999,
+    "latest_slot_overwrites": 1,
+    "writer_identity_gap_events": 0,
+    "max_observed_source_gap_ns": 40000000,
+    "max_observed_producer_host_gap_ns": 954984829,
+    "future_source_gap_bound_ns": null,
+    "linux_hard_realtime_qualified": false
+  },
+  "gate_b": {
+    "status": "BOUNDED_INDEPENDENT_DATASET_ESTABLISHED_CONTINUITY_UNQUALIFIED",
+    "archived_saved_frames": 93,
+    "archived_evaluated_frames": 90,
+    "archived_unassociated_frames": 3,
+    "independent_frames": 24,
+    "independent_development_scenes": 6,
+    "independent_heldout_scenes": 6,
+    "policy_roi_evaluations": 416,
+    "archived_skin_frames_vertex_exact": 51,
+    "pixel_label_scope": "every original stride-2 ROI sample; unsampled pixels uncertified",
+    "truth_input_to_runtime": false,
+    "temporal_coverage": "real ID disappearance/new ID and exact-frame same-actor endpoints; no dense identity or mid-run epoch qualification",
+    "production_subgate_native_comparable_candidates": 159,
+    "production_subgate_native_gate_disagreements": 0,
+    "production_subgate_uncomparable_candidates": 18
+  },
+  "gate_c": {
+    "status": "ONE_PRE_REGISTERED_CANDIDATE_OFFLINE_IMPROVED_NOT_PROMOTED",
+    "candidate": "previous_narrow ROI 35-65 percent x,20-45 percent y",
+    "candidate_count": 1,
+    "production_geometry_changed": false,
+    "heldout_offline_subgate_baseline_accepted": 0,
+    "heldout_offline_subgate_candidate_accepted": 7,
+    "heldout_candidates": 17,
+    "full_online_candidate_tested": false,
+    "candidate_runtime_hz": null,
+    "candidate_full_graph_cpu_rss": null,
+    "additional_candidate_search_stopped": true
+  },
+  "gate_d": {
+    "status": "NOT_QUALIFIED",
+    "source_and_host_ttl_s": 0.2,
+    "required_per_visible_person_fresh_costmap_cycle_fraction": 0.95,
+    "current_profile": "original 640x480 8Hz RGB-D",
+    "actual_60s_valid_position_frames": 42,
+    "actual_60s_valid_position_frame_hz": 0.7,
+    "actual_60s_local_fresh_surface_cycles": [
+      32,
+      649
+    ],
+    "actual_60s_global_fresh_surface_cycles": [
+      0,
+      131
+    ],
+    "actual_180s_valid_position_frames": [
+      41,
+      42
+    ],
+    "actual_180s_right_censored_no_new_position_interval_s": 169.374,
+    "censored_interval_is_proven_continuous_visibility": false,
+    "individual_live_cycle_visibility_fraction": null,
+    "actual_source_specific_planner_read_age_s": null,
+    "global_cache_cycle_s": 0.5,
+    "new_sensor_mode_trials": 0,
+    "all_d435_modes_ruled_out": false
+  },
+  "regression": {
+    "final_required_checks_passed": true,
+    "pytest": {
+      "tests": 665,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "initial_tests_phase_passed": false,
+    "initial_fixture_failure_preserved": true,
+    "colcon": {
+      "tests": 801,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0
+    },
+    "original_five_native_suites_passed": true,
+    "original_slam_82s_passed": true,
+    "original_formal_nav2_60s_action_passed": true,
+    "original_pending_resume_cancel_passed": true,
+    "original_spatial_and_rgbd_dds_passed": true,
+    "frozen_files_unchanged": 1003,
+    "protected_inputs_unchanged": 47,
+    "historical_strict_safety_time_parity": "FAIL unchanged, not redefined",
+    "historical_added_cpu_budget": "FAIL unchanged, not recertified"
+  },
+  "conditional_social_physical_ablation_executed": false,
+  "next_social_navigation_stage": "NO_GO",
+  "remaining_blockers": [
+    "Historical A transport/middleware/scheduling drop location and historical B actual cause unresolved",
+    "Dense physical identity/occlusion/epoch continuity and calibrated uncertainty unqualified",
+    "Per-visible-person live coverage and actual planner read freshness unqualified",
+    "Social-unavailable deadline through existing authority not implemented or validated"
+  ],
+  "physical_hardware": {
+    "D435_validated": false,
+    "Pi5_validated": false,
+    "STM32G474_physical_io_validated": false,
+    "GUI_human_validation": false
+  },
+  "input_artifact_sha256": {
+    "models/minisegway/spatial_runtime_integrity/config/experiments.json": "fa1df9abd565a385320ab2160765895f19cacf3d6085fbd24fa697fadd2765f6",
+    "models/minisegway/spatial_runtime_integrity/config/rgbd_qualification.json": "f7236e0293ba8210f3b7a0dd3bce16c87d41f7740e08b35f25af0cb8ab3403e4",
+    "models/minisegway/spatial_runtime_integrity/results/stability_campaign/summary.json": "af766060a47411f3296e2c9cf98aed749f3dd6e736c1fe82d114b063b1086ce3",
+    "models/minisegway/spatial_runtime_integrity/results/campaign_analysis/summary.json": "3a31a7f000379477e26396a65a1ee59b51f330c7fb6e803686754374100536cc",
+    "models/minisegway/spatial_runtime_integrity/results/rgbd_dataset/qualification_review_final.json": "31fa3725dd43c9af9d038099cd384ba40708c36f815940e78096d9363c091a1a",
+    "models/minisegway/spatial_runtime_integrity/results/rgbd_findings.json": "93166e18ef45abddb501a8dd274b215205c3b1d9ec04bc0a51a36d686098a739",
+    "models/minisegway/spatial_runtime_integrity/results/rgbd_temporal_coverage.json": "58ffcd656bdc9a1c273b92e41c8c200b0d5120b7c06ab5b1b1be8aa7ae93f485",
+    "models/minisegway/spatial_runtime_integrity/results/rgbd_geometry_native_alignment.json": "875706336947d870d0b4ae9314a0716d7b7d2ae724a7b0dafbf51075c28a02ed",
+    "models/minisegway/spatial_runtime_integrity/results/rgbd_current_shadow_timeliness.json": "e76f3cc787567936a7b0cac2751c99cc83b02d95c9edd4e7a17455b10fc85a99",
+    "models/minisegway/spatial_runtime_integrity/results/regression/pytest_after_fixture.xml": "6f7f48a8759c73eced9e3b2920850662adecae7d5e720b225476d8ab3476a879",
+    "models/minisegway/spatial_runtime_integrity/results/regression/tests_summary.json": "4b7ae40b9c85462b86e70f15b38520982b2f8aaeb9c2718f2c3e23c1b58cfd17",
+    "models/minisegway/spatial_runtime_integrity/results/regression/native_summary.json": "4ec6858b9ff5328cac513830f98fdea499566c8e4e253fc6ce28b3310eff5b6f",
+    "models/minisegway/spatial_runtime_integrity/results/regression/physical_summary.json": "008904cca7c9defbc70debc373ccb6a7f6276b194cb17cb7bf9fd35e87d3f740",
+    "models/minisegway/spatial_runtime_integrity/results/regression/extra_summary.json": "62b3d2715d95d017315cae7b69df9d771aa55816be2a43b4b8d2c1e25a5fe6cf",
+    "models/minisegway/spatial_runtime_integrity/results/regression/colcon_test_result.txt": "5a18245f8cf4e4416f2d5c03ef40e14de0f17d69afbd20ba3678e13f821bf1a9",
+    "models/minisegway/spatial_runtime_integrity/results/release_audit_final.json": "03d622109f65136bc20eb4d0dbdebf16a3c00d3cd889bfcad6825e3e84a2441e",
+    "ros2_ws/src/companionbot_bringup/config/social_motion_qualification.json": "ebdac9e08177fa3e4dc9c227677f9cbdc4afbe94fc323da220a0a8536a1e1e89"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "mass_cap_kg": 1,
+  "per_side_static_reaction_n": 4.905,
+  "force_lever_m": 0.02,
+  "shaft_diameter_m": 0.004,
+  "static_bending_stress_mpa": 15.613099917314933,
+  "three_times_reaction_bending_stress_mpa": 46.8392997519448,
+  "nominal_budget_kg": 0.888306,
+  "bearing_radial_life_rating_available": false,
+  "shaft_material_tested": false,
+  "hardware_verified": false,
+  "scope": "Structural screen for this <=1kg light robot only; not a bearing life or shock certification",
+  "incoming": [
+    "shaft play/straightness",
+    "hand-turn smoothness",
+    "hub grip>=8mm",
+    "wheel/bracket dynamic gap>=2mm",
+    "weigh assembled mass<=1kg",
+    "recheck noise/play/temperature after protected low-speed test"
+  ]
+}

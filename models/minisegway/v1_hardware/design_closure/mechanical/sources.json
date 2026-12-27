@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "third_party_CAD_copied_into_repository": false,
+  "third_party_source_files_copied_into_repository": false,
+  "sources": [
+    {
+      "id": "POL_FAQ",
+      "url": "https://www.pololu.com/product/4753/faqs",
+      "accessed": "2026-11-01",
+      "type": "manufacturer FAQ",
+      "facts": [
+        "37D output radial/axial load has not been characterized in detail; practical advice around1-1.5kgf/motor",
+        "For loads above that, manufacturer suggests decoupling by external transmission",
+        "shaft is hardened stainless steel, but no fatigue allowable or bearing life curve supplied"
+      ],
+      "decision": "Reject direct hanging wheel A at static body load>2.25kgf/side; do not reinterpret advice as guaranteed load rating"
+    },
+    {
+      "id": "POL_MOTOR_DRAWING",
+      "url": "https://www.pololu.com/file/0J1735/37d-metal-gearmotors-dimension-diagram.pdf",
+      "drawing_date": "2020-01-10",
+      "page": 2,
+      "accessed": "2026-11-01",
+      "sha256": "1628c15b18667a3aa5f699fb8f1806f7808a01c6de7ee87e38e963f173ae9e86",
+      "facts": [
+        "50:1 gearbox axial24mm; motor30.7mm; encoder housing15.4mm; total70.1mm excluding front boss/shaft",
+        "gearbox front to boss front6mm; free shaft16mm; front to tip22mm",
+        "output shaft offset7mm from gearbox case center",
+        "6xM3 threads maximum3mm insertion"
+      ],
+      "decision": "Borrow manufacturer datums; Adapt explicit case/output frame; Reject old ambiguous face95 as manufacturing datum"
+    },
+    {
+      "id": "POL_BRACKET",
+      "url": "https://www.pololu.com/file/0J653/1995-37D-machined-bracket.pdf",
+      "drawing_date": "2013-08-02",
+      "accessed": "2026-11-01",
+      "sha256": "6a854a8de72d3ed3ea24d58b24d8ffe5e2a02927bff9e0fc105a08bb12c0456d",
+      "facts": [
+        "36.8mm case diameter geometry,6.5mm plate thickness",
+        "three M3 bottom mounts at14.8mm pitch,center at3.3mm across6.5mm thickness",
+        "face six M3 clearance at radius15.5mm"
+      ],
+      "decision": "Borrow exact bracket interface; Reject conversion to base hole translation until motor angle,datum,shim and edge distance are settled"
+    },
+    {
+      "id": "POL_HUB",
+      "url": "https://www.pololu.com/file/0J667/1999-6mm-m3-hub-dimensions.pdf",
+      "drawing_date": "2013-08-05",
+      "accessed": "2026-11-01",
+      "sha256": "4ed762e5c68b95a267903c7153095700a18d9b02707ccb3b075462f077c4f856",
+      "facts": [
+        "outer flange diameter25.4mm; boss diameter12mm",
+        "flange5mm plus boss4.2mm gives9.2mm total axial thickness",
+        "6mm bore; six M3 wheel mount threads, two M3 set screws"
+      ],
+      "decision": "Borrow interface and corrected9.2mm axial dimension; Reject reading12mm boss diameter as axial length; hub slip qualification remains absent"
+    },
+    {
+      "id": "POL_HUB_SPEC",
+      "url": "https://www.pololu.com/product/1999/specs",
+      "accessed": "2026-11-01",
+      "facts": [
+        "25.4mm diameter x9.2mm thick;6.8g without set screws"
+      ],
+      "decision": "Cross-check manufacturer drawing"
+    },
+    {
+      "id": "POL_WHEEL",
+      "url": "https://www.pololu.com/file/0J1708/pololu-wheel-dimensions.pdf",
+      "drawing_date": "2019-09-12",
+      "page": 6,
+      "accessed": "2026-11-01",
+      "sha256": "08eb3e501bdc41329dc299361dba27a9835f1fb9dbdd0f806ba637fcecc7f9cd",
+      "facts": [
+        "90mm overall diameter with10mm silicone tire; ABS wheel",
+        "wheel body axial6.5mm,overall axial projection11.8mm; not interchangeable with tire width",
+        "six3.1mm holes allow M3/#4-40; not a wheel radial-fatigue rating"
+      ],
+      "decision": "Borrow mechanical compatibility; Reject envelope/tire width as proof of mounting-plane offset or load rating"
+    },
+    {
+      "id": "SKF_626",
+      "url": "https://cdn.skfmediahub.skf.com/api/public/0901d196802809de/pdf_preview_medium/0901d196802809de_pdf_preview_medium.pdf",
+      "accessed": "2026-11-01",
+      "type": "manufacturer single-row bearing catalogue",
+      "facts": [
+        "626-2RSH:6x19x6mm,C2340N,C0950N,mass8.3g"
+      ],
+      "decision": "Borrow rating and exact envelope for one B screening; Reject bearing catalog rating as complete shaft,housing,coupling,wheel or mission-life qualification"
+    },
+    {
+      "id": "NBK_MOM15",
+      "url": "https://www.nbk1560.com/en/products/coupling/couplicon/oldham/MOM/MOM-15/MOM-15-6-6/",
+      "accessed": "2026-11-01",
+      "facts": [
+        "MOM-15-6-6:OD15mm,total16.6mm;two6mm bores;3.3Nm body rated6.6Nm maximum;2000rpm",
+        "rated body torque is separate from bore-specific slip torque; periodic grease required",
+        "mass15g given for largest bore;not exact6mm-bore weighing"
+      ],
+      "decision": "Adapt one finite coaxial support candidate; Reject evaluated serial stack at220mm track; no grease/slip life or installation release"
+    },
+    {
+      "id": "PI_DRAWING",
+      "url": "https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-mechanical-drawing.pdf",
+      "accessed": "2026-11-01",
+      "facts": [
+        "85x56mm board and58x49 mounting reference",
+        "manufacturer explicitly marks dimensions approximate/reference only,not for producing production data"
+      ],
+      "decision": "Adapt reference mounting holes with HOLD layer; Reject automatic production qualification"
+    },
+    {
+      "id": "CQ_DOC",
+      "url": "https://cadquery.readthedocs.io/en/latest/importexport.html",
+      "accessed": "2026-11-01",
+      "facts": [
+        "Python source is parametric;STEP/DXF neutral exchange files alone do not carry parametric history",
+        "STEP supports unit-aware BREP import/export"
+      ],
+      "decision": "Borrow library STEP roundtrip and shape validity,adapt own plates only;Reject STL as manufacturing source",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "CQ_IMPLEMENTATION",
+      "version": "2.8.0",
+      "files": [
+        {
+          "path": "/home/kylian/projects/CompanionBot/.venv/lib/python3.12/site-packages/cadquery/occ_impl/importers/__init__.py",
+          "sha256": "f4f9605e824c59398d78c313bc0ee6d857e9f8ad45604fa3f67341aa59512934"
+        },
+        {
+          "path": "/home/kylian/projects/CompanionBot/.venv/lib/python3.12/site-packages/cadquery/occ_impl/exporters/__init__.py",
+          "sha256": "af15223c3ae0f2c4113b5d29a0c3b21401602b966dcbd5d56aacc696162a8472"
+        }
+      ],
+      "reviewed_symbols": [
+        "importStep:STEPControl_Reader,status,TransferRoot,Shape.cast",
+        "export:STEP branch Shape.exportStep;DXF exportDXF"
+      ],
+      "decision": "Borrow actual installed reader/exporter;perform solid and volume checks independent of file existence",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "EZDXF",
+      "url": "https://ezdxf.readthedocs.io/en/stable/drawing/management.html",
+      "accessed": "2026-11-01",
+      "version": "1.4.5",
+      "facts": [
+        "DXF file units are explicit INSUNITS;readfile and audit inspect actual entities"
+      ],
+      "decision": "Borrow maintained DXF writer/readfile/audit;Adapt CUT/DRILL/HOLD layers;do not mark missing holes as zero/identity",
+      "license": "MIT"
+    }
+  ]
+}

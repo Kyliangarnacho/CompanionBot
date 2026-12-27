@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "physical_rgbd_time_calibration_accepted": false,
+  "camera_serial": "",
+  "host_clock_id": "",
+  "camera_clock_domain": "hardware_clock",
+  "mapping_id": "",
+  "device_anchor_s": 0.0,
+  "ros_anchor_ns": 0,
+  "scale": 1.0,
+  "device_valid_from_s": 0.0,
+  "device_valid_until_s": 0.0,
+  "uncertainty_s": -1.0,
+  "synchronization_bound_s": -1.0,
+  "depth_counter_minus_color": 0,
+  "evidence_files": [],
+  "note": "Template only. Populate measured device/current host epoch and SHA256-bound timing evidence. Never accept merely because enable_sync is true or headers are equal."
+}

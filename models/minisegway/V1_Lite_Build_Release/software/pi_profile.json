@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "platform": "raspberry-pi-5-ubuntu-24.04-jazzy",
+  "mcu_device": "/dev/companionbot/mcu",
+  "mcu_usb_serial": "",
+  "mcu_baud": 921600,
+  "geometry_id": "cbeb684c50a6c0be38a2eca4c2cbc26cfe1c0299217981ec3659c91152089569",
+  "publish_device_spatial": false,
+  "imu_source_uncertainty_s": -1.0,
+  "motion_enabled": false,
+  "calibration_file": "models/minisegway/V1_Lite_Build_Release/cost_revision/software/geometry/sensor_calibration.template.json",
+  "geometry_config": "models/minisegway/V1_Lite_Build_Release/cost_revision/software/geometry/geometry.json",
+  "robot_description_file": "models/minisegway/V1_Lite_Build_Release/cost_revision/software/geometry/robot.urdf",
+  "navigation_geometry_config": "",
+  "navigation_bindings": "",
+  "catalog_file": "",
+  "task_navigation_enabled": false,
+  "hardware_variant": "v1_lite",
+  "hardware_configuration_id": "v1-lite-a-jga25-drv8833-2s-20261107",
+  "hardware_match_file": "models/minisegway/V1_Lite_Build_Release/software/hardware_match.json"
+}

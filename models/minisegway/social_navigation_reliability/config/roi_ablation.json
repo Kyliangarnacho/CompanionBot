@@ -1,0 +1,32 @@
+{
+  "scope": "offline exact same measured RGB/Depth and detected boxes; never a runtime geometry option",
+  "legacy_roi_normalized": [
+    0.3,
+    0.7,
+    0.2,
+    0.65
+  ],
+  "candidate_roi_normalized": [
+    0.35,
+    0.65,
+    0.2,
+    0.45
+  ],
+  "unchanged_gates": {
+    "minimum_samples": 12,
+    "minimum_valid_fraction": 0.65,
+    "minimum_median_support_fraction": 0.8,
+    "max_depth_mad_m": 0.1,
+    "support_half_width_m": "max(0.08,0.03*median)"
+  },
+  "promotion_requires": {
+    "position_ray_rmse_max_m": 0.03,
+    "position_ray_abs_p95_max_m": 0.09,
+    "source_wall_age_max_s": 0.2,
+    "motion_coverage_min": 0.95,
+    "quality_on_independent_samples": true,
+    "candidate_not_promoted_by_higher_valid_count_alone": true
+  },
+  "basis": "original RGB-D geometry quality targets + social V1 coverage; candidate narrows overly broad torso/hip support without changing depth model or gates",
+  "first_frame_used_for_hypothesis_only_sequence": 0
+}

@@ -1,0 +1,55 @@
+scope,from_module,from_pad,to_module,to_pad,nucleo_header,wire,assembly_note
+A+B,2S protected battery,P+ / discharge+,F1 main fuse,5A DC input,,18AWG red,BMS common charge/discharge port; fuse close to battery; never substitute3S
+A+B,F1 main fuse,output,S1 main switch,common,,18AWG red,
+A+B,S1 main switch,RUN output,motor branch fuse F3,2A DC input,,18AWG red,
+A+B,F3 motor fuse,output,DRV8833 module,VCC,,20AWG red,"2S6.4..8.4V only, module max10V; VM is not logic3.3V"
+A+B,S1 main switch,RUN output,5V5A DC-DC,IN+,,18AWG red,
+A+B,battery,P- / discharge-,star ground,GND,,18AWG black,"One common reference; motor return goes directly here, not through MCU ground"
+A+B,star ground,GND,DRV8833 module,GND,,20AWG black,
+A+B,star ground,GND,5V5A DC-DC,IN-,,20AWG black,
+A+B,star ground,GND,5V5A DC-DC,OUT-,,20AWG black,
+A+B,DRV8833 module,VCC,C1 low-ESR capacitor,2200uF16V +,,20AWG red,Directly at driver; observe polarity; not on far side of a disconnect diode
+A+B,C1 low-ESR capacitor,-,star ground,GND,,20AWG black,
+A+B,DRV8833 module,VCC,Rbleed,10k0.25W end1,,24AWG,Rbleed end2 GND; wait2min and measure before touching after switchOFF
+A,5V5A DC-DC,OUT+ fixed5V,F2 logic fuse,4A DC input,,2x20AWG red,
+A,F2 logic fuse,output,Pi5 2x20 terminal cap,physical pins2 AND4 (+5V),,2x20AWG red,Keyed/screwed terminal cap; do not power USB-C simultaneously
+A,DC-DC OUT- / star,GND,Pi5 2x20 terminal cap,physical pins6 AND9 (GND),,2x20AWG black,
+A,Pi5,USB-A data port,NUCLEO-G474RE,CN1 ST-LINK USB,,USB-A to micro-B data cable,"9216008N1 VCP; JP5[1-2], no second E5V supply"
+A,Pi5,dedicated FAN connector,SC1148,factory4pin fan plug,,supplied cable,Do not shift plug onto GPIO
+B only,DC-DC,OUT+ through1A logic fuse,NUCLEO-G474RE,E5V,CN7-6,22AWG red,JP5[5-6] only; JP6 ON; Pi/USB host supply absent during movement
+B only,DC-DC,OUT-,NUCLEO-G474RE,GND,CN7-8,22AWG black,
+A+B,NUCLEO-G474RE,3V3,GY-521 MPU6050,VCC,CN7-16,24AWG signal,Module supply3.3V; verify actual chip rail and pullup voltage before first read
+A+B,NUCLEO-G474RE,GND,GY-521 MPU6050,GND,CN10-9,24AWG signal,Module supply3.3V; verify actual chip rail and pullup voltage before first read
+A+B,GY-521 MPU6050,SCL,NUCLEO-G474RE,PB8 I2C1 AF4,CN10-3,24AWG signal,"I2C400kHz, short<100mm; SCL/SDA each2.2k pullup3.3V; INT pushpull DRDY; SB33ON/JP7OFF"
+A+B,GY-521 MPU6050,SDA,NUCLEO-G474RE,PB9 I2C1 AF4,CN10-5,24AWG signal,"I2C400kHz, short<100mm; SCL/SDA each2.2k pullup3.3V; INT pushpull DRDY; SB33ON/JP7OFF"
+A+B,GY-521 MPU6050,INT,NUCLEO-G474RE,PC4 EXTI4,CN10-34,24AWG signal,"I2C400kHz, short<100mm; SCL/SDA each2.2k pullup3.3V; INT pushpull DRDY; SB33ON/JP7OFF"
+A+B,GY-521 MPU6050,AD0,star ground,GND,,24AWG signal,7bit I2C0x68; XDA/XCL unconnected; no SPI
+A+B,NUCLEO-G474RE,3V3,left JGA25 encoder,VCC / blue,CN7-16,24AWG signal,Selected3.3V-encoder variant only; do not feed5V A/B into these wires
+A+B,star ground,GND,left JGA25 encoder,GND / green,,24AWG signal,
+A+B,left JGA25 encoder,A / yellow,NUCLEO-G474RE,PA0 TIM2_CH1 AF1,CN7-28,24AWG signal,Verify supplied cable drawing/continuity;12 singlechannel cycles ×4×21.3 nominal1022.4/outputrev; actual1turn calibrates
+A+B,left JGA25 encoder,B / white,NUCLEO-G474RE,PA1 TIM2_CH2 AF1,CN7-30,24AWG signal,Verify supplied cable drawing/continuity;12 singlechannel cycles ×4×21.3 nominal1022.4/outputrev; actual1turn calibrates
+A+B,DRV8833 module,OUT1,left JGA25 motor,M+ / red,,22AWG twisted motor pair,Polarity is a starting wiring convention; stand test verifies left/right signs
+A+B,DRV8833 module,OUT2,left JGA25 motor,M- / black,,22AWG twisted motor pair,Polarity is a starting wiring convention; stand test verifies left/right signs
+A+B,NUCLEO-G474RE,3V3,right JGA25 encoder,VCC / blue,CN7-16,24AWG signal,Selected3.3V-encoder variant only; do not feed5V A/B into these wires
+A+B,star ground,GND,right JGA25 encoder,GND / green,,24AWG signal,
+A+B,right JGA25 encoder,A / yellow,NUCLEO-G474RE,PA6 TIM3_CH1 AF2,CN10-13,24AWG signal,Verify supplied cable drawing/continuity;12 singlechannel cycles ×4×21.3 nominal1022.4/outputrev; actual1turn calibrates
+A+B,right JGA25 encoder,B / white,NUCLEO-G474RE,PA7 TIM3_CH2 AF2,CN10-15,24AWG signal,Verify supplied cable drawing/continuity;12 singlechannel cycles ×4×21.3 nominal1022.4/outputrev; actual1turn calibrates
+A+B,DRV8833 module,OUT3,right JGA25 motor,M+ / red,,22AWG twisted motor pair,Polarity is a starting wiring convention; stand test verifies left/right signs
+A+B,DRV8833 module,OUT4,right JGA25 motor,M- / black,,22AWG twisted motor pair,Polarity is a starting wiring convention; stand test verifies left/right signs
+A+B,NUCLEO-G474RE,PA8 TIM1_CH1 AF6,DRV8833 module,IN1,CN10-23,24AWG signal,"20kHz; samebridge bothCCR0 before reversal; inputs are3.3V, no PH/EN4035 wiring"
+A+B,NUCLEO-G474RE,PA9 TIM1_CH2 AF6,DRV8833 module,IN2,CN10-21,24AWG signal,"20kHz; samebridge bothCCR0 before reversal; inputs are3.3V, no PH/EN4035 wiring"
+A+B,NUCLEO-G474RE,PA10 TIM1_CH3 AF6,DRV8833 module,IN3,CN10-33,24AWG signal,"20kHz; samebridge bothCCR0 before reversal; inputs are3.3V, no PH/EN4035 wiring"
+A+B,NUCLEO-G474RE,PA11 TIM1_CH4 AF11,DRV8833 module,IN4,CN10-14,24AWG signal,"20kHz; samebridge bothCCR0 before reversal; inputs are3.3V, no PH/EN4035 wiring"
+A+B,NUCLEO-G474RE,PB10 enable request,Renable,100ohm,CN10-25,24AWG signal,Renable output -> S2A common; receiver1k GND always fitted
+A+B,Renable,output,S2 independent kill poleA,common2,,24AWG signal,"Harness numbers are assigned after multimeter continuity test, not assumed switch embossing"
+A+B,S2 poleA,RUN1,DRV8833 module,SLEEP,,24AWG signal,OFF opens2-1; pin3 unused. Receiver SLEEP has1k toGND; factory33k pullup remains
+A+B,DRV8833 module,SLEEP,star ground,through1k pulldown,,24AWG signal,At8.4V max factory33k gives<=0.247V OFF/reset; MCU3.3V ON via100ohm gives~3.01V
+A+B,NUCLEO-G474RE,3V3,S2 independent kill poleB,common5,CN7-16,24AWG signal,Same mechanically linked switch as poleA
+A+B,S2 poleB,RUN4,NUCLEO-G474RE,PC8,CN10-2,24AWG signal,OFF opens5-4; pin6 unused; PC8 has10kGND; feedback does not replace poleA disconnection
+A+B,DRV8833 module,FAULT,NUCLEO-G474RE,PC6,CN10-4,24AWG signal,"Open-drain, external10k pullup3.3V; no ADC current output exists; PB11/PC7/PC0/PC1 not driverfeedback"
+A+B,battery bus,after main switch,Rtop,100k end1,,24AWG signal,100k -> divider node; node ->20kGND; node ->1k ->PC2;100nF PC2-GND
+A+B,divider node,through1k,NUCLEO-G474RE,PC2 ADC1_IN8,CN7-35,24AWG signal,Divider ratio6; never battery directly intoADC; JP8[2-3]VDD and actual ADC reference measured
+A+B,NUCLEO-G474RE,PC13 local arm,onboard B1,USER,CN7-23 / B1,24AWG signal,SB16ON/SB21OFF; human fresh press; no ROS arm command
+A+B,NUCLEO-G474RE,PC9 maintenance boot,normallyopen jumper,3V3,CN10-1,24AWG signal,"PC9 has10kGND; normally absent; only boot maintenance, never a remote motion switch"
+B only,3V3,through momentary NO button forward,NUCLEO-G474RE,PB0,CN7-34,24AWG signal,"Each input10kGND;B LOCAL_OPERATOR firmware only;max2s per newpress, release/expirySTOP;A leave unconnected"
+B only,3V3,through momentary NO button turn_left,NUCLEO-G474RE,PB1,CN10-24,24AWG signal,"Each input10kGND;B LOCAL_OPERATOR firmware only;max2s per newpress, release/expirySTOP;A leave unconnected"

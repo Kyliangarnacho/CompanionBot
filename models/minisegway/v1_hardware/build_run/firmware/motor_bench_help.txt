@@ -1,0 +1,19 @@
+usage: motor_bench.py [-h] [--device DEVICE] --side {left,right} [--duty DUTY]
+                      [--duration-ms DURATION_MS] [--fixture-secured] --output
+                      OUTPUT
+
+Explicit maintenance UART tool. Stop the formal app/bridge before opening.
+This is not a navigation entry. The MCU additionally requires a qualified
+bench configuration, PC9 high at boot, an intact interlock and a fresh
+physical arm edge held for the entire pulse. It never arms the normal control
+core.
+
+options:
+  -h, --help            show this help message and exit
+  --device DEVICE
+  --side {left,right}
+  --duty DUTY           electrical PH/EN duty; not Nm or wheel velocity
+  --duration-ms DURATION_MS
+  --fixture-secured     confirm wheels suspended, chassis restrained, people
+                        clear
+  --output OUTPUT

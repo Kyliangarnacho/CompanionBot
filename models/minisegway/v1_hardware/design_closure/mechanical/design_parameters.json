@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "status": "DRAFT_HOLD",
+  "units": "mm",
+  "coordinate_system": "+x forward,+y left; plate-local origin at center; bottom face z=0 in individual STEP",
+  "plate_dimensions_mm": [
+    280.0,
+    190.0,
+    3.0
+  ],
+  "material": "6061-T6 aluminium",
+  "density_kg_m3": 2700,
+  "proposed_outline_tolerance_mm": 0.2,
+  "proposed_hole_position_tolerance_mm": 0.1,
+  "proposed_deburr_mm": [
+    0.2,
+    0.5
+  ],
+  "plates": {
+    "base": {
+      "plate_center_z_mm": -21.5,
+      "holes_mm": [
+        {
+          "id": "S1",
+          "x": -132,
+          "y": -87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        },
+        {
+          "id": "S2",
+          "x": -132,
+          "y": 87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        },
+        {
+          "id": "S3",
+          "x": 132,
+          "y": -87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        },
+        {
+          "id": "S4",
+          "x": 132,
+          "y": 87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        }
+      ],
+      "rectangular_strap_slots_mm": [],
+      "remaining_interface_ids": [
+        "MOTOR_DATUM",
+        "MOTOR_BRACKET",
+        "IMU_CARRIER",
+        "STACK_JOINT"
+      ]
+    },
+    "power": {
+      "plate_center_z_mm": 45,
+      "holes_mm": [
+        {
+          "id": "S1",
+          "x": -132,
+          "y": -87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        },
+        {
+          "id": "S2",
+          "x": -132,
+          "y": 87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        },
+        {
+          "id": "S3",
+          "x": 132,
+          "y": -87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        },
+        {
+          "id": "S4",
+          "x": 132,
+          "y": 87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        }
+      ],
+      "rectangular_strap_slots_mm": [
+        {
+          "id": "BS1",
+          "x": 15,
+          "y": -40,
+          "length": 14,
+          "width": 3.5
+        },
+        {
+          "id": "BS2",
+          "x": 15,
+          "y": 40,
+          "length": 14,
+          "width": 3.5
+        },
+        {
+          "id": "BS3",
+          "x": 55,
+          "y": -40,
+          "length": 14,
+          "width": 3.5
+        },
+        {
+          "id": "BS4",
+          "x": 55,
+          "y": 40,
+          "length": 14,
+          "width": 3.5
+        }
+      ],
+      "remaining_interface_ids": [
+        "CONVERTER_MOUNT",
+        "BATTERY_RESTRAINT",
+        "STACK_JOINT"
+      ]
+    },
+    "electronics": {
+      "plate_center_z_mm": 130,
+      "holes_mm": [
+        {
+          "id": "S1",
+          "x": -132,
+          "y": -87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        },
+        {
+          "id": "S2",
+          "x": -132,
+          "y": 87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        },
+        {
+          "id": "S3",
+          "x": 132,
+          "y": -87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        },
+        {
+          "id": "S4",
+          "x": 132,
+          "y": 87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        },
+        {
+          "id": "PI1",
+          "x": -94,
+          "y": -24.5,
+          "diameter": 3.2,
+          "basis": "supplier_reference_only"
+        },
+        {
+          "id": "PI2",
+          "x": -94,
+          "y": 24.5,
+          "diameter": 3.2,
+          "basis": "supplier_reference_only"
+        },
+        {
+          "id": "PI3",
+          "x": -36,
+          "y": -24.5,
+          "diameter": 3.2,
+          "basis": "supplier_reference_only"
+        },
+        {
+          "id": "PI4",
+          "x": -36,
+          "y": 24.5,
+          "diameter": 3.2,
+          "basis": "supplier_reference_only"
+        }
+      ],
+      "rectangular_strap_slots_mm": [],
+      "remaining_interface_ids": [
+        "NUCLEO_CARRIER",
+        "PI_DATUM",
+        "DRIVER_CARRIER",
+        "RELAY_ESTOP",
+        "D435_BRACKET",
+        "STACK_JOINT"
+      ]
+    },
+    "tray": {
+      "plate_center_z_mm": 230,
+      "holes_mm": [
+        {
+          "id": "S1",
+          "x": -132,
+          "y": -87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        },
+        {
+          "id": "S2",
+          "x": -132,
+          "y": 87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        },
+        {
+          "id": "S3",
+          "x": 132,
+          "y": -87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        },
+        {
+          "id": "S4",
+          "x": 132,
+          "y": 87,
+          "diameter": 4.5,
+          "basis": "own_design_unqualified_structure"
+        }
+      ],
+      "rectangular_strap_slots_mm": [
+        {
+          "id": "PS1",
+          "x": -50,
+          "y": -65,
+          "length": 16,
+          "width": 4
+        },
+        {
+          "id": "PS2",
+          "x": -50,
+          "y": 65,
+          "length": 16,
+          "width": 4
+        },
+        {
+          "id": "PS3",
+          "x": 50,
+          "y": -65,
+          "length": 16,
+          "width": 4
+        },
+        {
+          "id": "PS4",
+          "x": 50,
+          "y": 65,
+          "length": 16,
+          "width": 4
+        }
+      ],
+      "remaining_interface_ids": [
+        "PAYLOAD_RESTRAINT",
+        "LIDAR_MAST",
+        "STACK_JOINT"
+      ]
+    }
+  }
+}

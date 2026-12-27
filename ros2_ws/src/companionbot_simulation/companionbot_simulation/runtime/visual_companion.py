@@ -212,9 +212,10 @@ class VisualCompanionSession:
             return
         received_host = time.perf_counter()
         capture_age = received_host-capture.acquisition_begin_host_s
-        valid = bool(update.motion_valid and observation is not None and
-            0 <= capture_age <= self.perception.max_age_s)
-        reason = ('visual_source_stale_at_authority' if update.motion_valid and not valid else update.reason)
+        # Archived monocular / experimental stereo metrics remain diagnostic.
+        # They cannot certify motion or become an RGB-D failure fallback.
+        valid = False
+        reason = 'legacy_metric_depth_research_only'
         before_cpu, before_wall = time.thread_time(), time.perf_counter()
         result = self.controller.accept_measurement(capture.source_epoch,capture.sequence,
             capture.simulation_time_s,self.source_now(),self.adapter.clock(),

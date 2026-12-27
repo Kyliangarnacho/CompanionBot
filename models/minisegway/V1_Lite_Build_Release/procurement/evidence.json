@@ -1,0 +1,234 @@
+{
+  "query_date": "2026-11-06",
+  "scope": "有限国内采购核查;搜索索引与原页证据分别记录;无账号登录/无下单/无美元换算",
+  "PURCHASE_READY": false,
+  "HARDWARE_VERIFIED": false,
+  "formal_bom_rows": 33,
+  "rows_with_observed_price": 5,
+  "rows_without_observed_price": [
+    "C02",
+    "C03",
+    "C05",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "P01",
+    "P02",
+    "P04",
+    "P05",
+    "P06",
+    "E01",
+    "E02",
+    "I01",
+    "W01",
+    "T01",
+    "T02",
+    "R01"
+  ],
+  "partial_observed_total_cny": 1741.83,
+  "complete_total_cny": null,
+  "reserve_required_cny": 200,
+  "target_parts_cap_cny": 1800,
+  "parts_cap_headroom_before_unknowns_cny": 58.17,
+  "rejected_dri0041_price_cny": 99,
+  "invalid_combination_reference_subtotal_cny": 1840.83,
+  "conditional_pi_price_ceiling_formula": "Pi_price <= 1208.17 - U; U includes all unpriced mandatory lines excluding reserve; NOT a quoted second-hand price",
+  "main_blockers": [
+    "Compatible driver domestic exact SKU and price unresolved; DRI0041 rejected on switching guidance/pulse width/interface",
+    "Wheel and hub/shaft/coupling/bracket exact SKUs and complete manufacturing quote unresolved",
+    "Battery/BMS current/recharge path/regen clamp and Pi5 actual power path unresolved",
+    "Full budget cannot be computed with 28 unknown-price rows"
+  ],
+  "sources": [
+    {
+      "id": "pi_dfrobot",
+      "url": "https://mall.dfrobot.com.cn/goods-3782.html",
+      "mode": "opened_page",
+      "sku": "DFR1118 4GB",
+      "price_cny": 1150,
+      "shipping_cny": 0,
+      "stock": null,
+      "observation": "价格与免邮明示;今日库存字段空"
+    },
+    {
+      "id": "pi_waveshare",
+      "url": "https://www.waveshare.net/shop/Raspberry-Pi-5-4GB.htm",
+      "mode": "opened_page",
+      "sku": "25837 4GB 单独主机无套餐",
+      "price_cny": null,
+      "stock": null,
+      "observation": "SKU可读;动态价格模板未返回;不是确认报价"
+    },
+    {
+      "id": "cooler",
+      "url": "https://www.waveshare.net/shop/Raspberry-Pi-5-Official-Active-Cooler.htm",
+      "mode": "indexed_page",
+      "sku": "25939 SC1148",
+      "price_cny": null,
+      "stock": null
+    },
+    {
+      "id": "mcu",
+      "url": "https://m.icbase.com/class/product/6033974",
+      "mode": "search_index_then_open_timeout",
+      "sku": "NUCLEO-G474RE",
+      "price_cny": 180,
+      "shipping_cny": null,
+      "index_stock": 3,
+      "stock": null,
+      "observation": "索引武汉现货含13%税;原页超时不可当结算锁价"
+    },
+    {
+      "id": "motor",
+      "url": "https://www.dfrobot.com.cn/goods-701.html",
+      "mode": "opened_page",
+      "sku": "FIT0186 12V251rpm",
+      "quantity": 2,
+      "price_cny": 119,
+      "shipping_cny": 0,
+      "stock": null,
+      "observation": "搜索索引有货;今日打开库存字段空;18kgcm是堵转;无连续转矩"
+    },
+    {
+      "id": "motor_drawing",
+      "url": "https://www.dfrobot.com.cn/image/data/FIT0186/GB37Y3530-251R-dimensions.jpg",
+      "mode": "manufacturer_link",
+      "observation": "实际批次及支架尚需核对;非可加工最终机械授权"
+    },
+    {
+      "id": "motor_wiring",
+      "url": "https://www.dfrobot.com.cn/image/data/FIT0186/64CPR-encoder.jpg",
+      "mode": "manufacturer_link",
+      "observation": "厂家接口图;线色不能替代到货电气验线"
+    },
+    {
+      "id": "motor_yahboom",
+      "url": "https://www.yahboom.com/Public/download/AR%E5%B9%B3%E8%A1%A1%E8%BD%A6/4.%E4%B8%8B%E8%BD%BD%E4%B8%93%E5%8C%BA/GM37%20%E5%B8%A6%E6%B5%8B%E9%80%9F%E7%A0%81%E7%9B%98.pdf",
+      "mode": "manufacturer_pdf_search",
+      "observation": "30:1/13line;无精确可靠在售SKU;不作为直接备选"
+    },
+    {
+      "id": "driver_legacy",
+      "url": "https://www.pololu.com/product/4035/distributors",
+      "mode": "opened_page",
+      "sku": "4035",
+      "price_cny": null,
+      "stock": null,
+      "observation": "厂家列中国渠道由美国/波兰发货;未找到可靠境内SKU价;不换算美元"
+    },
+    {
+      "id": "driver_low_cost",
+      "url": "https://www.dfrobot.com.cn/goods-1332.html",
+      "mode": "search_index_then_open_timeout",
+      "sku": "DRI0041",
+      "price_cny": 99,
+      "shipping_cny": 0,
+      "stock": null,
+      "disposition": "REJECT",
+      "observation": "商品索引有货;原页超时;见厂家反向制动/脉宽合同"
+    },
+    {
+      "id": "driver_low_cost_contract",
+      "url": "https://wiki.dfrobot.com/dri0041/docs/18957",
+      "mode": "manufacturer_document_review_by_mechanical_electrical_agent",
+      "disposition": "REJECT",
+      "observation": "反向前制动建议>0.1s;不无证忽略用于500Hz;minpulse5us于20kHz不保证<10%duty;无既有FAULT/CS"
+    },
+    {
+      "id": "driver_evm_search_hit",
+      "url": "https://item.szlcsc.com/18794743.html",
+      "mode": "opened_page",
+      "sku": "DRV8874EVM",
+      "price_cny": null,
+      "stock": null,
+      "disposition": "NOT_A_LOW_COST_CANDIDATE",
+      "observation": "只是评估模块搜索命中;没有拿芯片价当板价或用EVM证明预算不可能"
+    },
+    {
+      "id": "imu",
+      "url": "https://www.digikey.cn/zh/products/detail/adafruit-industries-llc/4438/11497501",
+      "mode": "indexed_product_page",
+      "sku": "1528-4438-ND",
+      "price_cny": 98.83,
+      "index_stock": 812,
+      "stock": null,
+      "shipping_cny": null,
+      "observation": "人民币含13%税;境内库存和到手运费待人工确认"
+    },
+    {
+      "id": "dcdc",
+      "url": "https://www.dfrobot.com.cn/goods-3665.html",
+      "mode": "indexed_product_page",
+      "sku": "DFR1025",
+      "price_cny": 75,
+      "stock": null,
+      "shipping_cny": null,
+      "observation": "9~15Vin可调至5.1V;主动散热60W未实测Pi5端纹波;索引有货未锁库存"
+    },
+    {
+      "id": "dcdc_alt",
+      "url": "https://mall.dfrobot.com.cn/goods-2971.html",
+      "mode": "indexed_product_page",
+      "sku": "DFR0753",
+      "price_cny": 55,
+      "stock": null,
+      "observation": "6~14Vin;不兼容旧14.6V铁锂;5V输出线损未闭合"
+    },
+    {
+      "id": "battery",
+      "url": "https://item.jd.com/10053435173242.html",
+      "mode": "followed_jd_index_product_link_then_cache_miss",
+      "sku": null,
+      "price_cny": null,
+      "stock": null,
+      "observation": "发现亚博电池具体item;多容量和充电器选项不能视为同SKU;电流/尺寸/回灌/BMS未知"
+    },
+    {
+      "id": "bearing_dimensions",
+      "url": "https://www.yang-bearing.com/data/upload/pdf/20171122/1511305149.pdf",
+      "mode": "manufacturer_document_review_by_mechanical_electrical_agent",
+      "sku": "KP08",
+      "price_cny": null,
+      "observation": "8mmbore h15 L55 J42 W13 H29 M4;KP006不能当6mm;国内准确SKU未知"
+    },
+    {
+      "id": "bearing_price_reference",
+      "url": "https://www.digikey.cn/zh/products/detail/olimex-ltd/BEARING-KP08/21662076",
+      "mode": "indexed_product_page",
+      "sku": "BEARING-KP08",
+      "price_cny": 12.92,
+      "index_stock": 52,
+      "stock": null,
+      "shipping_cny": null,
+      "observation": "仅人民币比价;境内交付未核;不作为已选BOM售价"
+    },
+    {
+      "id": "full_d435",
+      "url": "https://www.rsonline.cn/web/p/depth-cameras/1720981",
+      "mode": "indexed_product_page",
+      "sku": "82635AWGDVKPRQ",
+      "price_cny": null,
+      "stock": null,
+      "observation": "国内商品链接;价格库存需确认;不属于Lite"
+    },
+    {
+      "id": "full_lidar",
+      "url": "https://www.waveshare.net/shop/RPLIDAR-A1.htm",
+      "mode": "indexed_product_page",
+      "sku": "RPLIDAR A1套件需确认USB转接及电机线",
+      "price_cny": null,
+      "stock": null,
+      "observation": "不采信2016年900或2020年498作当前价;不属于Lite"
+    }
+  ]
+}

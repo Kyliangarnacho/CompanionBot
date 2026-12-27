@@ -1,0 +1,18 @@
+# Spatial Runtime Integrity & RGB-D Observation Qualification — learning log
+
+本文件记录可复用机制和停止依据；实测范围、修改与原始证据由同目录唯一 final_report 维护。
+
+1. source gap、writer身份缺失、DDS reception停顿、executor排队和clock/watchdog顺序是不同边界。先分开事实；某种机制可复现不等于历史根因已经确定。
+2. 原source20ms连续可以同时伴随约800ms host输出停顿。仿真pacing通过暂停source避免burst，能保护source合同，不能认证主机500Hz实时。运行manifest必须同时保留source与host事实。
+3. `/clock`独立线程推进、reader executor停顿后timer先运行，可以在相邻source gap一直20ms时触发timeout。暂停clock的对照能排除“只看wall停顿”的解释；不能以此放宽失效关闭或替代具体运行归因。
+4. publish API返回不是wire发送证据，subscriber可以并发在publisher记录返回前进入callback。DDS realtime、host monotonic和source时间分别保留；映射包围读的不确定性不能省略。
+5. 诊断自己的语义也要审计：pacing事件不是snapshot，不能把它算成丢帧；整套空间输出方法返回不是单独TF调用返回；watchdog入口clock不一定是Graph查询后条件读取clock。未知边界明确保留，比从字段名推断因果可靠。
+6. 默认sandbox限制本机socket会改变DDS和异步退出条件。用最小AF_UNIX/INET探针证明环境差异，再区分受限结果与正常网络结果，不能为环境问题改机器人代码。
+7. 已保存raw帧与独立skin不同stride会造成同源评价稀疏。只有先在全部已有skin逐顶点核对原动画重建，才可扩充确切source标签；相近时间不是替代品。
+8. 原采样网格的干净人体曲面可以被median support门禁拒绝；背景/遮挡也会产生相同reason。拒绝字符串不是物理分类。混合ROI既不自动证明安全，也不自动证明绝对不可测。
+9. 锚点射线Z误差小不证明人物中心、完整身体范围、永久track身份或概率协方差成立。固定held-out的离线改善若没有在线关联/时效和下游资格，应保留候选与负例，停止推广。
+10. 统计窗口会改变有效Hz。30s的1.3–1.4Hz不能外推到60s；右删失无新位置窗口要明确保留，不能没有可见性分母就称持续可见漏检，也不能忽略它。
+11. 200ms从采集起算；8Hz/130ms示意下每帧只余70ms。global500ms缓存使update时fresh与planner读取时fresh不同。更多local更新或有利P95都不能自动修复这个语义。
+12. 有限成功、负结果与未覆盖是三种交付。对未决根因不作推测修复，对未过资格不自动进入社会运动；保持明确NO-GO也能完成一次有收敛要求的工程。
+13. 控制sequence、publish身份与snapshot身份必须分别计数。180s窗口的一个snapshot被原latest槽覆盖，reader出现40ms源间隔但writer连续；这是producer层可定位损失，既不是零损失，也不是DDS缺publication身份。完整trace能确认当次责任，不能追溯替代历史缺证据的现场。
+14. 稀疏post-hoc表面标签能证明同一rendered actor在两个端点使用不同track标签，也能证明单个框中两个人物表面同时可见；它不能填补整段身份连续性。与真实native输出比较子门禁时，过期或缺metadata的数组要列为不可比较，不能把重复unavailable记录重复计成多个候选。

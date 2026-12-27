@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "source": "models/minisegway/v1_hardware/hardware_parameters.json",
+  "source_sha256": "270fe5a41a83d24b1ae29239737831ab40e6f5583bc039fed5b28af1bd4cbbc7",
+  "qualification": "DESIGN_TEMPLATE_NOT_MEASURED",
+  "mj_to_ros": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "wheel_radius_m": 0.045,
+  "wheel_width_m": 0.01,
+  "wheel_separation_m": 0.3126,
+  "ros_left_encoder_index": 0,
+  "ros_right_encoder_index": 1,
+  "imu_xyz_m": [
+    0,
+    0,
+    0.02
+  ],
+  "chassis_mass_kg": 4.72466864092945,
+  "chassis_com_m": [
+    -0.000978904628344508,
+    -0.0019683920094278775,
+    0.09691416149053411
+  ],
+  "wheel_mass_kg": 0.03,
+  "geometry_id": "1b51325618e98358fe7cc598e164325cdbf774f0c6ecb08f532ca57ccb9d0a87"
+}

@@ -1,0 +1,27 @@
+part,feature,x_mm,y_mm,diameter_mm,length_mm,width_mm,angle_deg
+lower_plate,column_-75_-50,-75,-50,3.3,,,
+lower_plate,column_-75_50,-75,50,3.3,,,
+lower_plate,column_75_-50,75,-50,3.3,,,
+lower_plate,column_75_50,75,50,3.3,,,
+lower_plate,motor_-1_-10,-10,-53,,8,3.5,90
+lower_plate,motor_-1_10,10,-53,,8,3.5,90
+lower_plate,motor_1_-10,-10,53,,8,3.5,90
+lower_plate,motor_1_10,10,53,,8,3.5,90
+lower_plate,battery_strap_-24,48,-24,,44,3.2,0
+lower_plate,battery_strap_24,48,24,,44,3.2,0
+lower_plate,IMU_-33,-33,-24,,8,2.5,90
+lower_plate,IMU_-17,-17,-24,,8,2.5,90
+upper_plate,column_-75_-50,-75,-50,3.3,,,
+upper_plate,column_-75_50,-75,50,3.3,,,
+upper_plate,column_75_-50,75,-50,3.3,,,
+upper_plate,column_75_50,75,50,3.3,,,
+upper_plate,Pi_-71_-24.5,-71,-24.5,2.8,,,
+upper_plate,Pi_-71_24.5,-71,24.5,2.8,,,
+upper_plate,Pi_-13_-24.5,-13,-24.5,2.8,,,
+upper_plate,Pi_-13_24.5,-13,24.5,2.8,,,
+upper_plate,Nucleo_clip_9_-40,9,-40,,8,3.3,0
+upper_plate,Nucleo_clip_9_40,9,40,,8,3.3,0
+upper_plate,Nucleo_clip_77_-40,77,-40,,8,3.3,0
+upper_plate,Nucleo_clip_77_40,77,40,,8,3.3,0
+upper_plate,Pi_access,-42,0,,70,30,rectangular access window; radius corners by hand
+upper_plate,Nucleo_access,42,0,,65,38,rectangular access window; radius corners by hand

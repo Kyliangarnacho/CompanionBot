@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "fault": "cancel_during_resume",
+      "passed": true,
+      "scope": "software ingress fault + actual frozen MuJoCo/reference/MCU chain; no ROS Action",
+      "control_gates": {
+        "checks": {
+          "finite": true,
+          "no_fall": true,
+          "no_runtime_gt_dependency": true,
+          "q_actuator_off": true,
+          "full_duration": true,
+          "zero_wheel_saturation": true,
+          "zero_differential_clipping": true,
+          "zero_final_guard_clipping": true
+        },
+        "passed": true
+      },
+      "early_hold_gt_velocity_peak_m_s": 0.03387840879995122,
+      "braking_forward_distance_posthoc_m": 0.20244310754573536,
+      "settled_hold_window_s": [
+        10.5,
+        11.5
+      ],
+      "hold_velocity_peak_m_s": 0.017045309365384297,
+      "old_authority_revoked": true,
+      "explicit_restart_velocity_peak_m_s": 0.002061551554069028,
+      "unexpected_takeovers": [],
+      "cancel_resume_at_s": 12.099999999998744
+    }
+  ]
+}

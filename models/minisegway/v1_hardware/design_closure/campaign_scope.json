@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "engineering_project": "V1 Balance Plant Feasibility & Hardware Design Closure",
+  "date": "2026-11-01",
+  "report_policy": "Update the existing V1 final_report.md and learning_log.md; exact prior documents retained under audit/prior_documents, not independently maintained.",
+  "fixed_platform": ["two-wheel inverted pendulum", "Raspberry Pi 5 4GB", "STM32G474RE", "D435", "2D LiDAR", "brushed DC gearmotor", "ROS2 Jazzy", "SLAM Toolbox", "AMCL", "Nav2", "existing C99 LQR/Yaw PD/allocator", "Ruckig/MotionAuthority/Safety ownership"],
+  "physics_dt_s": 0.001,
+  "control_dt_s": 0.002,
+  "limits": {
+    "mechanical_architectures_max": 2,
+    "dc_driver_candidates_max": 3,
+    "power_schemes_max": 2,
+    "controller_primary_syntheses_max": 1,
+    "controller_parameter_revisions_max": 1
+  },
+  "required_initial_pitch_deg": [0, -2, 2, -5, 5],
+  "rated_payloads_kg": [0, 0.25],
+  "stress_only_payload_kg": 1,
+  "dynamic_scope": "Standing and recovery feasibility under explicit bounded engineering assumptions; not physical verification and not a navigation validation.",
+  "prohibited": ["procurement", "flashing", "GUI/computer control", "commit", "push", "changing historical control/model/evidence", "oracle feedback", "gain search", "relaxing existing acceptance", "unbounded candidate expansion"],
+  "deferred": ["Pi5 physical runtime and complete Agent/Nav2 backend", "producer to real UART motion", "local motor bench mode", "Master Following", "voice FOLLOW/WAIT/STOP", "existing formal Nav2 failure investigation"],
+  "HARDWARE_VERIFIED": false
+}

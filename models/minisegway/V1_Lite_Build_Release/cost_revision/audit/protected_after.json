@@ -1,0 +1,59 @@
+{
+  "all_unchanged": true,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "0c1d7b0d7ca237b19ff310c95d150709499e6b4dd0d81a1e466b4819a21065b3",
+      "current_sha256": "0c1d7b0d7ca237b19ff310c95d150709499e6b4dd0d81a1e466b4819a21065b3",
+      "unchanged": true
+    },
+    {
+      "path": "firmware/generated/frozen_config.json",
+      "sha256": "4583281fd3439ef96539c62ed8430add9dde914d8b37b181cd3f6ff444a27564",
+      "current_sha256": "4583281fd3439ef96539c62ed8430add9dde914d8b37b181cd3f6ff444a27564",
+      "unchanged": true
+    },
+    {
+      "path": "firmware/reference_hardware.json",
+      "sha256": "c47043838b05a46f0cc003c2d15251e96919e010f32f58f63dc82305708a454a",
+      "current_sha256": "c47043838b05a46f0cc003c2d15251e96919e010f32f58f63dc82305708a454a",
+      "unchanged": true
+    },
+    {
+      "path": "models/minisegway/mini_segway.xml",
+      "sha256": "d8ceaff1b6346a434dd860ac11ec40fc0b698b518c5a89ac37cdfa301bc6bf59",
+      "current_sha256": "d8ceaff1b6346a434dd860ac11ec40fc0b698b518c5a89ac37cdfa301bc6bf59",
+      "unchanged": true
+    },
+    {
+      "path": "models/minisegway/lqr_baseline_config.json",
+      "sha256": "8bbc7d1b240601e56ef1ce167415be7dfe5c63c28ea1d34e14cfd86781c75b61",
+      "current_sha256": "8bbc7d1b240601e56ef1ce167415be7dfe5c63c28ea1d34e14cfd86781c75b61",
+      "unchanged": true
+    },
+    {
+      "path": "models/minisegway/v1_hardware/hardware_parameters.json",
+      "sha256": "3ae225bbf1ad1ce0381262f5f61654c471221a3931070d831449d181fa440023",
+      "current_sha256": "3ae225bbf1ad1ce0381262f5f61654c471221a3931070d831449d181fa440023",
+      "unchanged": true
+    },
+    {
+      "path": "ros2_ws/src/companionbot_control/native/src/control.c",
+      "sha256": "70c73c2e2191b9a6400d932ac4e44f6665bd13804f64d46563dc956babbc8a08",
+      "current_sha256": "70c73c2e2191b9a6400d932ac4e44f6665bd13804f64d46563dc956babbc8a08",
+      "unchanged": true
+    },
+    {
+      "path": "ros2_ws/src/companionbot_control/native/src/estimator.c",
+      "sha256": "95c43327c642e79b10aac4a4e1a18e47307c98a52ed6751588817cb839476eb0",
+      "current_sha256": "95c43327c642e79b10aac4a4e1a18e47307c98a52ed6751588817cb839476eb0",
+      "unchanged": true
+    },
+    {
+      "path": "firmware/boards/nucleo_g474re/hardware_calibration.h",
+      "sha256": "5b48fda694457701ba1b735129562bc8634a39f2a74f39bda5c36e586fc19121",
+      "current_sha256": "5b48fda694457701ba1b735129562bc8634a39f2a74f39bda5c36e586fc19121",
+      "unchanged": true
+    }
+  ]
+}

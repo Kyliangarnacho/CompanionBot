@@ -1,0 +1,38 @@
+[
+  {
+    "command": [
+      ".venv/bin/python",
+      "tools/embedded/configure_hardware.py",
+      "--check-default"
+    ],
+    "returncode": 0,
+    "output": "Candidate board calibration matches canonical hardware JSON; output remains inhibited\n"
+  },
+  {
+    "command": [
+      ".venv/bin/python",
+      "tools/embedded/export_frozen_config.py",
+      "--check"
+    ],
+    "returncode": 0,
+    "output": "Frozen configuration verified\n"
+  },
+  {
+    "command": [
+      ".venv/bin/python",
+      "tools/embedded/fetch_upstream.py",
+      "--verify-only"
+    ],
+    "returncode": 0,
+    "output": "Verified pinned ST upstream: /home/kylian/projects/CompanionBot/.venv/embedded/upstream/STM32CubeG4\n"
+  },
+  {
+    "command": [
+      ".venv/bin/python",
+      "tools/embedded/generate_board_projects.py",
+      "--check"
+    ],
+    "returncode": 0,
+    "output": "Board configuration checked\n"
+  }
+]

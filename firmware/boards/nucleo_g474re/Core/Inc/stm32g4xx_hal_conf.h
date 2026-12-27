@@ -3,6 +3,9 @@
 #ifndef STM32G4XX_HAL_CONF_H
 #define STM32G4XX_HAL_CONF_H
 #define HAL_MODULE_ENABLED
+#define HAL_ADC_MODULE_ENABLED
+#define HAL_SPI_MODULE_ENABLED
+#define HAL_I2C_MODULE_ENABLED
 #define HAL_CORTEX_MODULE_ENABLED
 #define HAL_DMA_MODULE_ENABLED
 #define HAL_EXTI_MODULE_ENABLED
@@ -29,9 +32,15 @@
 #define DATA_CACHE_ENABLE 1U
 #define USE_HAL_UART_REGISTER_CALLBACKS 0U
 #define USE_HAL_TIM_REGISTER_CALLBACKS 0U
+#define USE_HAL_ADC_REGISTER_CALLBACKS 0U
+#define USE_HAL_SPI_REGISTER_CALLBACKS 0U
+#define USE_HAL_I2C_REGISTER_CALLBACKS 0U
 #include "stm32g4xx_hal_rcc.h"
 #include "stm32g4xx_hal_gpio.h"
 #include "stm32g4xx_hal_dma.h"
+#include "stm32g4xx_hal_adc.h"
+#include "stm32g4xx_hal_spi.h"
+#include "stm32g4xx_hal_i2c.h"
 #include "stm32g4xx_hal_cortex.h"
 #include "stm32g4xx_hal_exti.h"
 #include "stm32g4xx_hal_flash.h"

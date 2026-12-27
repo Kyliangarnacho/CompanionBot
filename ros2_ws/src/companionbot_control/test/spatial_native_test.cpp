@@ -110,6 +110,31 @@ void source_identity_mapping_time() {
   meta.ros_time_mapping_id = "unapproved";
   rejects([&] {device.validate(meta, input, .02);}, "unapproved_device_time_mapping");
 }
+void integer_header_boundaries() {
+  const auto stamped = [](std::int64_t ns, std::uint64_t seq) {
+    auto value = sample(static_cast<double>(ns / 1000000000LL) + (ns % 1000000000LL) * 1e-9, seq);
+    value.header_ns = ns;
+    return value;
+  };
+  const auto first = stamped(740000000, 370);
+  const auto exact = stamped(860000000, 430);
+  check(exact.time_s-first.time_s > .12, "fixture must expose binary seconds boundary");
+  PlanarOdometry accepted;
+  accepted.update(first);
+  accepted.update(exact);
+  check(accepted.previous()->sequence == 430, "exact 120000000ns must be accepted");
+  for (const auto ns : {860000001LL, 740000000LL, 739999999LL}) {
+    PlanarOdometry rejected;
+    rejected.update(first);
+    rejects([&] {rejected.update(stamped(ns, 430));}, "sequence_time_reversal_or_gap");
+    check(rejected.previous()->sequence == 370, "invalid integer gap must not advance watermark");
+  }
+  SourceGate gate(SourceConfig{"test-geometry", "mujoco:spatial", "mujoco_sim", ""});
+  gate.validate(metadata(exact), exact, first.time_s, first.header_ns);
+  gate.validate(metadata(first), first, exact.time_s, exact.header_ns);
+  const auto over = stamped(860000001, 430);
+  rejects([&] {gate.validate(metadata(over), over, first.time_s, first.header_ns);}, "state_source_time_outside_ros_window");
+}
 }  // namespace
 
 int main() {
@@ -117,6 +142,7 @@ int main() {
     geometry_circle_and_covariance();
     faults_and_latch();
     source_identity_mapping_time();
+    integer_header_boundaries();
     std::cout << "spatial native invariants passed\n";
     return 0;
   } catch (const std::exception & error) {

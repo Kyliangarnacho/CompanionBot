@@ -1,0 +1,849 @@
+{
+  "schema_version": 1,
+  "release": "HOLD_NOT_FOR_FABRICATION",
+  "scope": "Power, interlock, motor channels, encoder translation, SPI IMU and USB connection-level design; no missing socket cavity is inferred",
+  "parts": [
+    {
+      "ref": "BAT1",
+      "value": "Bioenno BLF1206A",
+      "pins": {
+        "+": "BAT+",
+        "-": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "Bioenno product specification"
+    },
+    {
+      "ref": "F1",
+      "value": "15A ATO0287015 fuse<100mm fromBAT+",
+      "pins": {
+        "1": "BAT+",
+        "2": "FUSED_BAT"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "S1",
+      "value": "BlueSea6006 main disconnect",
+      "pins": {
+        "IN": "FUSED_BAT",
+        "OUT": "DISTRIBUTION+"
+      },
+      "release": "HOLD_TERMINAL_DRAWING",
+      "source": "own design"
+    },
+    {
+      "ref": "F2",
+      "value": "7.5A converter input",
+      "pins": {
+        "1": "DISTRIBUTION+",
+        "2": "CONVERTER+"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "PS1",
+      "value": "MeanWell SD50A5",
+      "pins": {
+        "+VIN": "CONVERTER+",
+        "-VIN": "STAR_GND",
+        "FG": "CHASSIS",
+        "+VOUT": "RAW5V",
+        "-VOUT": "STAR_GND"
+      },
+      "release": "HOLD_PROTECTION_INPUT_TRANSIENT",
+      "source": "own design"
+    },
+    {
+      "ref": "F3",
+      "value": "5A Pi branch",
+      "pins": {
+        "1": "RAW5V",
+        "2": "PI_EFUSE_IN"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "U3",
+      "value": "TPS259470LRPWR",
+      "pins": {
+        "1": "PI_UV",
+        "2": "PI_OV",
+        "3": "PI_AUX_NC",
+        "4": "PI_EFUSE_FLT",
+        "5": "PI_EFUSE_IN",
+        "6": "PI5V",
+        "7": "PI_DVDT",
+        "8": "STAR_GND",
+        "9": "PI_ILM",
+        "10": "PI_TIMER_NC"
+      },
+      "release": "HOLD_POWER_WINDOW",
+      "source": "TI TPS25947 RevC pin table"
+    },
+    {
+      "ref": "R31",
+      "value": "30.9k0.1%",
+      "pins": {
+        "1": "PI_EFUSE_IN",
+        "2": "PI_UV"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "R32",
+      "value": "10k0.1%",
+      "pins": {
+        "1": "PI_UV",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "R33",
+      "value": "32.7k0.1%",
+      "pins": {
+        "1": "PI_EFUSE_IN",
+        "2": "PI_OV"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "R34",
+      "value": "10k0.1%",
+      "pins": {
+        "1": "PI_OV",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "R35",
+      "value": "665ohm0.1% ILIMapprox5A",
+      "pins": {
+        "1": "PI_ILM",
+        "2": "STAR_GND"
+      },
+      "release": "HOLD_CURRENT_WINDOW",
+      "source": "own design"
+    },
+    {
+      "ref": "C31",
+      "value": "10nF50V dVdt",
+      "pins": {
+        "1": "PI_DVDT",
+        "2": "STAR_GND"
+      },
+      "release": "HOLD_STARTUP_SOA",
+      "source": "own design"
+    },
+    {
+      "ref": "C32",
+      "value": "1uF25Vceramic input",
+      "pins": {
+        "1": "PI_EFUSE_IN",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "C33",
+      "value": "470uF10V output",
+      "pins": {
+        "1": "PI5V",
+        "2": "STAR_GND"
+      },
+      "release": "HOLD_STARTUP_SOA",
+      "source": "own design"
+    },
+    {
+      "ref": "C34",
+      "value": "1uF25Vceramic output",
+      "pins": {
+        "1": "PI5V",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "PI1",
+      "value": "RaspberryPi5 4GB GPIO feed candidate",
+      "pins": {
+        "2": "PI5V",
+        "4": "PI5V",
+        "6": "STAR_GND",
+        "9": "STAR_GND",
+        "14": "STAR_GND",
+        "20": "STAR_GND",
+        "USB_VBUS": "PI_USB_VBUS",
+        "USB3_DATA": "PI_USB3_DATA",
+        "USB2_A1": "PI_USB2_A1",
+        "USB2_MCU": "PI_USB2_MCU"
+      },
+      "release": "HOLD_POWER_AND_USB_PATH",
+      "source": "own design"
+    },
+    {
+      "ref": "F4",
+      "value": "2A sensors branch",
+      "pins": {
+        "1": "RAW5V",
+        "2": "SENSOR5V"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "USB1",
+      "value": "D435 supplied USB3 cable; Pi USB3 downstream",
+      "pins": {
+        "VBUS": "PI_USB_VBUS",
+        "GND": "STAR_GND",
+        "DATA": "PI_USB3_DATA"
+      },
+      "release": "HOLD_USB_PEAK_BUDGET",
+      "source": "own design"
+    },
+    {
+      "ref": "USB2",
+      "value": "A1 factory USB adapter; Pi USB2 downstream",
+      "pins": {
+        "VBUS": "PI_USB_VBUS",
+        "GND": "STAR_GND",
+        "DATA": "PI_USB2_A1"
+      },
+      "release": "HOLD_USB_PEAK_BUDGET",
+      "source": "own design"
+    },
+    {
+      "ref": "USB3",
+      "value": "STLINK VCP USB no parallel Nucleo5V",
+      "pins": {
+        "VBUS": "PI_USB_VBUS",
+        "GND": "STAR_GND",
+        "DATA": "PI_USB2_MCU"
+      },
+      "release": "HOLD_USB_PEAK_BUDGET",
+      "source": "own design"
+    },
+    {
+      "ref": "F5",
+      "value": "7.5A motor branch",
+      "pins": {
+        "1": "DISTRIBUTION+",
+        "2": "K1_SUPPLY"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "K1",
+      "value": "PanasonicCB1a12V NO main relay",
+      "pins": {
+        "CONTACT_IN": "K1_SUPPLY",
+        "CONTACT_OUT": "MOTOR+",
+        "COIL+": "K1_COIL+",
+        "COIL-": "STAR_GND"
+      },
+      "release": "HOLD_SOCKET_AND_DC_INTERRUPT",
+      "source": "own design"
+    },
+    {
+      "ref": "F6",
+      "value": "1A coils",
+      "pins": {
+        "1": "DISTRIBUTION+",
+        "2": "ESTOP12_IN"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "ES1",
+      "value": "XB5AS8444 NC1",
+      "pins": {
+        "NC1_IN": "ESTOP12_IN",
+        "NC1_OUT": "RESET12"
+      },
+      "release": "HOLD_TERMINAL_DRAWING",
+      "source": "own design"
+    },
+    {
+      "ref": "ES2",
+      "value": "XB5AS8444 NC2",
+      "pins": {
+        "NC2_IN": "MCU3V3",
+        "NC2_OUT": "INTERLOCK"
+      },
+      "release": "HOLD_TERMINAL_DRAWING",
+      "source": "own design"
+    },
+    {
+      "ref": "S2",
+      "value": "XB5AA31 manual reset NO",
+      "pins": {
+        "NO_IN": "RESET12",
+        "NO_OUT": "K2_COIL+"
+      },
+      "release": "HOLD_TERMINAL_DRAWING",
+      "source": "own design"
+    },
+    {
+      "ref": "K2",
+      "value": "OmronMY2N-GS-R DC12/PYF08AE",
+      "pins": {
+        "COIL+": "K2_COIL+",
+        "COIL-": "STAR_GND",
+        "NO1_IN": "RESET12",
+        "NO1_OUT": "K2_COIL+",
+        "NO2_IN": "RESET12",
+        "NO2_OUT": "K1_COIL+"
+      },
+      "release": "HOLD_SOCKET_TERMINAL_DRAWING",
+      "source": "own design"
+    },
+    {
+      "ref": "D1",
+      "value": "1N4007 cathode+coil",
+      "pins": {
+        "K": "K1_COIL+",
+        "A": "STAR_GND"
+      },
+      "release": "HOLD_DROPOUT_DELAY",
+      "source": "own design"
+    },
+    {
+      "ref": "D2",
+      "value": "1N4007 cathode+coil",
+      "pins": {
+        "K": "K2_COIL+",
+        "A": "STAR_GND"
+      },
+      "release": "HOLD_DROPOUT_DELAY",
+      "source": "own design"
+    },
+    {
+      "ref": "R1",
+      "value": "10k interlock local pulldown",
+      "pins": {
+        "1": "INTERLOCK",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "U2",
+      "value": "SN74LVC2G08DCTR",
+      "pins": {
+        "1": "REQ_L",
+        "2": "INTERLOCK",
+        "3": "SLEEP_R",
+        "4": "STAR_GND",
+        "5": "REQ_R",
+        "6": "INTERLOCK",
+        "7": "SLEEP_L",
+        "8": "MCU3V3"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "TI SCES198N DCT pin table"
+    },
+    {
+      "ref": "C2",
+      "value": "100nF U2 bypass",
+      "pins": {
+        "1": "MCU3V3",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "MCU1",
+      "value": "NUCLEOG474RE unchanged authority",
+      "pins": {
+        "CN10-25/PB10": "REQ_L",
+        "CN10-18/PB11": "REQ_R",
+        "CN10-23/PA8": "PWM_L",
+        "CN10-21/PA9": "PWM_R",
+        "CN7-34/PB0": "DIR_L",
+        "CN10-24/PB1": "DIR_R",
+        "CN10-4/PC6": "FLT_L",
+        "CN10-19/PC7": "FLT_R",
+        "CN7-38/PC0": "CS_L",
+        "CN7-36/PC1": "CS_R",
+        "CN10-2/PC8": "INTERLOCK",
+        "CN7-28/PA0": "ENC_L_A3",
+        "CN7-30/PA1": "ENC_L_B3",
+        "CN10-13/PA6": "ENC_R_A3",
+        "CN10-15/PA7": "ENC_R_B3",
+        "CN10-30/PB13": "SPI_SCK",
+        "CN10-28/PB14": "SPI_MISO",
+        "CN10-26/PB15": "SPI_MOSI",
+        "CN10-16/PB12": "SPI_CS",
+        "CN10-34/PC4": "IMU_DRDY",
+        "CN7-35/PC2": "BUS_ADC",
+        "3V3": "MCU3V3",
+        "GND": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "existing pinout.md/STUM2505"
+    },
+    {
+      "ref": "U1",
+      "value": "SN74LVC14AD encoder level translation",
+      "pins": {
+        "1": "ENC_L_A5",
+        "2": "ENC_L_A3",
+        "3": "ENC_L_B5",
+        "4": "ENC_L_B3",
+        "5": "ENC_R_A5",
+        "6": "ENC_R_A3",
+        "7": "STAR_GND",
+        "8": "ENC_R_B3",
+        "9": "ENC_R_B5",
+        "10": "U1_5Y_NC",
+        "11": "STAR_GND",
+        "12": "U1_6Y_NC",
+        "13": "STAR_GND",
+        "14": "MCU3V3"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "TI SN74LVC14A D package/previous pinout"
+    },
+    {
+      "ref": "C1",
+      "value": "100nF U1 bypass",
+      "pins": {
+        "1": "MCU3V3",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "IMU1",
+      "value": "Adafruit4438 LSM6DSOX SPI",
+      "pins": {
+        "VIN": "MCU3V3",
+        "GND": "STAR_GND",
+        "SCK": "SPI_SCK",
+        "SDO": "SPI_MISO",
+        "SDI": "SPI_MOSI",
+        "CS": "SPI_CS",
+        "INT1": "IMU_DRDY"
+      },
+      "release": "HOLD_MOUNT_AXES_LATENCY",
+      "source": "existing pinout/Adafruit4438"
+    },
+    {
+      "ref": "R51",
+      "value": "100k1%",
+      "pins": {
+        "1": "MOTOR+",
+        "2": "BUS_DIVIDER"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "R52",
+      "value": "20k1%",
+      "pins": {
+        "1": "BUS_DIVIDER",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "R53",
+      "value": "1k ADCseries",
+      "pins": {
+        "1": "BUS_DIVIDER",
+        "2": "BUS_ADC"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "C51",
+      "value": "100nF ADCfilter",
+      "pins": {
+        "1": "BUS_ADC",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "UL",
+      "value": "Pololu4035 DRV8874 modified",
+      "pins": {
+        "VIN": "MOTOR+",
+        "VM": "VM_L",
+        "GND": "STAR_GND",
+        "OUT1": "MOTOR_L_A",
+        "OUT2": "MOTOR_L_B",
+        "EN/IN1": "PWM_L",
+        "PH/IN2": "DIR_L",
+        "PMODE": "STAR_GND",
+        "SLEEP": "SLEEP_L",
+        "FAULT": "FLT_L",
+        "CS": "CS_L",
+        "VREF": "VREF_L",
+        "IMODE": "IMODE_L_NC"
+      },
+      "release": "HOLD_MODIFIED_BOARD_ASSEMBLY",
+      "source": "Pololu0J1862 removeR2/R4 replaceR3"
+    },
+    {
+      "ref": "ML",
+      "value": "Pololu4753 50:1 DC motor",
+      "pins": {
+        "M+": "MOTOR_L_A",
+        "M-": "MOTOR_L_B",
+        "ENC_VCC": "SENSOR5V",
+        "ENC_GND": "STAR_GND",
+        "ENC_A": "ENC_L_A5",
+        "ENC_B": "ENC_L_B5"
+      },
+      "release": "HOLD_MECHANICAL_AND_MOTOR_IDENTIFICATION",
+      "source": "own design"
+    },
+    {
+      "ref": "URL",
+      "value": "REF3318AIDBZR",
+      "pins": {
+        "1": "MCU3V3",
+        "2": "REF1V8_L",
+        "3": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "TI SBOS392I DBZ pin table"
+    },
+    {
+      "ref": "RTL",
+      "value": "3.40k0.1%",
+      "pins": {
+        "1": "REF1V8_L",
+        "2": "VREF_L"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "RBL",
+      "value": "10.0k0.1% local to driver",
+      "pins": {
+        "1": "VREF_L",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "RSL",
+      "value": "2.49k0.1% replaces carrierR3",
+      "pins": {
+        "1": "CS_L",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "RPL",
+      "value": "1k local SLEEP pulldown",
+      "pins": {
+        "1": "SLEEP_L",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "REL",
+      "value": "10k local EN pulldown",
+      "pins": {
+        "1": "PWM_L",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "RDL",
+      "value": "10k local PH pulldown",
+      "pins": {
+        "1": "DIR_L",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "RQL",
+      "value": "10k REQ pulldown atU2",
+      "pins": {
+        "1": "REQ_L",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "RFL",
+      "value": "10k nFAULT pullup atMCU",
+      "pins": {
+        "1": "FLT_L",
+        "2": "MCU3V3"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "CRL",
+      "value": "1uF REF output",
+      "pins": {
+        "1": "REF1V8_L",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "CIL",
+      "value": "100nF REF input",
+      "pins": {
+        "1": "MCU3V3",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "CBL",
+      "value": "2200uF35V FR capacitor",
+      "pins": {
+        "+": "VM_L",
+        "-": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "CCL",
+      "value": "100nF50V local bypass",
+      "pins": {
+        "1": "VM_L",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "SHL",
+      "value": "Pololu3778 at16V NOT RELEASED",
+      "pins": {
+        "+": "VM_L",
+        "-": "STAR_GND"
+      },
+      "release": "HOLD_NO_PULSE_SOA",
+      "source": "own design"
+    },
+    {
+      "ref": "UR",
+      "value": "Pololu4035 DRV8874 modified",
+      "pins": {
+        "VIN": "MOTOR+",
+        "VM": "VM_R",
+        "GND": "STAR_GND",
+        "OUT1": "MOTOR_R_A",
+        "OUT2": "MOTOR_R_B",
+        "EN/IN1": "PWM_R",
+        "PH/IN2": "DIR_R",
+        "PMODE": "STAR_GND",
+        "SLEEP": "SLEEP_R",
+        "FAULT": "FLT_R",
+        "CS": "CS_R",
+        "VREF": "VREF_R",
+        "IMODE": "IMODE_R_NC"
+      },
+      "release": "HOLD_MODIFIED_BOARD_ASSEMBLY",
+      "source": "Pololu0J1862 removeR2/R4 replaceR3"
+    },
+    {
+      "ref": "MR",
+      "value": "Pololu4753 50:1 DC motor",
+      "pins": {
+        "M+": "MOTOR_R_A",
+        "M-": "MOTOR_R_B",
+        "ENC_VCC": "SENSOR5V",
+        "ENC_GND": "STAR_GND",
+        "ENC_A": "ENC_R_A5",
+        "ENC_B": "ENC_R_B5"
+      },
+      "release": "HOLD_MECHANICAL_AND_MOTOR_IDENTIFICATION",
+      "source": "own design"
+    },
+    {
+      "ref": "URR",
+      "value": "REF3318AIDBZR",
+      "pins": {
+        "1": "MCU3V3",
+        "2": "REF1V8_R",
+        "3": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "TI SBOS392I DBZ pin table"
+    },
+    {
+      "ref": "RTR",
+      "value": "3.40k0.1%",
+      "pins": {
+        "1": "REF1V8_R",
+        "2": "VREF_R"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "RBR",
+      "value": "10.0k0.1% local to driver",
+      "pins": {
+        "1": "VREF_R",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "RSR",
+      "value": "2.49k0.1% replaces carrierR3",
+      "pins": {
+        "1": "CS_R",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "RPR",
+      "value": "1k local SLEEP pulldown",
+      "pins": {
+        "1": "SLEEP_R",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "RER",
+      "value": "10k local EN pulldown",
+      "pins": {
+        "1": "PWM_R",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "RDR",
+      "value": "10k local PH pulldown",
+      "pins": {
+        "1": "DIR_R",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "RQR",
+      "value": "10k REQ pulldown atU2",
+      "pins": {
+        "1": "REQ_R",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "RFR",
+      "value": "10k nFAULT pullup atMCU",
+      "pins": {
+        "1": "FLT_R",
+        "2": "MCU3V3"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "CRR",
+      "value": "1uF REF output",
+      "pins": {
+        "1": "REF1V8_R",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "CIR",
+      "value": "100nF REF input",
+      "pins": {
+        "1": "MCU3V3",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "CBR",
+      "value": "2200uF35V FR capacitor",
+      "pins": {
+        "+": "VM_R",
+        "-": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "CCR",
+      "value": "100nF50V local bypass",
+      "pins": {
+        "1": "VM_R",
+        "2": "STAR_GND"
+      },
+      "release": "DESIGN_REVIEW",
+      "source": "own design"
+    },
+    {
+      "ref": "SHR",
+      "value": "Pololu3778 at16V NOT RELEASED",
+      "pins": {
+        "+": "VM_R",
+        "-": "STAR_GND"
+      },
+      "release": "HOLD_NO_PULSE_SOA",
+      "source": "own design"
+    }
+  ],
+  "explicit_no_connect_nets": [
+    "PI_AUX_NC",
+    "PI_TIMER_NC",
+    "U1_5Y_NC",
+    "U1_6Y_NC",
+    "IMODE_L_NC",
+    "IMODE_R_NC"
+  ]
+}

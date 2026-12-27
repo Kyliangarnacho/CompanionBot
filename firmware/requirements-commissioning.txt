@@ -1,0 +1,2 @@
+# Standalone protected maintenance serial tool, installed into project .venv
+pyserial==3.5

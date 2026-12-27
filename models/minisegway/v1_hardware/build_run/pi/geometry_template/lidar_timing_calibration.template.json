@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "accepted": false,
+  "usb_serial": "",
+  "linux_boot_id": "",
+  "driver_version": "1.0.1",
+  "header_to_first_ray_s": null,
+  "uncertainty_s": null,
+  "evidence_files": []
+}

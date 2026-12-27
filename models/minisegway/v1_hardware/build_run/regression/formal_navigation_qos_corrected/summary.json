@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "scope": "formal app + offline original FunctionModel + actual Nav2/physics; no GUI/hardware",
+  "input_id": "98630c405da04d9cbc69dbad056f2930",
+  "repeat_input_id": "b9926e18ac49460baa0858ff96198833",
+  "repeated_destination_completed_with_new_task": true,
+  "marker_count": 10,
+  "feedback": [
+    {
+      "status": "ACCEPT",
+      "reason": "nav2_goal_accepted",
+      "task_id": "42fa900e1d874115b66680a625424b52",
+      "destination_id": "service_desk",
+      "backend": "nav2_simulation"
+    },
+    {
+      "status": "COMPLETED",
+      "reason": "nav2_succeeded:0",
+      "task_id": "42fa900e1d874115b66680a625424b52",
+      "destination_id": "service_desk",
+      "backend": "nav2_simulation"
+    },
+    {
+      "status": "ACCEPT",
+      "reason": "nav2_goal_accepted",
+      "task_id": "068578f6b67249beb75f26370a16b71e",
+      "destination_id": "service_desk",
+      "backend": "nav2_simulation"
+    },
+    {
+      "status": "COMPLETED",
+      "reason": "nav2_succeeded:0",
+      "task_id": "068578f6b67249beb75f26370a16b71e",
+      "destination_id": "service_desk",
+      "backend": "nav2_simulation"
+    }
+  ],
+  "control_gates": {
+    "checks": {
+      "finite": true,
+      "no_fall": true,
+      "no_runtime_gt_dependency": true,
+      "q_actuator_off": true,
+      "full_duration": true,
+      "zero_wheel_saturation": true,
+      "zero_differential_clipping": true,
+      "zero_final_guard_clipping": true
+    },
+    "passed": true
+  },
+  "unexpected_takeovers": [],
+  "physical_goals_posthoc": {
+    "gt_posthoc_only": true,
+    "initial_alignment_only": true,
+    "goals": [
+      {
+        "task_id": "42fa900e1d874115b66680a625424b52",
+        "destination_id": "service_desk",
+        "release_source_time_s": 23.040000000000003,
+        "position_error_m": 0.11121668887626343,
+        "position_error_after_3s_m": 0.10697063632978818,
+        "yaw_error_rad": 0.042311347209990746,
+        "yaw_error_after_3s_rad": 0.04035285831910085,
+        "passed": true
+      },
+      {
+        "task_id": "068578f6b67249beb75f26370a16b71e",
+        "destination_id": "service_desk",
+        "release_source_time_s": 24.740000000000002,
+        "position_error_m": 0.10024917537577695,
+        "position_error_after_3s_m": 0.11240029447108414,
+        "yaw_error_rad": 0.04064381848383891,
+        "yaw_error_after_3s_rad": 0.0394564588684414,
+        "passed": true
+      }
+    ],
+    "obstacle_contact_samples": 0,
+    "passed": true
+  },
+  "resource_profile": "resource_profile/summary.json"
+}

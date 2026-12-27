@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "passed": false,
+  "errors": [
+    "native ARM64 Pi5 required; this host is x86_64",
+    "Raspberry Pi 5 device-tree identity unavailable",
+    "mcu: configure one actual attached USB serial; no implicit selection",
+    "mcu: missing stable character-device symlink /dev/companionbot/mcu",
+    "lidar: configure one actual attached USB serial; no implicit selection",
+    "lidar: missing stable character-device symlink /dev/companionbot/lidar",
+    "camera: configure one actual attached USB serial; no implicit selection",
+    "missing ROS package: realsense2_camera",
+    "missing ROS package: realsense2_camera_msgs",
+    "missing ROS package: sllidar_ros2"
+  ],
+  "usb_inventory": [],
+  "state": "DISARMED",
+  "requested_motion_enabled": false,
+  "task_navigation_enabled": false,
+  "motion_enabled": false,
+  "hardware_verified": false,
+  "source_time_qualified": false
+}

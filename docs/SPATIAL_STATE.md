@@ -6,6 +6,8 @@
 
 下文几何、采样频率和时钟示例按冻结的 MuJoCo 仿真描述。V1 Full 的 MCU 与 LiDAR 已有软件适配，实体标定、时钟和导航尚未验收。V1-Lite 默认关闭空间发布，不带 LiDAR 或 D435。设备差异见[控制与部署合同](CROSS_LANGUAGE_EMBEDDED.md)。
 
+单台 RGB-D 的标准图像、采集时间、单位、内参及人物空间观测由 [RGBD_PERCEPTION](RGBD_PERCEPTION.md) 维护；继续消费本合同唯一 TF authority 与物理 pitch，不新增 odom 或 map authority。
+
 ## 物理坐标与唯一事实来源
 
 ROS 使用 REP-103 的 x 前、y 左、z 上，距离 m、角度 rad。当前 MJCF 的前方是 −Y、轮轴与正 pitch 轴是 +X、上方是 +Z，因此向量转换为：
@@ -163,6 +165,12 @@ flowchart LR
 SourceStamp v2 保留 `source_id=mujoco:spatial`、运行 epoch、500 Hz control sequence、`clock_domain=mujoco_sim`、`clock_id=sim:<epoch>`、`time_semantics=control_sample` 与 host receipt provenance。BalanceState 的空间合同版本为 1，`ros_time_mapping_id=identity:sim:<epoch>`、映射 uncertainty=0，header 必须与 source horizon 一致；二者不是 ReferenceBlock 或 MCU wire 协议版本。
 
 运行 gate 要求 IMU `sample≤available≤horizon`、age 与 horizon−sample 一致且不超过 5 ms；sequence/time 严格递增，空间样本间隔不超过 120 ms。跨 topic 的 `/clock` 与 state 调度先后允许 120 ms 有界窗口，允许的只是传输先后，不改写任何 source time。epoch/clock/mapping 变化须重启 owner，不能自动连接旧 odom。
+
+C++ reader 保留原始 Header 整数纳秒；相邻样本间隔、ROS/source 窗口及前进时钟 watchdog 在整数纳秒层比较，120 ms 即 `120000000 ns`，超出 1 ns 仍拒绝。double 秒继续供既有运动学及 IMU/source metadata 核对使用；不先将 Header 转成 double 再用相减结果决定整数时间门禁。ROS-free 历史 replay 没有 Header 时继续原秒语义，运行中的生产 reader 始终提供原始 Header，且不允许同一 odometry 流切换时间表示。异常诊断保留最多16次实际 reader 回调的序列、Header、dt、ROS/source/steady 时间、DDS 时间/序号与 publisher GID；正常退出报告接受数及最大间隔。该诊断不重盖采集时间，也不自动恢复失效 owner。
+
+可选 `COMPANIONBOT_SPATIAL_TRACE_DIR=/本工程/results/独立会话/timing_trace` 仅开启有界内存时序诊断，producer 每线程最多131072条、reader最多65536条，退出后落盘并报告覆盖数；默认关闭，不改变消息、QoS或120ms合同。它关联 physics tick、原source/Header转换、snapshot/queue/publish API、实际reader身份、executor/CPU/watchdog及空间输出返回。API返回不是wire发送或Nav2已消费证明；watchdog入口clock也不等于Graph查询后条件再次读取clock。离线分析按显式同运行host映射处理时间，pacing事件不当作snapshot丢失。证据和未决边界见 [空间运行可靠性报告](../models/minisegway/spatial_runtime_integrity/final_report.md)。
+
+source与唯一clock同时暂停时，空间owner可能仍报RUNNING，但没有新odom/TF；这个状态不是host freshness证书。原native navigation ingress继续用host receipt与source双年龄撤销失效运动权限。source20ms连续可同时伴随host输出停顿，不能据source合同通过认证Linux或实体控制周期。
 
 起始第一份动态 TF 之前没有姿态历史；例如首个 IMU packet 比第一份 TF 早 1 ms，精确时间查询可返回缺少 coverage。消费者应等待所需历史或明确报告 unavailable，不能回填假历史。时钟暂停时不推进 odom/TF；若时钟前进而 source 停止，watchdog 超过 120 ms 后锁存失败。首个 source 的启动等待使用 10 s host steady deadline。
 

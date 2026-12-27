@@ -1,0 +1,183 @@
+{
+  "version": "v1-hardware-lqr-r1",
+  "deployment_enabled": false,
+  "HARDWARE_VERIFIED": false,
+  "synthesis_count": 1,
+  "parameter_correction_count": 1,
+  "state": [
+    "p_m",
+    "v_m_s",
+    "theta_minus_nominal_rad",
+    "theta_dot_rad_s"
+  ],
+  "input": "sum wheel torque Nm; cb_feedback returns -K*x",
+  "K": [
+    -4.7644013185487735,
+    -5.047779496054321,
+    -18.523698017899527,
+    -2.017111006936964
+  ],
+  "frozen_K": [
+    -2.960185163806781,
+    -4.940194755152595,
+    -8.661980390084155,
+    -0.4921046440134705
+  ],
+  "nominal_pitch_rad": 0.010000693716468011,
+  "Q_diag": [
+    16.0,
+    1.0,
+    131.31225400046978,
+    0.25
+  ],
+  "R": 0.6298815822624084,
+  "physics_dt_s": 0.001,
+  "control_dt_s": 0.002,
+  "per_wheel_allocator_limit_nm": 0.63,
+  "voltage_model_current_target_a": 1.375,
+  "A": [
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -7.346587087607456,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.0,
+      72.92487514782158,
+      0.0
+    ]
+  ],
+  "B": [
+    [
+      0.0
+    ],
+    [
+      10.085149679658446
+    ],
+    [
+      0.0
+    ],
+    [
+      -52.058255651070695
+    ]
+  ],
+  "Ad": [
+    [
+      1.0,
+      0.0020000000000000005,
+      -1.4693531344651856e-05,
+      -9.795592317521156e-09
+    ],
+    [
+      0.0,
+      1.0,
+      -0.014693888517561666,
+      -1.4693531344651856e-05
+    ],
+    [
+      0.0,
+      0.0,
+      1.0001458532956884,
+      0.0020000972345850174
+    ],
+    [
+      0.0,
+      0.0,
+      0.14585684111561556,
+      1.0001458532956884
+    ]
+  ],
+  "Bd": [
+    [
+      2.017055432880188e-05
+    ],
+    [
+      0.02017080930076601
+    ],
+    [
+      -0.00010411904222127941
+    ],
+    [
+      -0.10412157316502632
+    ]
+  ],
+  "M_planar": [
+    [
+      4.5907,
+      0.4624756267969698
+    ],
+    [
+      0.4624756267969698,
+      0.10880379775700003
+    ]
+  ],
+  "M_projected_mujoco": [
+    [
+      4.5907,
+      0.46247562679696985
+    ],
+    [
+      0.46247562679696985,
+      0.10880379777341151
+    ]
+  ],
+  "mass_matrix_max_abs_error": 1.6411483283462758e-11,
+  "dare_residual_norm": 1.3757729307187482e-10,
+  "closed_loop_poles": [
+    [
+      0.9474266369328421,
+      0.011430383575104185
+    ],
+    [
+      0.9474266369328421,
+      -0.011430383575104185
+    ],
+    [
+      0.9976994449808871,
+      0.002001057470897935
+    ],
+    [
+      0.9976994449808871,
+      -0.002001057470897935
+    ]
+  ],
+  "frozen_K_continuous_poles": [
+    [
+      14.079680631299976,
+      16.09324376519078
+    ],
+    [
+      14.079680631299976,
+      -16.09324376519078
+    ],
+    [
+      -0.7027530861664791,
+      0.0
+    ],
+    [
+      -3.2521139891883397,
+      0.0
+    ]
+  ],
+  "scope": "Offline conditional feasibility candidate; no physical calibration, no firmware production selection.",
+  "voltage_model_no_load_current_compensation_a": 0.0,
+  "correction": "Disable unmeasured discontinuous friction compensation; physical motor I0 friction unchanged",
+  "physical_no_load_current_a": 0.2,
+  "physical_no_load_current_source": "parameters_input.json: motor.no_load_current_a; physical friction remains Kt_actual*0.2 in every campaign",
+  "qualification": "HOLD: full pre-registered uncertainty matrix not passed; production header not selected",
+  "evidence": "summary.json"
+}

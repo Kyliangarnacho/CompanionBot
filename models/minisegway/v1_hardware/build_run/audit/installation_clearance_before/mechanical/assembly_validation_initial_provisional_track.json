@@ -1,0 +1,155 @@
+{
+  "status": "CAD_GEOMETRY_CHECKED_NOT_HARDWARE_RELEASE",
+  "supplier_parts_are_simplified_envelopes": true,
+  "own_parts_pairwise_clashes": [],
+  "all_imported_step_solids_valid": true,
+  "assembly_solid_count": 54,
+  "standard_fastener_head_cable_and_supplier_internal_collision_check": false,
+  "stacks": [
+    {
+      "side": "left",
+      "segments": [
+        {
+          "item": "motor_body",
+          "abs_y_start_mm": 4.9,
+          "abs_y_end_mm": 75
+        },
+        {
+          "item": "motor_boss",
+          "abs_y_start_mm": 75,
+          "abs_y_end_mm": 81
+        },
+        {
+          "item": "motor_shaft",
+          "abs_y_start_mm": 81,
+          "abs_y_end_mm": 97
+        },
+        {
+          "item": "MOM15_envelope",
+          "abs_y_start_mm": 91.6,
+          "abs_y_end_mm": 108.2
+        },
+        {
+          "item": "inner_collar",
+          "abs_y_start_mm": 108.8,
+          "abs_y_end_mm": 117.8
+        },
+        {
+          "item": "bearing_unit",
+          "abs_y_start_mm": 118,
+          "abs_y_end_mm": 134
+        },
+        {
+          "item": "outer_collar",
+          "abs_y_start_mm": 134.2,
+          "abs_y_end_mm": 143.2
+        },
+        {
+          "item": "hub_boss",
+          "abs_y_start_mm": 143.6,
+          "abs_y_end_mm": 147.8
+        },
+        {
+          "item": "hub_flange",
+          "abs_y_start_mm": 147.8,
+          "abs_y_end_mm": 152.8
+        },
+        {
+          "item": "shaft_50",
+          "abs_y_start_mm": 102.8,
+          "abs_y_end_mm": 152.8
+        },
+        {
+          "item": "wheel_envelope",
+          "abs_y_start_mm": 152.8,
+          "abs_y_end_mm": 164.6
+        }
+      ],
+      "motor_to_motor_tail_gap_mm": 9.8,
+      "independent_shaft_length_mm": 50,
+      "shaft_diameter_mm": 6,
+      "bearing_shaft_fit": "stock supplier6mm D-shaft through stock6mm bearings; do not machine journal",
+      "coupling_motor_insertion_mm": 5.4,
+      "coupling_driven_insertion_mm": 5.4,
+      "clearance_coupling_to_inner_collar_mm": 0.6,
+      "clearance_collar_to_bearing_mm": 0.2,
+      "clearance_bearing_to_collar_mm": 0.2,
+      "clearance_collar_to_hub_mm": 0.4
+    },
+    {
+      "side": "right",
+      "segments": [
+        {
+          "item": "motor_body",
+          "abs_y_start_mm": 4.9,
+          "abs_y_end_mm": 75
+        },
+        {
+          "item": "motor_boss",
+          "abs_y_start_mm": 75,
+          "abs_y_end_mm": 81
+        },
+        {
+          "item": "motor_shaft",
+          "abs_y_start_mm": 81,
+          "abs_y_end_mm": 97
+        },
+        {
+          "item": "MOM15_envelope",
+          "abs_y_start_mm": 91.6,
+          "abs_y_end_mm": 108.2
+        },
+        {
+          "item": "inner_collar",
+          "abs_y_start_mm": 108.8,
+          "abs_y_end_mm": 117.8
+        },
+        {
+          "item": "bearing_unit",
+          "abs_y_start_mm": 118,
+          "abs_y_end_mm": 134
+        },
+        {
+          "item": "outer_collar",
+          "abs_y_start_mm": 134.2,
+          "abs_y_end_mm": 143.2
+        },
+        {
+          "item": "hub_boss",
+          "abs_y_start_mm": 143.6,
+          "abs_y_end_mm": 147.8
+        },
+        {
+          "item": "hub_flange",
+          "abs_y_start_mm": 147.8,
+          "abs_y_end_mm": 152.8
+        },
+        {
+          "item": "shaft_50",
+          "abs_y_start_mm": 102.8,
+          "abs_y_end_mm": 152.8
+        },
+        {
+          "item": "wheel_envelope",
+          "abs_y_start_mm": 152.8,
+          "abs_y_end_mm": 164.6
+        }
+      ],
+      "motor_to_motor_tail_gap_mm": 9.8,
+      "independent_shaft_length_mm": 50,
+      "shaft_diameter_mm": 6,
+      "bearing_shaft_fit": "stock supplier6mm D-shaft through stock6mm bearings; do not machine journal",
+      "coupling_motor_insertion_mm": 5.4,
+      "coupling_driven_insertion_mm": 5.4,
+      "clearance_coupling_to_inner_collar_mm": 0.6,
+      "clearance_collar_to_bearing_mm": 0.2,
+      "clearance_bearing_to_collar_mm": 0.2,
+      "clearance_collar_to_hub_mm": 0.4
+    }
+  ],
+  "track_nominal_mm": 317.4,
+  "track_measurement_required": true,
+  "own_parts_mass_kg": 1.9858734750129865,
+  "vendor_mount_pattern_verified_from_official_step": true,
+  "frame_strength_and_wheel_load_rating_verified": false
+}

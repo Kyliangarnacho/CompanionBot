@@ -4,17 +4,20 @@ No sensor producer, actuator, SLAM, velocity smoother, recovery motion or GUI.
 Map->odom must be owned exclusively by this launch's AMCL.
 """
 from pathlib import Path
+import tempfile
+import yaml
 
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument, OpaqueFunction, RegisterEventHandler
-from launch.event_handlers import OnProcessExit
+from launch.event_handlers import OnProcessExit, OnShutdown
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 from launch_ros.descriptions import ParameterFile
 from nav2_common.launch import RewrittenYaml
 
 from companionbot_bringup.navigation import navigation_radius, validate_map
+from companionbot_bringup.social_navigation import social_parameters
 from companionbot_bringup.processes import exit_with_runtime
 
 
@@ -27,9 +30,22 @@ def start(context):
     initial = value("set_initial_pose").lower()
     if initial not in ("true", "false") or value("use_sim_time").lower() not in ("true", "false"):
         raise ValueError("boolean launch values must be true or false")
-    params = ParameterFile(RewrittenYaml(source_file=value("nav2_params_file"),
+    source_file = value("nav2_params_file")
+    cleanup = []
+    social_mode = value("social_mode")
+    if social_mode not in ("BASELINE", "SHADOW", "SOCIAL"):
+        raise ValueError("social_mode must be BASELINE, SHADOW or SOCIAL")
+    if social_mode != "BASELINE":
+        derived = social_parameters(yaml.safe_load(Path(source_file).read_text()), social_mode,
+            yaml.safe_load((share/"config/social_layer.yaml").read_text()),
+            share/"config/social_motion_qualification.json")
+        session = tempfile.TemporaryDirectory(prefix="companionbot-social-nav2-")
+        source_file = str(Path(session.name)/"nav2.yaml")
+        Path(source_file).write_text(yaml.safe_dump(derived, sort_keys=False))
+        cleanup = [RegisterEventHandler(OnShutdown(on_shutdown=lambda event, context: session.cleanup()))]
+    params = ParameterFile(RewrittenYaml(source_file=source_file,
         param_rewrites={"use_sim_time": value("use_sim_time"),
-                        "robot_radius": str(navigation_radius(share/"config/nav2_geometry.json"))},
+                        "robot_radius": str(navigation_radius(value("navigation_geometry_config")))},
         convert_types=True), allow_substs=True)
     common = [params, {"use_sim_time": value("use_sim_time").lower() == "true"}]
     nodes = [
@@ -52,13 +68,14 @@ def start(context):
                  "node_names": ["map_server", "amcl", "planner_server", "controller_server", "bt_navigator"],
                  "bond_timeout": 4.0, "attempt_respawn_reconnection": False}]),
     ]
-    return [*nodes, *(RegisterEventHandler(OnProcessExit(target_action=node, on_exit=exit_with_runtime)) for node in nodes)]
+    return [*cleanup, *nodes, *(RegisterEventHandler(OnProcessExit(target_action=node, on_exit=exit_with_runtime)) for node in nodes)]
 
 
 def generate_launch_description():
     share = Path(get_package_share_directory("companionbot_bringup"))
     defaults = {"map_yaml": "", "use_sim_time": "true", "set_initial_pose": "false",
         "initial_pose_x": "0.0", "initial_pose_y": "0.0", "initial_pose_yaw": "0.0",
-        "nav2_params_file": str(share/"config/nav2.yaml")}
+        "navigation_geometry_config":str(share/"config/nav2_geometry.json"),
+        "nav2_params_file": str(share/"config/nav2.yaml"), "social_mode": "BASELINE"}
     return LaunchDescription([*(DeclareLaunchArgument(k, default_value=v) for k, v in defaults.items()),
                               OpaqueFunction(function=start)])

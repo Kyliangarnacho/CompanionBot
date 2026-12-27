@@ -6,6 +6,7 @@
 #include <fstream>
 #include <iomanip>
 #include <memory>
+#include <limits>
 #include <sstream>
 #include <stdexcept>
 #include <vector>
@@ -175,6 +176,9 @@ PlanarOdometry::PlanarOdometry(OdometryConfig config) : config_(config) {
   for (const double value : {config.velocity_std, config.yaw_rate_std, config.position_rw,
     config.yaw_rw, config.max_gap_s})
   {require(std::isfinite(value) && value > 0, "invalid_odometry_uncertainty");}
+  require(config.max_gap_s < static_cast<double>(std::numeric_limits<std::int64_t>::max()) / 1e9,
+    "invalid_odometry_uncertainty");
+  max_gap_ns_ = std::llround(config.max_gap_s * 1e9);
 }
 
 PlanarEstimate PlanarOdometry::update(const SpatialSample & sample) {
@@ -185,7 +189,11 @@ PlanarEstimate PlanarOdometry::update(const SpatialSample & sample) {
       const auto & old = *previous_;
       const double dt = sample.time_s - old.time_s;
       require(old.epoch == sample.epoch, "source_epoch_changed_restart_required");
-      require(sample.sequence > old.sequence && dt > 0 && dt <= config_.max_gap_s,
+      require(sample.header_ns.has_value() == old.header_ns.has_value(), "source_time_representation_changed");
+      const bool valid_gap = sample.header_ns ?
+        (*sample.header_ns > *old.header_ns && *sample.header_ns - *old.header_ns <= max_gap_ns_) :
+        (dt > 0 && dt <= config_.max_gap_s);
+      require(sample.sequence > old.sequence && valid_gap,
         "sequence_time_reversal_or_gap");
       const double ds = sample.distance_m - old.distance_m;
       const double dyaw = wrap(sample.yaw_rad - old.yaw_rad);
@@ -278,7 +286,8 @@ SourceGate::SourceGate(SourceConfig config) : config_(std::move(config)) {
     "device spatial data requires an explicit measured ROS-time mapping id");
 }
 
-void SourceGate::validate(const SourceMetadata & meta, const SpatialSample & sample, double now) const {
+void SourceGate::validate(const SourceMetadata & meta, const SpatialSample & sample, double now,
+    std::optional<std::int64_t> now_ns) const {
   require(meta.spatial_contract_version == 1 && meta.contract_version == 2 &&
     meta.frame_id == "base_link" && meta.geometry_id == config_.geometry_id &&
     meta.source_id == config_.expected_source_id && meta.clock_domain == config_.expected_clock_domain &&
@@ -296,7 +305,10 @@ void SourceGate::validate(const SourceMetadata & meta, const SpatialSample & sam
   } else {
     require(meta.ros_time_mapping_id == config_.expected_device_mapping_id, "unapproved_device_time_mapping");
   }
-  require(!(sample.time_s > now + .12 || (now > 0 && now - sample.time_s > .12)),
+  const bool outside_window = sample.header_ns && now_ns ?
+    (*sample.header_ns - *now_ns > 120000000LL || (*now_ns > 0 && *now_ns - *sample.header_ns > 120000000LL)) :
+    (sample.time_s > now + .12 || (now > 0 && now - sample.time_s > .12));
+  require(!outside_window,
     "state_source_time_outside_ros_window");
   sample.validate();
 }

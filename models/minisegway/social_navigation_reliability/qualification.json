@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "project": "Social Navigation: Perception Reliability and Closed-Loop Validation",
+  "registered_at_utc": "2026-10-27T09:54:04.484718+00:00",
+  "status": "preregistered_gates_not_motion_qualified",
+  "social_motion_qualified": false,
+  "scope": "MuJoCo/host software only; no D435/Pi5/STM32 physical qualification",
+  "preregistered_before_new_physical_SOCIAL_trials": true,
+  "input_locks": [
+    {
+      "path": "models/minisegway/social_navigation/config/acceptance.json",
+      "sha256": "c6a5a49ee7fdd1ae9b580a2c7a9977db9ff1543aa8a6c483b6113ed85afd6bd9"
+    },
+    {
+      "path": "models/minisegway/social_navigation/config/scenarios.json",
+      "sha256": "9ce5b8f88fd30f787e2f9dff5edaeff5cb9e43dca52b77aef20827d3b44df877"
+    },
+    {
+      "path": "models/minisegway/social_navigation/perception_envelope.md",
+      "sha256": "195dcc88d69104f4b9b974a52d6f493ec66e540231cfc5a74ce93d360c233ba3"
+    },
+    {
+      "path": "docs/RGBD_PERCEPTION.md",
+      "sha256": "eac57bff1dccbee05f608c5731b726dce07c053d16e15a8b1286637e784a1b81"
+    },
+    {
+      "path": "ros2_ws/src/companionbot_bringup/config/nav2.yaml",
+      "sha256": "218164dd677666e581309dabb54d52e4c8d433ae86527d24b99d910a57f0544c"
+    },
+    {
+      "path": "ros2_ws/src/companionbot_bringup/config/social_motion_qualification.json",
+      "sha256": "ebdac9e08177fa3e4dc9c227677f9cbdc4afbe94fc323da220a0a8536a1e1e89"
+    },
+    {
+      "path": "ros2_ws/src/companionbot_behavior/companionbot_behavior/core/behavior.py",
+      "sha256": "659248b044157e6698d06c5c1bea6548bd72c6ea62d71a37c674f448e18f1152"
+    },
+    {
+      "path": "ros2_ws/src/companionbot_behavior/companionbot_behavior/runtime/nav2_backend.py",
+      "sha256": "0530cfb8a9a6791160ce0df784d5e164c8ba6bc87eacf33fa98a3571547c138e"
+    },
+    {
+      "path": "ros2_ws/src/companionbot_follow/src/navigation_ingress.cpp",
+      "sha256": "b0318a79ac6c6c4067e64f3ec8fb4e01585978afe36e816d93641b86e9f329fd"
+    },
+    {
+      "path": "ros2_ws/src/companionbot_follow/src/motion_authority.cpp",
+      "sha256": "63ca409158a2b508cc1bf784084fee07d0acb3e7b39362a62dd3b1a273218969"
+    },
+    {
+      "path": "ros2_ws/src/companionbot_simulation/native/src/navigation_runtime.cpp",
+      "sha256": "38b477d05c6aa51026950039091f6cd8f91e6e8cf254524f34ea241e5c584b84"
+    },
+    {
+      "path": "models/minisegway/social_navigation_reliability/results/braking_prior/summary.json",
+      "sha256": "6c942ebd7ed32f93dea12ef95ee110f8c6e3632f9749a796dd9c2c8c55a084bd"
+    }
+  ],
+  "canonical_inherited_thresholds": {
+    "path": "models/minisegway/social_navigation/config/acceptance.json",
+    "rule": "Read these JSON objects from the SHA-locked canonical V1 acceptance file; no copied or relaxed thresholds.",
+    "json_pointers": [
+      "/gate0",
+      "/layer_software_and_shadow",
+      "/observation_motion_qualification",
+      "/physical_safety",
+      "/social_value",
+      "/no_person_equivalence"
+    ],
+    "paired_trial_conditions_pointer": "/paired_trials"
+  },
+  "current_user_goal_and_legacy_verdict": {
+    "current_user_goal_minimum_distinct_dynamic_scene_classes_with_independent_physical_improvement": 1,
+    "legacy_minimum_distinct_scenarios_pointer": "/social_value/minimum_distinct_scenarios_with_reduction",
+    "legacy_requirement_still_applies_to_legacy_acceptance_verdict": true,
+    "report_both_separately": true
+  },
+  "additional_preregistered_gates": {
+    "directional_costs_enabled": false,
+    "modes": [
+      "BASELINE",
+      "SHADOW",
+      "SOCIAL"
+    ],
+    "replications_per_mode_scenario_seed": 3,
+    "seeds": [
+      42
+    ],
+    "same_complete_perception_workload_all_modes": true,
+    "availability": {
+      "fresh_empty_is_global_no_people_proof": false,
+      "unknown_person_presence_is_clear_environment": false,
+      "per_person_invalid_or_missing_observation_is_fresh_position": false,
+      "retain_or_extrapolate_expired_position": false,
+      "source_wall_age_origin": "original acquisition in explicitly comparable source/host clock domains",
+      "source_epoch_change_or_TF_failure_requires_revoke_and_new_explicit_authorization": true,
+      "all_missing_ID_events_reset_direction_qualification": true,
+      "known_person_missing_requires_social_required_task_wait_or_stop": true,
+      "detector_empty_after_person_loss_cannot_implicitly_rearm_old_task": true,
+      "social_layer_health_and_lifecycle_required_in_addition_to_camera_person_topics": true
+    },
+    "authority_response": {
+      "maximum_freshness_expiry_to_authority_revoke_s": 0.05,
+      "basis": "engineering target of one existing 50ms ingress health period, to be proven with paired source/host timestamps; not a measured guarantee or TTL extension",
+      "authority_and_reference_reactivation_without_new_explicit_acquire_events_max": 0,
+      "faulted_or_restarted_costmap_recovery_must_not_resume_old_action": true,
+      "required_stall_failure_test": "executor stall must not extend social validity through the generic 350ms health watchdog; social expiry must be owned/enforced by the existing sole authority before qualification"
+    },
+    "physical_braking_test": {
+      "required_before_motion_qualification": true,
+      "same_final_RGBD_Nav2_workload_and_same_world_control_payload_required": true,
+      "test_initial_conditions": "original nominal straight 0.20m/s command; observed initial absolute GT speed <=0.21m/s, absolute yaw rate <=0.02rad/s; other conditions require their own preregistered braking experiment",
+      "maximum_takeover_to_stable_physical_speed_s": 4.0,
+      "physical_speed_threshold_m_s": 0.03,
+      "stability_definition": "below threshold continuously through next explicit authorization, with minimum 0.5s observed hold; MCU SAFE_HOLD alone does not count",
+      "maximum_post_takeover_planar_excursion_m": 0.25,
+      "basis": "new engineering limits, fixed before current trials; prior eight frozen Bookstore fixtures show at most 3.492s to stable |GT longitudinal speed|<=0.03m/s and 0.202589m forward excursion; these are finite historical measurements, not future/hardware bounds",
+      "not_an_authorized_motion_speed_envelope": true
+    },
+    "motion_envelope": {
+      "certified_robot_speed_m_s": null,
+      "certified_relative_speed_m_s": null,
+      "certified_minimum_entity_surface_clearance_m": null,
+      "certified_maximum_observation_interruption_s": null,
+      "maximum_permitted_position_age_reference": "canonical /observation_motion_qualification source and wall 200ms hard maxima; no grace or stale hold",
+      "condition": "D_available >= E_geometry + V_relative * (A + G + T_decision) + D_stop + V_person * T_stop, with explicitly bounded person acceleration added when relevant",
+      "each_term_requires": "same-scenario physical evidence or enforced deadline; a finite P95/max valid-update gap is not a future bound",
+      "missing_term_blocks_motion": true
+    },
+    "scene_preflight": {
+      "canonical_scene_file": "models/minisegway/social_navigation/config/scenarios.json",
+      "all_eight_scenes_must_be_preflighted_without_outcome_selection": true,
+      "each_candidate_keeps_failed_or_invisible_blocked_status": true,
+      "physical_actor_body_and_robot_geometry_required": true,
+      "static_and_actor_route_contact_or_unobservable_encounter_blocks_scene": true,
+      "posthoc_visibility_does_not_feed_runtime": true,
+      "STOP_CANCEL_and_independent_MCU_fault_variants_required": true,
+      "route_or_camera_profile_change_requires_new_pre_outcome_frozen_design": true
+    },
+    "paired_CPU": {
+      "canonical_source": "models/minisegway/social_navigation_reliability/config/experiments.json",
+      "json_pointer": "/cpu_preregistered_pairs",
+      "sha256": "f69f52bdf61f68e2cba54ea6f6912b4c590e51158fbc0d32355c722351cfa41d",
+      "old_10_05165pp_fail_preserved": true,
+      "note": "experiments.json alone defines number, order, windows and all-pairs criterion; the original <=10pp budget remains canonical in V1 acceptance."
+    }
+  },
+  "limited_investigation_stop_conditions": [
+    "If true-person visible coverage remains below inherited 95% at actual costmap cycles after the bounded Phase A interventions, preserve diagnosis and stop formal SOCIAL motion.",
+    "If source/host/TF/body geometry or bounded stopping/decision interval cannot be established, certified motion envelope stays null.",
+    "If sole existing authority cannot enforce social expiry and new explicit authorization semantics, SOCIAL qualification remains false.",
+    "A blocked scene is never replaced after inspecting paired social outcomes.",
+    "No hardware, controller, depth model, TTL, motion lease, MCU or frozen truth/tolerance change is authorized by these gates."
+  ],
+  "preregistered_threshold_change_rule": "Preserve this version and all results; any change is an explicit new experiment, never retroactive reclassification.",
+  "registration_revision": {
+    "reason": "Consolidate paired CPU experiment into the already-created single experiments.json source before new performance outcomes.",
+    "prior_registration": "models/minisegway/social_navigation_reliability/results/qualification_registration_initial.json",
+    "prior_sha256": "123c16401dc943423ba552a03cc10d5574b0e5193236a99c23d9bf9f955d7cf6",
+    "physical_SOCIAL_trials_executed_before_revision": 0
+  },
+  "input_lock_purpose": "Inputs as read at preregistration, not a ban on declared optimization/source or documentation updates. Canonical inherited acceptance and scenarios remain fixed; final as-run sources require separate hashes."
+}

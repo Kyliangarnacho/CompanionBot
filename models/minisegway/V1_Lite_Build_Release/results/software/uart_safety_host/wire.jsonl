@@ -1,0 +1,433 @@
+{"kind": 2, "sequence": 1, "tick": 88, "result": 0}
+{"kind": 3, "sequence": 1, "tick": 89, "result": 0}
+{"kind": 1, "sequence": 0, "tick": 89, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 2, "tick": 113, "result": 0}
+{"kind": 3, "sequence": 2, "tick": 113, "result": 0}
+{"kind": 1, "sequence": 1, "tick": 134, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 3, "tick": 140, "result": 0}
+{"kind": 3, "sequence": 3, "tick": 140, "result": 0}
+{"kind": 1, "sequence": 2, "tick": 161, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 4, "tick": 165, "result": 0}
+{"kind": 3, "sequence": 4, "tick": 165, "result": 0}
+{"kind": 1, "sequence": 3, "tick": 187, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 5, "tick": 190, "result": 0}
+{"kind": 3, "sequence": 5, "tick": 190, "result": 0}
+{"kind": 1, "sequence": 4, "tick": 212, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 6, "tick": 215, "result": 0}
+{"kind": 3, "sequence": 6, "tick": 215, "result": 0}
+{"kind": 1, "sequence": 5, "tick": 234, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 7, "tick": 240, "result": 0}
+{"kind": 3, "sequence": 7, "tick": 241, "result": 0}
+{"kind": 1, "sequence": 6, "tick": 260, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 8, "tick": 266, "result": 0}
+{"kind": 3, "sequence": 8, "tick": 266, "result": 0}
+{"kind": 1, "sequence": 7, "tick": 285, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 9, "tick": 291, "result": 0}
+{"kind": 3, "sequence": 9, "tick": 291, "result": 0}
+{"kind": 1, "sequence": 8, "tick": 310, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 10, "tick": 317, "result": 0}
+{"kind": 3, "sequence": 10, "tick": 317, "result": 0}
+{"kind": 1, "sequence": 9, "tick": 335, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 11, "tick": 343, "result": 0}
+{"kind": 3, "sequence": 11, "tick": 343, "result": 0}
+{"kind": 1, "sequence": 10, "tick": 361, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 12, "tick": 370, "result": 0}
+{"kind": 3, "sequence": 12, "tick": 370, "result": 0}
+{"kind": 1, "sequence": 11, "tick": 383, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 13, "tick": 394, "result": 0}
+{"kind": 3, "sequence": 13, "tick": 394, "result": 0}
+{"kind": 1, "sequence": 12, "tick": 408, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 14, "tick": 419, "result": 0}
+{"kind": 3, "sequence": 14, "tick": 419, "result": 0}
+{"kind": 1, "sequence": 13, "tick": 434, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 15, "tick": 444, "result": 0}
+{"kind": 3, "sequence": 15, "tick": 444, "result": 0}
+{"kind": 1, "sequence": 14, "tick": 459, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 16, "tick": 469, "result": 0}
+{"kind": 3, "sequence": 16, "tick": 470, "result": 0}
+{"kind": 1, "sequence": 15, "tick": 484, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 17, "tick": 495, "result": 0}
+{"kind": 3, "sequence": 17, "tick": 495, "result": 0}
+{"kind": 1, "sequence": 16, "tick": 507, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 18, "tick": 522, "result": 0}
+{"kind": 3, "sequence": 18, "tick": 523, "result": 0}
+{"kind": 1, "sequence": 17, "tick": 535, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 19, "tick": 548, "result": 0}
+{"kind": 3, "sequence": 19, "tick": 548, "result": 0}
+{"kind": 1, "sequence": 18, "tick": 560, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 20, "tick": 573, "result": 0}
+{"kind": 3, "sequence": 20, "tick": 573, "result": 0}
+{"kind": 1, "sequence": 19, "tick": 585, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 21, "tick": 598, "result": 0}
+{"kind": 3, "sequence": 21, "tick": 598, "result": 0}
+{"kind": 1, "sequence": 20, "tick": 610, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 22, "tick": 623, "result": 0}
+{"kind": 3, "sequence": 22, "tick": 623, "result": 0}
+{"kind": 1, "sequence": 21, "tick": 633, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 23, "tick": 648, "result": 0}
+{"kind": 3, "sequence": 23, "tick": 648, "result": 0}
+{"kind": 1, "sequence": 22, "tick": 658, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 24, "tick": 676, "result": 0}
+{"kind": 3, "sequence": 24, "tick": 676, "result": 0}
+{"kind": 1, "sequence": 23, "tick": 684, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 25, "tick": 699, "result": 0}
+{"kind": 3, "sequence": 25, "tick": 699, "result": 0}
+{"kind": 1, "sequence": 24, "tick": 711, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 26, "tick": 726, "result": 0}
+{"kind": 3, "sequence": 26, "tick": 726, "result": 0}
+{"kind": 1, "sequence": 25, "tick": 736, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 27, "tick": 751, "result": 0}
+{"kind": 3, "sequence": 27, "tick": 752, "result": 0}
+{"kind": 1, "sequence": 26, "tick": 761, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 28, "tick": 777, "result": 0}
+{"kind": 3, "sequence": 28, "tick": 777, "result": 0}
+{"kind": 1, "sequence": 27, "tick": 785, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 29, "tick": 802, "result": 0}
+{"kind": 3, "sequence": 29, "tick": 802, "result": 0}
+{"kind": 1, "sequence": 28, "tick": 810, "result": 0, "target_v": 0.0012499999720603228}
+{"kind": 2, "sequence": 30, "tick": 827, "result": 0}
+{"kind": 3, "sequence": 30, "tick": 828, "result": 0}
+{"kind": 1, "sequence": 29, "tick": 835, "result": 0, "target_v": 0.004999999888241291}
+{"kind": 2, "sequence": 31, "tick": 853, "result": 0}
+{"kind": 3, "sequence": 31, "tick": 853, "result": 0}
+{"kind": 1, "sequence": 30, "tick": 860, "result": 0, "target_v": 0.011250000447034836}
+{"kind": 2, "sequence": 32, "tick": 878, "result": 0}
+{"kind": 3, "sequence": 32, "tick": 878, "result": 0}
+{"kind": 1, "sequence": 31, "tick": 886, "result": 0, "target_v": 0.019999999552965164}
+{"kind": 2, "sequence": 33, "tick": 903, "result": 0}
+{"kind": 3, "sequence": 33, "tick": 904, "result": 0}
+{"kind": 1, "sequence": 32, "tick": 911, "result": 0, "target_v": 0.03125}
+{"kind": 2, "sequence": 34, "tick": 928, "result": 0}
+{"kind": 3, "sequence": 34, "tick": 929, "result": 0}
+{"kind": 1, "sequence": 33, "tick": 934, "result": 0, "target_v": 0.04500000178813934}
+{"kind": 2, "sequence": 35, "tick": 954, "result": 0}
+{"kind": 3, "sequence": 35, "tick": 954, "result": 0}
+{"kind": 1, "sequence": 34, "tick": 959, "result": 0, "target_v": 0.06098032742738724}
+{"kind": 4, "sequence": 1, "tick": 965, "result": 0}
+{"kind": 2, "sequence": 36, "tick": 979, "result": 0}
+{"kind": 3, "sequence": 36, "tick": 979, "result": 0}
+{"kind": 2, "sequence": 37, "tick": 1004, "result": 0}
+{"kind": 3, "sequence": 37, "tick": 1004, "result": 0}
+{"kind": 2, "sequence": 38, "tick": 1030, "result": 0}
+{"kind": 3, "sequence": 38, "tick": 1030, "result": 0}
+{"kind": 2, "sequence": 39, "tick": 1055, "result": 0}
+{"kind": 3, "sequence": 39, "tick": 1055, "result": 0}
+{"kind": 2, "sequence": 40, "tick": 1080, "result": 0}
+{"kind": 3, "sequence": 40, "tick": 1080, "result": 0}
+{"kind": 2, "sequence": 41, "tick": 1105, "result": 0}
+{"kind": 3, "sequence": 41, "tick": 1106, "result": 0}
+{"kind": 2, "sequence": 42, "tick": 1131, "result": 0}
+{"kind": 3, "sequence": 42, "tick": 1131, "result": 0}
+{"kind": 2, "sequence": 43, "tick": 1156, "result": 0}
+{"kind": 3, "sequence": 43, "tick": 1156, "result": 0}
+{"kind": 2, "sequence": 44, "tick": 1184, "result": 0}
+{"kind": 3, "sequence": 44, "tick": 1184, "result": 0}
+{"kind": 2, "sequence": 45, "tick": 1209, "result": 0}
+{"kind": 3, "sequence": 45, "tick": 1209, "result": 0}
+{"kind": 2, "sequence": 46, "tick": 1234, "result": 0}
+{"kind": 3, "sequence": 46, "tick": 1234, "result": 0}
+{"kind": 2, "sequence": 47, "tick": 1259, "result": 0}
+{"kind": 3, "sequence": 47, "tick": 1260, "result": 0}
+{"kind": 2, "sequence": 48, "tick": 1285, "result": 0}
+{"kind": 3, "sequence": 48, "tick": 1285, "result": 0}
+{"kind": 2, "sequence": 49, "tick": 1310, "result": 0}
+{"kind": 3, "sequence": 49, "tick": 1310, "result": 0}
+{"kind": 2, "sequence": 50, "tick": 1335, "result": 0}
+{"kind": 3, "sequence": 50, "tick": 1335, "result": 0}
+{"kind": 2, "sequence": 51, "tick": 1361, "result": 0}
+{"kind": 3, "sequence": 51, "tick": 1361, "result": 0}
+{"kind": 2, "sequence": 52, "tick": 1385, "result": 0}
+{"kind": 3, "sequence": 52, "tick": 1386, "result": 0}
+{"kind": 2, "sequence": 53, "tick": 1411, "result": 0}
+{"kind": 3, "sequence": 53, "tick": 1411, "result": 0}
+{"kind": 2, "sequence": 54, "tick": 1436, "result": 0}
+{"kind": 3, "sequence": 54, "tick": 1437, "result": 0}
+{"kind": 2, "sequence": 55, "tick": 1462, "result": 0}
+{"kind": 3, "sequence": 55, "tick": 1462, "result": 0}
+{"kind": 2, "sequence": 56, "tick": 1487, "result": 0}
+{"kind": 3, "sequence": 56, "tick": 1487, "result": 0}
+{"kind": 2, "sequence": 57, "tick": 1512, "result": 0}
+{"kind": 3, "sequence": 57, "tick": 1512, "result": 0}
+{"kind": 2, "sequence": 58, "tick": 1538, "result": 0}
+{"kind": 3, "sequence": 58, "tick": 1538, "result": 0}
+{"kind": 2, "sequence": 59, "tick": 1563, "result": 0}
+{"kind": 3, "sequence": 59, "tick": 1563, "result": 0}
+{"kind": 2, "sequence": 60, "tick": 1588, "result": 0}
+{"kind": 3, "sequence": 60, "tick": 1588, "result": 0}
+{"kind": 2, "sequence": 61, "tick": 1613, "result": 0}
+{"kind": 3, "sequence": 61, "tick": 1614, "result": 0}
+{"kind": 2, "sequence": 62, "tick": 1639, "result": 0}
+{"kind": 3, "sequence": 62, "tick": 1639, "result": 0}
+{"kind": 2, "sequence": 63, "tick": 1664, "result": 0}
+{"kind": 3, "sequence": 63, "tick": 1664, "result": 0}
+{"kind": 2, "sequence": 64, "tick": 1689, "result": 0}
+{"kind": 3, "sequence": 64, "tick": 1689, "result": 0}
+{"kind": 2, "sequence": 65, "tick": 1714, "result": 0}
+{"kind": 3, "sequence": 65, "tick": 1714, "result": 0}
+{"kind": 2, "sequence": 66, "tick": 1742, "result": 0}
+{"kind": 3, "sequence": 66, "tick": 1742, "result": 0}
+{"kind": 2, "sequence": 67, "tick": 1767, "result": 0}
+{"kind": 3, "sequence": 67, "tick": 1767, "result": 0}
+{"kind": 2, "sequence": 68, "tick": 1792, "result": 0}
+{"kind": 3, "sequence": 68, "tick": 1792, "result": 0}
+{"kind": 2, "sequence": 69, "tick": 1818, "result": 0}
+{"kind": 3, "sequence": 69, "tick": 1818, "result": 0}
+{"kind": 2, "sequence": 70, "tick": 1843, "result": 0}
+{"kind": 3, "sequence": 70, "tick": 1843, "result": 0}
+{"kind": 2, "sequence": 71, "tick": 1868, "result": 0}
+{"kind": 3, "sequence": 71, "tick": 1869, "result": 0}
+{"kind": 2, "sequence": 72, "tick": 1893, "result": 0}
+{"kind": 3, "sequence": 72, "tick": 1894, "result": 0}
+{"kind": 2, "sequence": 73, "tick": 1919, "result": 0}
+{"kind": 3, "sequence": 73, "tick": 1919, "result": 0}
+{"kind": 2, "sequence": 74, "tick": 1944, "result": 0}
+{"kind": 3, "sequence": 74, "tick": 1944, "result": 0}
+{"kind": 2, "sequence": 75, "tick": 1969, "result": 0}
+{"kind": 3, "sequence": 75, "tick": 1969, "result": 0}
+{"kind": 2, "sequence": 76, "tick": 1994, "result": 0}
+{"kind": 3, "sequence": 76, "tick": 1995, "result": 0}
+{"kind": 2, "sequence": 77, "tick": 2019, "result": 0}
+{"kind": 3, "sequence": 77, "tick": 2020, "result": 0}
+{"kind": 2, "sequence": 78, "tick": 2045, "result": 0}
+{"kind": 3, "sequence": 78, "tick": 2045, "result": 0}
+{"kind": 2, "sequence": 79, "tick": 2070, "result": 0}
+{"kind": 3, "sequence": 79, "tick": 2070, "result": 0}
+{"kind": 2, "sequence": 80, "tick": 2095, "result": 0}
+{"kind": 3, "sequence": 80, "tick": 2096, "result": 0}
+{"kind": 2, "sequence": 81, "tick": 2120, "result": 0}
+{"kind": 3, "sequence": 81, "tick": 2120, "result": 0}
+{"kind": 2, "sequence": 82, "tick": 2145, "result": 0}
+{"kind": 3, "sequence": 82, "tick": 2146, "result": 0}
+{"kind": 2, "sequence": 83, "tick": 2173, "result": 0}
+{"kind": 3, "sequence": 83, "tick": 2173, "result": 0}
+{"kind": 2, "sequence": 84, "tick": 2198, "result": 0}
+{"kind": 3, "sequence": 84, "tick": 2198, "result": 0}
+{"kind": 2, "sequence": 85, "tick": 2224, "result": 0}
+{"kind": 3, "sequence": 85, "tick": 2224, "result": 0}
+{"kind": 2, "sequence": 86, "tick": 2249, "result": 0}
+{"kind": 3, "sequence": 86, "tick": 2249, "result": 0}
+{"kind": 2, "sequence": 87, "tick": 2274, "result": 0}
+{"kind": 3, "sequence": 87, "tick": 2274, "result": 0}
+{"kind": 2, "sequence": 88, "tick": 2299, "result": 0}
+{"kind": 3, "sequence": 88, "tick": 2299, "result": 0}
+{"kind": 2, "sequence": 89, "tick": 2324, "result": 0}
+{"kind": 3, "sequence": 89, "tick": 2325, "result": 0}
+{"kind": 2, "sequence": 90, "tick": 2350, "result": 0}
+{"kind": 3, "sequence": 90, "tick": 2350, "result": 0}
+{"kind": 2, "sequence": 91, "tick": 2375, "result": 0}
+{"kind": 3, "sequence": 91, "tick": 2375, "result": 0}
+{"kind": 2, "sequence": 92, "tick": 2400, "result": 0}
+{"kind": 3, "sequence": 92, "tick": 2400, "result": 0}
+{"kind": 2, "sequence": 93, "tick": 2425, "result": 0}
+{"kind": 3, "sequence": 93, "tick": 2426, "result": 0}
+{"kind": 2, "sequence": 94, "tick": 2451, "result": 0}
+{"kind": 3, "sequence": 94, "tick": 2451, "result": 0}
+{"kind": 2, "sequence": 95, "tick": 2476, "result": 0}
+{"kind": 3, "sequence": 95, "tick": 2476, "result": 0}
+{"kind": 2, "sequence": 96, "tick": 2501, "result": 0}
+{"kind": 3, "sequence": 96, "tick": 2502, "result": 0}
+{"kind": 2, "sequence": 97, "tick": 2526, "result": 0}
+{"kind": 3, "sequence": 97, "tick": 2526, "result": 0}
+{"kind": 2, "sequence": 98, "tick": 2552, "result": 0}
+{"kind": 3, "sequence": 98, "tick": 2552, "result": 0}
+{"kind": 5, "sequence": 1, "tick": 2569, "result": 0}
+{"kind": 2, "sequence": 99, "tick": 2577, "result": 0}
+{"kind": 3, "sequence": 99, "tick": 2577, "result": 0}
+{"kind": 1, "sequence": 0, "tick": 2590, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 100, "tick": 2602, "result": 0}
+{"kind": 3, "sequence": 100, "tick": 2603, "result": 0}
+{"kind": 1, "sequence": 1, "tick": 2615, "result": 0, "target_v": 0.0012499999720603228}
+{"kind": 2, "sequence": 101, "tick": 2627, "result": 0}
+{"kind": 3, "sequence": 101, "tick": 2628, "result": 0}
+{"kind": 1, "sequence": 2, "tick": 2640, "result": 0, "target_v": 0.004999999888241291}
+{"kind": 2, "sequence": 102, "tick": 2655, "result": 0}
+{"kind": 3, "sequence": 102, "tick": 2655, "result": 0}
+{"kind": 1, "sequence": 3, "tick": 2668, "result": 0, "target_v": 0.011250000447034836}
+{"kind": 2, "sequence": 103, "tick": 2680, "result": 0}
+{"kind": 3, "sequence": 103, "tick": 2681, "result": 0}
+{"kind": 1, "sequence": 4, "tick": 2693, "result": 0, "target_v": 0.019999999552965164}
+{"kind": 2, "sequence": 104, "tick": 2705, "result": 0}
+{"kind": 3, "sequence": 104, "tick": 2705, "result": 0}
+{"kind": 1, "sequence": 5, "tick": 2716, "result": 0, "target_v": 0.03125}
+{"kind": 2, "sequence": 105, "tick": 2731, "result": 0}
+{"kind": 3, "sequence": 105, "tick": 2731, "result": 0}
+{"kind": 1, "sequence": 6, "tick": 2741, "result": 0, "target_v": 0.04498692601919174}
+{"kind": 2, "sequence": 106, "tick": 2756, "result": 0}
+{"kind": 3, "sequence": 106, "tick": 2757, "result": 0}
+{"kind": 1, "sequence": 7, "tick": 2767, "result": 0, "target_v": 0.059672001749277115}
+{"kind": 4, "sequence": 2, "tick": 2770, "result": 0}
+{"kind": 2, "sequence": 107, "tick": 2782, "result": 0}
+{"kind": 3, "sequence": 107, "tick": 2782, "result": 0}
+{"kind": 2, "sequence": 108, "tick": 2807, "result": 0}
+{"kind": 3, "sequence": 108, "tick": 2807, "result": 0}
+{"kind": 2, "sequence": 109, "tick": 2832, "result": 0}
+{"kind": 3, "sequence": 109, "tick": 2832, "result": 0}
+{"kind": 2, "sequence": 110, "tick": 2857, "result": 0}
+{"kind": 3, "sequence": 110, "tick": 2857, "result": 0}
+{"kind": 2, "sequence": 111, "tick": 2883, "result": 0}
+{"kind": 3, "sequence": 111, "tick": 2883, "result": 0}
+{"kind": 2, "sequence": 112, "tick": 2908, "result": 0}
+{"kind": 3, "sequence": 112, "tick": 2908, "result": 0}
+{"kind": 2, "sequence": 113, "tick": 2933, "result": 0}
+{"kind": 3, "sequence": 113, "tick": 2934, "result": 0}
+{"kind": 2, "sequence": 114, "tick": 2958, "result": 0}
+{"kind": 3, "sequence": 114, "tick": 2958, "result": 0}
+{"kind": 2, "sequence": 115, "tick": 2984, "result": 0}
+{"kind": 3, "sequence": 115, "tick": 2984, "result": 0}
+{"kind": 2, "sequence": 116, "tick": 3009, "result": 0}
+{"kind": 3, "sequence": 116, "tick": 3009, "result": 0}
+{"kind": 2, "sequence": 117, "tick": 3034, "result": 0}
+{"kind": 3, "sequence": 117, "tick": 3034, "result": 0}
+{"kind": 2, "sequence": 118, "tick": 3060, "result": 0}
+{"kind": 3, "sequence": 118, "tick": 3060, "result": 0}
+{"kind": 2, "sequence": 119, "tick": 3085, "result": 0}
+{"kind": 3, "sequence": 119, "tick": 3085, "result": 0}
+{"kind": 2, "sequence": 120, "tick": 3110, "result": 0}
+{"kind": 3, "sequence": 120, "tick": 3110, "result": 0}
+{"kind": 2, "sequence": 121, "tick": 3135, "result": 0}
+{"kind": 3, "sequence": 121, "tick": 3135, "result": 0}
+{"kind": 2, "sequence": 122, "tick": 3160, "result": 0}
+{"kind": 3, "sequence": 122, "tick": 3161, "result": 0}
+{"kind": 2, "sequence": 123, "tick": 3186, "result": 0}
+{"kind": 3, "sequence": 123, "tick": 3186, "result": 0}
+{"kind": 2, "sequence": 124, "tick": 3213, "result": 0}
+{"kind": 3, "sequence": 124, "tick": 3214, "result": 0}
+{"kind": 2, "sequence": 125, "tick": 3236, "result": 0}
+{"kind": 3, "sequence": 125, "tick": 3236, "result": 0}
+{"kind": 2, "sequence": 126, "tick": 3264, "result": 0}
+{"kind": 3, "sequence": 126, "tick": 3264, "result": 0}
+{"kind": 2, "sequence": 127, "tick": 3287, "result": 0}
+{"kind": 3, "sequence": 127, "tick": 3287, "result": 0}
+{"kind": 2, "sequence": 128, "tick": 3315, "result": 0}
+{"kind": 3, "sequence": 128, "tick": 3315, "result": 0}
+{"kind": 2, "sequence": 129, "tick": 3337, "result": 0}
+{"kind": 3, "sequence": 129, "tick": 3338, "result": 0}
+{"kind": 2, "sequence": 130, "tick": 3365, "result": 0}
+{"kind": 3, "sequence": 130, "tick": 3366, "result": 0}
+{"kind": 2, "sequence": 131, "tick": 3391, "result": 0}
+{"kind": 3, "sequence": 131, "tick": 3391, "result": 0}
+{"kind": 2, "sequence": 132, "tick": 3416, "result": 0}
+{"kind": 3, "sequence": 132, "tick": 3416, "result": 0}
+{"kind": 2, "sequence": 133, "tick": 3441, "result": 0}
+{"kind": 3, "sequence": 133, "tick": 3441, "result": 0}
+{"kind": 2, "sequence": 134, "tick": 3466, "result": 0}
+{"kind": 3, "sequence": 134, "tick": 3466, "result": 0}
+{"kind": 2, "sequence": 135, "tick": 3492, "result": 0}
+{"kind": 3, "sequence": 135, "tick": 3492, "result": 0}
+{"kind": 2, "sequence": 136, "tick": 3517, "result": 0}
+{"kind": 3, "sequence": 136, "tick": 3517, "result": 0}
+{"kind": 2, "sequence": 137, "tick": 3542, "result": 0}
+{"kind": 3, "sequence": 137, "tick": 3542, "result": 0}
+{"kind": 2, "sequence": 138, "tick": 3567, "result": 0}
+{"kind": 3, "sequence": 138, "tick": 3567, "result": 0}
+{"kind": 2, "sequence": 139, "tick": 3593, "result": 0}
+{"kind": 3, "sequence": 139, "tick": 3593, "result": 0}
+{"kind": 2, "sequence": 140, "tick": 3618, "result": 0}
+{"kind": 3, "sequence": 140, "tick": 3618, "result": 0}
+{"kind": 2, "sequence": 141, "tick": 3643, "result": 0}
+{"kind": 3, "sequence": 141, "tick": 3643, "result": 0}
+{"kind": 2, "sequence": 142, "tick": 3668, "result": 0}
+{"kind": 3, "sequence": 142, "tick": 3668, "result": 0}
+{"kind": 2, "sequence": 143, "tick": 3693, "result": 0}
+{"kind": 3, "sequence": 143, "tick": 3694, "result": 0}
+{"kind": 2, "sequence": 144, "tick": 3719, "result": 0}
+{"kind": 3, "sequence": 144, "tick": 3719, "result": 0}
+{"kind": 2, "sequence": 145, "tick": 3744, "result": 0}
+{"kind": 3, "sequence": 145, "tick": 3744, "result": 0}
+{"kind": 2, "sequence": 146, "tick": 3769, "result": 0}
+{"kind": 3, "sequence": 146, "tick": 3769, "result": 0}
+{"kind": 2, "sequence": 147, "tick": 3794, "result": 0}
+{"kind": 3, "sequence": 147, "tick": 3795, "result": 0}
+{"kind": 2, "sequence": 148, "tick": 3819, "result": 0}
+{"kind": 3, "sequence": 148, "tick": 3820, "result": 0}
+{"kind": 2, "sequence": 149, "tick": 3845, "result": 0}
+{"kind": 3, "sequence": 149, "tick": 3845, "result": 0}
+{"kind": 2, "sequence": 150, "tick": 3870, "result": 0}
+{"kind": 3, "sequence": 150, "tick": 3871, "result": 0}
+{"kind": 2, "sequence": 151, "tick": 3896, "result": 0}
+{"kind": 3, "sequence": 151, "tick": 3896, "result": 0}
+{"kind": 2, "sequence": 152, "tick": 3923, "result": 0}
+{"kind": 3, "sequence": 152, "tick": 3923, "result": 0}
+{"kind": 2, "sequence": 153, "tick": 3948, "result": 0}
+{"kind": 3, "sequence": 153, "tick": 3949, "result": 0}
+{"kind": 2, "sequence": 154, "tick": 3974, "result": 0}
+{"kind": 3, "sequence": 154, "tick": 3974, "result": 0}
+{"kind": 2, "sequence": 155, "tick": 3999, "result": 0}
+{"kind": 3, "sequence": 155, "tick": 3999, "result": 0}
+{"kind": 2, "sequence": 156, "tick": 4025, "result": 0}
+{"kind": 3, "sequence": 156, "tick": 4025, "result": 0}
+{"kind": 2, "sequence": 157, "tick": 4049, "result": 0}
+{"kind": 3, "sequence": 157, "tick": 4050, "result": 0}
+{"kind": 2, "sequence": 158, "tick": 4075, "result": 0}
+{"kind": 3, "sequence": 158, "tick": 4075, "result": 0}
+{"kind": 2, "sequence": 159, "tick": 4100, "result": 0}
+{"kind": 3, "sequence": 159, "tick": 4100, "result": 0}
+{"kind": 2, "sequence": 160, "tick": 4125, "result": 0}
+{"kind": 3, "sequence": 160, "tick": 4125, "result": 0}
+{"kind": 2, "sequence": 161, "tick": 4150, "result": 0}
+{"kind": 3, "sequence": 161, "tick": 4150, "result": 0}
+{"kind": 2, "sequence": 162, "tick": 4176, "result": 0}
+{"kind": 3, "sequence": 162, "tick": 4176, "result": 0}
+{"kind": 2, "sequence": 163, "tick": 4201, "result": 0}
+{"kind": 3, "sequence": 163, "tick": 4201, "result": 0}
+{"kind": 2, "sequence": 164, "tick": 4226, "result": 0}
+{"kind": 3, "sequence": 164, "tick": 4226, "result": 0}
+{"kind": 2, "sequence": 165, "tick": 4251, "result": 0}
+{"kind": 3, "sequence": 165, "tick": 4251, "result": 0}
+{"kind": 2, "sequence": 166, "tick": 4276, "result": 0}
+{"kind": 3, "sequence": 166, "tick": 4277, "result": 0}
+{"kind": 2, "sequence": 167, "tick": 4302, "result": 0}
+{"kind": 3, "sequence": 167, "tick": 4302, "result": 0}
+{"kind": 2, "sequence": 168, "tick": 4327, "result": 0}
+{"kind": 3, "sequence": 168, "tick": 4327, "result": 0}
+{"kind": 5, "sequence": 2, "tick": 4350, "result": 0}
+{"kind": 2, "sequence": 169, "tick": 4352, "result": 0}
+{"kind": 3, "sequence": 169, "tick": 4352, "result": 0}
+{"kind": 1, "sequence": 0, "tick": 4370, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 170, "tick": 4379, "result": 0}
+{"kind": 3, "sequence": 170, "tick": 4379, "result": 0}
+{"kind": 1, "sequence": 1, "tick": 4396, "result": 0, "target_v": 0.0012499999720603228}
+{"kind": 2, "sequence": 171, "tick": 4403, "result": 0}
+{"kind": 3, "sequence": 171, "tick": 4403, "result": 0}
+{"kind": 1, "sequence": 2, "tick": 4423, "result": 0, "target_v": 0.004999999888241291}
+{"kind": 2, "sequence": 172, "tick": 4430, "result": 0}
+{"kind": 3, "sequence": 172, "tick": 4430, "result": 0}
+{"kind": 1, "sequence": 3, "tick": 4448, "result": 0, "target_v": 0.011250000447034836}
+{"kind": 2, "sequence": 173, "tick": 4456, "result": 0}
+{"kind": 3, "sequence": 173, "tick": 4456, "result": 0}
+{"kind": 1, "sequence": 4, "tick": 4473, "result": 0, "target_v": 0.019999999552965164}
+{"kind": 2, "sequence": 174, "tick": 4482, "result": 0}
+{"kind": 3, "sequence": 174, "tick": 4482, "result": 0}
+{"kind": 1, "sequence": 5, "tick": 4498, "result": 0, "target_v": 0.03125}
+{"kind": 2, "sequence": 175, "tick": 4508, "result": 0}
+{"kind": 3, "sequence": 175, "tick": 4508, "result": 0}
+{"kind": 1, "sequence": 6, "tick": 4521, "result": 0, "target_v": 0.04498692601919174}
+{"kind": 2, "sequence": 176, "tick": 4534, "result": 0}
+{"kind": 3, "sequence": 176, "tick": 4534, "result": 0}
+{"kind": 1, "sequence": 7, "tick": 4546, "result": 0, "target_v": 0.059672001749277115}
+{"kind": 2, "sequence": 177, "tick": 4559, "result": 0}
+{"kind": 3, "sequence": 177, "tick": 4559, "result": 0}
+{"kind": 1, "sequence": 8, "tick": 4572, "result": 0, "target_v": 0.07262200117111206}
+{"kind": 2, "sequence": 178, "tick": 4586, "result": 0}
+{"kind": 3, "sequence": 178, "tick": 4587, "result": 0}
+{"kind": 4, "sequence": 3, "tick": 4592, "result": 0}
+{"kind": 2, "sequence": 179, "tick": 4612, "result": 0}
+{"kind": 3, "sequence": 179, "tick": 4612, "result": 0}
+{"kind": 2, "sequence": 180, "tick": 4637, "result": 0}
+{"kind": 3, "sequence": 180, "tick": 4637, "result": 0}
+{"kind": 2, "sequence": 181, "tick": 4662, "result": 0}
+{"kind": 3, "sequence": 181, "tick": 4663, "result": 0}
+{"kind": 2, "sequence": 182, "tick": 4688, "result": 0}
+{"kind": 3, "sequence": 182, "tick": 4688, "result": 0}
+{"kind": 2, "sequence": 183, "tick": 4890, "result": 0}
+{"kind": 3, "sequence": 183, "tick": 4890, "result": 0}
+{"kind": 2, "sequence": 184, "tick": 4916, "result": 0}
+{"kind": 3, "sequence": 184, "tick": 4916, "result": 0}
+{"kind": 2, "sequence": 185, "tick": 4941, "result": 0}
+{"kind": 3, "sequence": 185, "tick": 4941, "result": 0}
+{"kind": 2, "sequence": 186, "tick": 4966, "result": 0}
+{"kind": 3, "sequence": 186, "tick": 4966, "result": 0}
+{"kind": 2, "sequence": 187, "tick": 4991, "result": 0}
+{"kind": 3, "sequence": 187, "tick": 4991, "result": 0}
+{"kind": 2, "sequence": 188, "tick": 5016, "result": 0}
+{"kind": 3, "sequence": 188, "tick": 5017, "result": 0}

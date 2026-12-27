@@ -1,0 +1,48 @@
+{
+  "procurement_release": "HOLD",
+  "support_design": "explicit independent shaft/bearings geometry assembled; no direct wheel load on motor shaft intended",
+  "new_track_m": 0.3126,
+  "old_frozen_track_m": 0.22,
+  "interfaces_with_manufacturing_geometry": [
+    "base bearing/motor clamp M4 pattern",
+    "7mm motor height shims",
+    "50mm shaft and Oldham insertion",
+    "collar and hub stack",
+    "six M3 wheel-hole spacing with1mm washers",
+    "four plate grid",
+    "camera platform legs",
+    "battery/converter adjustable strap slots",
+    "Pi reference mounting grid",
+    "Nucleo adaptable edge-clamp slots"
+  ],
+  "not_closed": [
+    {
+      "id": "MECH_LOAD_LIFE",
+      "detail": "goBILDA assembly radial/moment rating not supplied; wheel plastic load/life and clamped shaft slip/impact not verified"
+    },
+    {
+      "id": "MECH_FRAME",
+      "detail": "threaded rod frame/fastener actual head keepout,anti-loosening,impact and cable routing not qualified"
+    },
+    {
+      "id": "LIDAR_MAST",
+      "detail": "A1M8 bottom-hole datum and exact mast joints absent; envelope only"
+    },
+    {
+      "id": "D435_THREAD_DEPTH",
+      "detail": "central tripod nominal interface specified; permissible thread depth of supplied revision not confirmed"
+    },
+    {
+      "id": "POWER_SAFETY_MOUNTS",
+      "detail": "relay socket/estop/reset/master panel detailed mount and terminal cover not fabricated"
+    },
+    {
+      "id": "Nucleo_edge_clamps",
+      "detail": "adjustment slots supplied; exact insulating PCB clamp part and board empty-edge engagement not confirmed"
+    },
+    {
+      "id": "MASS",
+      "detail": "supplier/calc/budget distinctions retained; all measured_mass fields null, complete assembly mass/CoM needs scale"
+    }
+  ]
+}

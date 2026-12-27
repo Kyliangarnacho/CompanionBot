@@ -1,0 +1,19 @@
+{
+  "models/minisegway/V1_Lite_Build_Release/mechanical/assembly_layout.svg": true,
+  "models/minisegway/V1_Lite_Build_Release/electrical/electrical_wiring.svg": true,
+  "models/minisegway/V1_Lite_Build_Release/mechanical/assembly.md": {
+    "bad_local_links": []
+  },
+  "models/minisegway/V1_Lite_Build_Release/electrical/Wiring_and_Power.md": {
+    "bad_local_links": []
+  },
+  "models/minisegway/V1_Lite_Build_Release/electrical/README.md": {
+    "bad_local_links": []
+  },
+  "cad": {
+    "own_parts": 8,
+    "own_part_clashes": [],
+    "manufacturing_release": false
+  },
+  "pin_schedule_rows": 33
+}

@@ -1,0 +1,4 @@
+Transcribed tool stderr from report check invoked before corrected C++ build completed; old installed extension still lacked the new field.
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+KeyError: 'physical_disarm_confirmed'

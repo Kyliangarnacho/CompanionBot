@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "project": "Human-Aware Navigation — Observable Encounter V1",
+  "closed_utc": "2026-10-28T07:01:25.105209+00:00",
+  "status": "FINITE_ENGINEERING_CLOSED_NO_GO",
+  "social_motion_qualified": false,
+  "production_authorization_file_changed": false,
+  "selected_formal_geometry": "A_original_cpp_production_ROI_not_newly_qualified",
+  "WP1": {
+    "work_package": "WP1",
+    "scene_case_count": 12,
+    "scene_rgbd_frames": 960,
+    "person_source_denominator": "2Hz independently rendered samples only; no between-sample visibility claim",
+    "collision_free_cases": 12,
+    "route_update_states_per_scene": 2501,
+    "minimum_capsule_clearance_m": 0.04929085423492369,
+    "historical_source_frames": 142,
+    "historical_exact_archived_skin_frames": 514,
+    "historical_late_visible_person_samples": 188,
+    "historical_late_native_depth_rejection_person_samples": 184,
+    "historical_late_host_stale_person_samples": 4,
+    "historical_late_host_stale_arrays": 2,
+    "first_original_depth_reconstruction": "12 run first frames, all255280 jointly valid pixels exact",
+    "social_motion_authorized": false,
+    "limitations": [
+      "Fixed-camera offline scenes do not certify moving-robot Action route intersection or safety.",
+      "2Hz denominator cannot certify 200ms freshness.",
+      "Capsule collision is original scene proxy, not complete human occupied geometry.",
+      "Nominal true-empty dev/heldout identical, not independent generalization evidence."
+    ]
+  },
+  "WP2": {
+    "fixed_policies": [
+      "A_production",
+      "B_previous_narrow",
+      "C_opencv_floating_depth_connected_component"
+    ],
+    "new_dynamic_frames": 960,
+    "dynamic_detection_candidates": 700,
+    "dynamic_policy_evaluations": 2100,
+    "candidate_C_new_heldout_surface_purity_failures": 1,
+    "candidate_C_old_independent_surface_purity_failures": 3,
+    "candidate_promoted": false,
+    "no_more_candidate_search": true,
+    "new_geometry_or_motion_qualification_for_A": false
+  },
+  "WP3": {
+    "normal_socket_trial_durations_s": [
+      30,
+      30
+    ],
+    "profile_order_hz": [
+      8,
+      15
+    ],
+    "resolution": [
+      640,
+      480
+    ],
+    "capture_attempts": [
+      241,
+      451
+    ],
+    "actual_rendered_frames": [
+      241,
+      337
+    ],
+    "renderer_latest_overwrites": [
+      0,
+      114
+    ],
+    "valid_position_frames": [
+      74,
+      89
+    ],
+    "maximum_valid_source_gap_s": [
+      16,
+      16.068
+    ],
+    "default_cadence_remains_hz": 8,
+    "profile15_promoted": false,
+    "required_per_visible_person_fresh_costmap_cycle_fraction": 0.95,
+    "canonical_after_explicit_readiness_fraction": null,
+    "readiness_fraction_unavailable_reason": "first-ready source timestamp absent from these runs; whole-window ratios include startup/grace",
+    "full_window_local_fresh_counts": [
+      [
+        48,
+        344
+      ],
+      [
+        32,
+        353
+      ]
+    ],
+    "full_window_global_fresh_counts": [
+      [
+        16,
+        70
+      ],
+      [
+        7,
+        71
+      ]
+    ],
+    "source_host_ttl_s": 0.2,
+    "online_C_trial_executed": false,
+    "production_A_qualified": false
+  },
+  "WP4": {
+    "scope": "WP4 native and installed ComputePathToPose software validation",
+    "software_diagnostic_passed": true,
+    "social_motion_qualified": false,
+    "planner_read_deadline_qualified": false,
+    "decision": "NO-GO",
+    "responsibility_boundary": "cached master costmap/current has no source deadline at planner read",
+    "native_evidence": "nav2_native_final/stdout.txt",
+    "action_evidence": "nav2_action_04/summary.json",
+    "counterexample_source_age_ns": 201000000,
+    "global_only_derivation": "nav2_review/global_only_derivation.json",
+    "source_lock": "nav2_review/source_lock.json",
+    "bt_scope": "official nodes, mock planning/follow Actions only",
+    "navigate_to_pose_lifecycle_tested": false,
+    "physical_social_tested": false,
+    "production_modified": false,
+    "original_failed_attempts": [
+      "nav2_action_01: startup directory conflict, no process",
+      "nav2_action_02: sandbox DDS socket denied",
+      "nav2_action_03: fixture omitted finite empty-map bounds, no Action"
+    ],
+    "report": "models/minisegway/observable_encounter_v1/NAV2_CONSUMPTION.md"
+  },
+  "WP5": {
+    "conditional_dynamic_three_mode_physical_ablation_executed": false,
+    "independent_human_physical_behavior_improvement_demonstrated": false,
+    "sole_authority_social_deadline_integration_implemented_or_qualified": false,
+    "reason": "geometry, continuous observations, planner-read and authority prerequisites not all qualified"
+  },
+  "regression": {
+    "build": true,
+    "tests": true,
+    "native": true,
+    "physical": true,
+    "pytest_passed": 673,
+    "colcon_tests": 801,
+    "colcon_errors": 0,
+    "colcon_failures": 0,
+    "colcon_skipped": 0,
+    "original_native_ticks": 199300,
+    "empty_functional": true,
+    "original_person_required_shadow_verdict_for_empty": false,
+    "frozen_files_unchanged": 1003,
+    "protected_inputs_unchanged": 47,
+    "legacy_strict_SAFETY_parity": "FAIL preserved",
+    "legacy_added_CPU_budget": "FAIL preserved; not recertified"
+  },
+  "limits": {
+    "physical_D435_validated": false,
+    "Pi5_validated": false,
+    "STM32G474_physical_IO_validated": false,
+    "GUI_validated": false,
+    "committed_or_pushed": false,
+    "historical_DDS_and_watchdog_causes_resolved": false,
+    "moving_robot_scene_route_intersection_certified": false,
+    "body_center_full_occupancy_permanent_identity_or_probability_covariance_certified": false
+  },
+  "next_SOCIAL_stage": "NO_GO; no automatic follow-on engineering",
+  "evidence_sha256": {
+    "wp1_verdict.json": "09d819ea531ee1743671af65306fc403daf287372386a06b2856bbc809a1b17a",
+    "encounters/summary.json": "00937926768d447527b3eca7fd5d3f2e4a204cd05c1f6456db9ddb2198bd11aa",
+    "historical_visibility/summary.json": "501410f296003f8d72d0f54ea6969ad1065d5e3863d85d00763b0d1c70e55e4c",
+    "rgbd/geometry_abc/summary.json": "d72e88a3d2cb8d256b075adee87fc85e8dffecaa9e2e29abd0cd9aae3d10c5f6",
+    "rgbd/dynamic_abc_visibility/summary.json": "8dea2821698302050ab327e5fa9ee9b0dec44b2804727b3bf52e75ce7fb3ac98",
+    "rgbd/cadence_local_socket/manifest.json": "df35214eb1be518ae9c709af4ae856a8e663675283b06faa00601ae3869aca6a",
+    "rgbd/online_visibility_8hz_final/summary.json": "e9c5f041b5ce0fcddc81022879febd140968f0ea72c9f805cd0ca1be1f3f738d",
+    "rgbd/online_visibility_15hz/summary.json": "098a225acf7cc4536572a33c887dd9f5344d63c4e198475066050215ab89b629",
+    "nav2_validation.json": "07594bcda90bcb390d339dc3d3a43e6ffa660dfa67fd0f7e3f4573989bf8e330",
+    "nav2_action_04/summary.json": "1d3e669d3a3c1d6bb5a25a7ad4d8da43681e05b185af1a96e1196e1eeb4e1115",
+    "regression/build_summary.json": "5f0105caead4c299ddf66ccd565194ea6aca5a001d2c83ce58127d5a6ddab936",
+    "regression/tests_summary.json": "eb119556a7776240d6c71d820e83e30dc52583c26f2d2112c9275ea63854973c",
+    "regression/native_summary.json": "9104cad4d8a02efdfb67aa6f934e2d44b77c9b2322600e60ba77170d6e8c0b7c",
+    "regression/physical_summary.json": "86de0bbe83c85d34c63a20f3da7851309749e008b813e34bcc1136ce156dcc61",
+    "empty_shadow/empty_functional_verdict.json": "b1fc9ce93abe8d4e2ab33897d841b64cd89b3ff91472290776be58678f0afa93",
+    "release_audit_final.json": "c8e7b55c6838b82c98921cafd38467f14cd15e8e5e6142e8b034292612629b49"
+  },
+  "registration_sha256": {
+    "config/dev_empty.json": "4113bd28dcdbaea3e5e8260f873bf9453a21e5b6362c65e9bbacf12f4f1db14d",
+    "config/dev_shelf_crossing.json": "a6493a0f3c3a12ad181fe9a254bc20a1286a939857a695a07e6116d9e8539f1b",
+    "config/dev_stop_wait_leave.json": "c727c961050c70bd28d161d102170b5bfad54eb8ace06f96ac6793f5745f8de6",
+    "config/dev_sustained.json": "7116c0b9f4fc1acc8501b0afa293666e7c16618578008ff8cc19b08484301e6c",
+    "config/dev_two_crossing.json": "c99d5dc96f1ab95415c0280ee6d2de302a18e719a13dd54369009b42a027eeb1",
+    "config/dev_visibility_loss.json": "e56833a543c23dec0bd02df1b1831579491e33813643f7afdeeea138a3a71c69",
+    "config/empty_source_regression.json": "d7dd8d40cd922dbfb4b2b6f794b99a817d21af325843f3b1ba14c878764bd760",
+    "config/encounters.json": "6edc8a1b8afec0ff461c65c7667606727f26530d20df212207adc656385f0561",
+    "config/experiments.json": "0021dfe492d9fdf51f9813ab45f9204ec3f503ca30fae5caeee8208e47d1f354",
+    "config/nav2_preregistration.json": "57808620c0b44308c2e75aa273403b101ef1ae39e8c61a23ec1bd5af9ad262af",
+    "config/rgbd_comparison.json": "4b42413f98eafa451658a5cb281f994d4045c87251bdc4148ec4f4aa1e1ad4fe",
+    "config/test_empty.json": "4113bd28dcdbaea3e5e8260f873bf9453a21e5b6362c65e9bbacf12f4f1db14d",
+    "config/test_shelf_crossing.json": "4561f36b0cbed34b7b2de1d1b46215378d7ee5895a0d5c54d1974035c2bde49e",
+    "config/test_stop_wait_leave.json": "f8a905fcfe293b0d24904583b1a54caccf41c0d90b0e8001d695f56fd5875a58",
+    "config/test_sustained.json": "c49d68ece54447cf3ed68de49e066cbbcaf06c781a46732a77c45ff10683d05e",
+    "config/test_two_crossing.json": "ba06f65542cfcfcd354c0f837035ee3ab78587c87036588533dcb618432a8dcb",
+    "config/test_visibility_loss.json": "9aec65cd0b4ccdaba382347754ec612226d910b1fbc2cbeaa3540aa342b71d09"
+  }
+}

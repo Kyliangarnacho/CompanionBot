@@ -1,0 +1,90 @@
+{
+  "repository": "https://github.com/ros-navigation/navigation2",
+  "version": "1.3.12",
+  "commit": "6be3614013ec586051b86c97b919b293281490fe",
+  "license": "Apache-2.0; original upstream source not redistributed in repository",
+  "prior_source_lock": "models/minisegway/social_navigation/social_upstream.lock.json",
+  "additional_read_sources": [
+    {
+      "file": ".venv/assets/social_reliability_upstream/navigation2/nav2_behavior_tree/plugins/condition/path_expiring_timer_condition.cpp",
+      "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_behavior_tree/plugins/condition/path_expiring_timer_condition.cpp",
+      "sha256": "4f00a6dd47a0d6ebe5d9536b0a574d6a06e8d35053ce8ffbac541f75756e629e",
+      "bytes": 2051
+    },
+    {
+      "file": ".venv/assets/social_reliability_upstream/navigation2/nav2_behavior_tree/plugins/condition/goal_reached_condition.cpp",
+      "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_behavior_tree/plugins/condition/goal_reached_condition.cpp",
+      "sha256": "91b5ce4c9874948f694c1ae60e69224c61492cd7694d3e7f2ac15af09a8d38e1",
+      "bytes": 2738
+    },
+    {
+      "file": ".venv/assets/social_reliability_upstream/navigation2/nav2_behavior_tree/plugins/decorator/rate_controller.cpp",
+      "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_behavior_tree/plugins/decorator/rate_controller.cpp",
+      "sha256": "01ab8a2be7983df8211ce450721ec156894a19d281dd49f5e40c2aa37cf0ba97",
+      "bytes": 2682
+    },
+    {
+      "file": ".venv/assets/social_reliability_upstream/navigation2/nav2_behavior_tree/plugins/control/pipeline_sequence.cpp",
+      "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/6be3614013ec586051b86c97b919b293281490fe/nav2_behavior_tree/plugins/control/pipeline_sequence.cpp",
+      "sha256": "c15dab6f8083f4ccc4bf69a937a2e1382df33843b897130145380a9b42659bbb",
+      "bytes": 2634
+    }
+  ],
+  "installed_inputs": [
+    {
+      "path": "/opt/ros/jazzy/share/nav2_planner/package.xml",
+      "sha256": "aed1add784a5ed9eac3aa1550da6da42b0b68f4aadf99baeb6c6d240f477728d",
+      "bytes": 1046
+    },
+    {
+      "path": "/opt/ros/jazzy/share/nav2_smac_planner/package.xml",
+      "sha256": "099f21b1fe0b37a0c77a143f3f5c9ab2f24108beec209e74a87c61de7ffc3bea",
+      "bytes": 1504
+    },
+    {
+      "path": "/opt/ros/jazzy/share/nav2_regulated_pure_pursuit_controller/package.xml",
+      "sha256": "5a9f609e4e983136b21211d155e199b05df5fe31a28725b27a913ecc468d2764",
+      "bytes": 1166
+    },
+    {
+      "path": "/opt/ros/jazzy/share/nav2_behavior_tree/package.xml",
+      "sha256": "d65a6ea85610501621697f1dd6405d1af2bfc8f83012bc40fbecfb49c111160b",
+      "bytes": 2348
+    },
+    {
+      "path": "/opt/ros/jazzy/share/nav2_bt_navigator/package.xml",
+      "sha256": "f62ea1dd1f5b97d131658a228be0a6be6a360a601e9d26e7a6b44fbafb772b01",
+      "bytes": 1792
+    },
+    {
+      "path": "/opt/ros/jazzy/lib/libnav2_smac_planner_2d.so",
+      "sha256": "38f973597de99d0ad22a8f32d7fedec251692018ce910d5670a86d8d9dc51a44",
+      "bytes": 496960
+    },
+    {
+      "path": "/opt/ros/jazzy/lib/libnav2_regulated_pure_pursuit_controller.so",
+      "sha256": "55fb379f551114bbb506de4b161de126bd843ae416fe987163ab63c83a437cb8",
+      "bytes": 336448
+    },
+    {
+      "path": "/opt/ros/jazzy/lib/libnav2_rate_controller_bt_node.so",
+      "sha256": "d83d2b16ac38f6cc21c5667ba3a5d8086b16d3dd25cf6499560fd97114503487",
+      "bytes": 84800
+    },
+    {
+      "path": "/opt/ros/jazzy/lib/libnav2_path_expiring_timer_condition.so",
+      "sha256": "1cbdb97a062cf262b8cd0f549f9b02c948f08878f3ee53d9ab96d148c50789cc",
+      "bytes": 163040
+    },
+    {
+      "path": "/opt/ros/jazzy/lib/libnav2_goal_reached_condition_bt_node.so",
+      "sha256": "df4961e6774c5aa4ea58164768b0e565d907d4e68fec9d2c8b35ceaffc06b7b8",
+      "bytes": 167328
+    },
+    {
+      "path": "/opt/ros/jazzy/lib/libnav2_pipeline_sequence_bt_node.so",
+      "sha256": "a7cf1c3d98146b34d9f2da6aa89e72a31fa2b9e7c421f88f2588c7d79f303a06",
+      "bytes": 60176
+    }
+  ]
+}

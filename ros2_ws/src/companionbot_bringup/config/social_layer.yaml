@@ -1,0 +1,14 @@
+# Experimental measured-surface preferences. Distances are cutoff contours
+# beyond the robot-radius + 2sigma + age-drift core, never human body radii.
+plugin: companionbot_social_navigation::SocialLayer
+observation_topic: /companionbot/rgbd/persons
+ttl_s: 0.2
+neutral_extent_m: 0.6
+front_extent_m: 0.9
+side_extent_m: 0.6
+rear_extent_m: 0.45
+max_position_sigma_m: 0.15
+max_surface_speed_m_s: 0.5
+amplitude: 220
+cutoff: 10
+allow_directional: false

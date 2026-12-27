@@ -12,7 +12,7 @@ import rclpy
 from rclpy.context import Context
 from rclpy.executors import SingleThreadedExecutor
 from rclpy.node import Node
-from rclpy.qos import qos_profile_sensor_data
+from rclpy.qos import DurabilityPolicy, QoSProfile, qos_profile_sensor_data
 from builtin_interfaces.msg import Time
 from geometry_msgs.msg import PoseWithCovarianceStamped, TransformStamped, TwistStamped
 from nav_msgs.msg import Odometry
@@ -40,7 +40,7 @@ class Fixture:
         self.clock = self.node.create_publisher(Clock, "/clock", 10)
         self.scan = self.node.create_publisher(LaserScan, "/companionbot/scan", qos_profile_sensor_data)
         self.odom = self.node.create_publisher(Odometry, "/companionbot/odom", qos_profile_sensor_data)
-        self.pose = self.node.create_publisher(PoseWithCovarianceStamped, "/amcl_pose", 10)
+        self.pose = self.node.create_publisher(PoseWithCovarianceStamped, "/amcl_pose", QoSProfile(depth=1,durability=DurabilityPolicy.TRANSIENT_LOCAL))
         self.tf = self.node.create_publisher(TFMessage, "/tf", 100)
         self.client = self.node.create_client(NavigationControl, "/companionbot/navigation/control")
         self.adapter = NavigationMotionAdapter(map_id="software_fixture", map_version="v1", follow_config=follow_config)

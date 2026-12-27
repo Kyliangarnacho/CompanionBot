@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "project": "Spatial Runtime Integrity and RGB-D Observation Qualification",
+  "scope": "finite WSL2 host and MuJoCo investigation; no hardware or Linux hard realtime certification",
+  "social_motion_qualified": false,
+  "unchanged_contracts": {
+    "physics_dt_s": 0.001,
+    "control_dt_s": 0.002,
+    "spatial_maximum_source_gap_ns": 120000000,
+    "person_source_and_host_ttl_s": 0.2,
+    "minimum_fresh_costmap_cycle_fraction_per_visible_person": 0.95,
+    "production_q_actuator": false,
+    "acceptance_source": "models/minisegway/social_navigation/config/acceptance.json",
+    "geometry_source": "ros2_ws/src/companionbot_perception/native/src/person_geometry.cpp",
+    "formal_authorization_source": "ros2_ws/src/companionbot_bringup/config/social_motion_qualification.json"
+  },
+  "gate_a": {
+    "history_a": "same epoch/GID header 620ms to 780ms; writer 31 to 39; callback hiatus 344.711ms",
+    "history_b": "formal Nav2 source timeout before readiness; 46 accepted frames with maximum 20ms adjacent gap",
+    "hypotheses": [
+      {
+        "id": "producer_queue",
+        "test": "join physics snapshot, enqueue/overwrite/dequeue and publication attempts by epoch/sequence/raw source ns",
+        "exclude_if": "all missing reader identities have successful source publications and no corresponding snapshot loss"
+      },
+      {
+        "id": "reader_delivery",
+        "test": "join writer identities with reader callback, RMW timestamps and bounded thread scheduling counters",
+        "stop": "report transport versus middleware versus executor unresolved if boundary probes cannot distinguish; no inferred packet transit time"
+      },
+      {
+        "id": "clock_watchdog_order",
+        "test": "capture ROS clock/last accepted source ns, last callback and watchdog execution; compare independent clock-thread scheduling",
+        "stop": "do not change deadline, Header, watchdog period or QoS to obtain success"
+      },
+      {
+        "id": "host_competition",
+        "test": "same installed software and load, serial independent clean starts, bounded optional diagnostics",
+        "stop": "host correlation alone is not a module root cause"
+      }
+    ],
+    "maximum_original_formal_baseline_runs": 1,
+    "maximum_instrumented_diagnostic_runs_before_decision": 3,
+    "maximum_distinct_evidence_based_runtime_fixes": 2,
+    "required_after_fix": [
+      "spatial math and actual DDS",
+      "original 82s SLAM and map evaluation",
+      "original complete 60s formal Agent/Nav2 Action and normal exit",
+      "original five native suites and MCU revoke/pending resume",
+      "10 independent 60s combined RGB-D runs",
+      "2 independent 180s combined RGB-D runs"
+    ],
+    "stress_failure_policy": "retain every run; stop batch on first contract failure; no replace-to-green or automatic restart",
+    "diagnostics": "disabled by default; bounded in-memory events, explicit overflow accounting, shutdown export; no high-frequency image compression",
+    "unresolved_history_characterization": {
+      "permitted_if_original_failure_not_reproduced": true,
+      "short_windows_s": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "long_windows_s": [
+        180,
+        180
+      ],
+      "same_software_and_load": true,
+      "trace": "bounded enabled in every run; no candidate implementation or replacement runs",
+      "interpretation": "finite stability characterization only; passing cannot resolve historical causes",
+      "failure_stop": "first failed contract stops whole batch and leaves unrun windows explicit"
+    }
+  },
+  "gate_b_c": {
+    "truth_direction": "post-hoc only; no detector, geometry or tracker GT input",
+    "dataset_registration": "separate RGB-D dataset manifest before candidate evaluation",
+    "maximum_distinct_geometry_candidates": 2,
+    "candidate_eligibility": "independent visible-surface labels establish a causal error mode; fixed development and held-out sets",
+    "stop": "retain original production geometry when identity/background/held-out quality or existing motion qualification cannot be demonstrated; no continued ROI search"
+  },
+  "gate_d": {
+    "required_boundaries": [
+      "source acquisition",
+      "render",
+      "ROS publish",
+      "YOLO/ByteTrack",
+      "native geometry",
+      "PersonObservation",
+      "local and global Costmap updates",
+      "planner actual read"
+    ],
+    "missing_boundary": "unmeasured, never inferred from separate GetCostmap or P95 arrival age",
+    "software_sensor_mode_trials_maximum": 2,
+    "mode_trial_condition": "only if measured timing budget and independent geometry support a plausible route to unchanged 95 percent coverage",
+    "stop": "structural sampling, compute or global cache limit under unchanged TTL; no new network, sensor, extrapolation or held old positions"
+  },
+  "conditional_social": "Only after A-D independently pass; otherwise no SOCIAL motion, authority integration or new crowd behavior research",
+  "evidence_policy": "all prior and new successes/failures retained; independent report copies with SHA256; no commit/push or GUI",
+  "input_locks": {
+    "models/minisegway/social_navigation/config/acceptance.json": "c6a5a49ee7fdd1ae9b580a2c7a9977db9ff1543aa8a6c483b6113ed85afd6bd9",
+    "ros2_ws/src/companionbot_perception/native/src/person_geometry.cpp": "db031d07c90cf4d88e608ed7d1195733b844657e31bc8b18f1e5e88d3e553768",
+    "ros2_ws/src/companionbot_bringup/config/social_motion_qualification.json": "ebdac9e08177fa3e4dc9c227677f9cbdc4afbe94fc323da220a0a8536a1e1e89",
+    "ros2_ws/src/companionbot_bringup/config/nav2.yaml": "218164dd677666e581309dabb54d52e4c8d433ae86527d24b99d910a57f0544c",
+    "models/minisegway/retail_navigation/acceptance.json": "3af5ff46e000c9bf631ba1daf49c7f2ec0aaf9da9326650166de58c27d26d53e",
+    "models/minisegway/slam_toolbox_integration/acceptance.json": "53f4677071ebd28e536bfa353ded4f338d0ae3c6307342afcefd036e1ee9dab1"
+  }
+}

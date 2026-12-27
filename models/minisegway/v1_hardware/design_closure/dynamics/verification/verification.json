@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "campaigns": [
+    {
+      "session": "campaign_r1_run",
+      "cases": 130,
+      "replayed_ticks": 519950,
+      "fresh_source_replay_max_absolute_error": 0.0,
+      "finite_all": true,
+      "per_wheel_thermal_pass_changes": 0,
+      "max_single_wheel_rms_a": 0.28892377531507313,
+      "executed_script_snapshot_sha_matches": true,
+      "protected_source_changes": [],
+      "passed": true
+    },
+    {
+      "session": "campaign_r1_correction",
+      "cases": 130,
+      "replayed_ticks": 519950,
+      "fresh_source_replay_max_absolute_error": 0.0,
+      "finite_all": true,
+      "per_wheel_thermal_pass_changes": 0,
+      "max_single_wheel_rms_a": 0.27278560953277053,
+      "executed_script_snapshot_sha_matches": true,
+      "protected_source_changes": [],
+      "passed": true
+    }
+  ],
+  "total_replayed_ticks": 1039900,
+  "max_absolute_error": 0.0,
+  "synthesis_count": 1,
+  "parameter_correction_count": 1,
+  "physical_parameters_identical": true,
+  "hardware_verified": false
+}

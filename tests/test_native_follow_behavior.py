@@ -8,6 +8,7 @@ from companionbot_behavior.runtime.nav2_backend import NavigationRobotBackend
 
 class ServiceFixture:
     source_epoch='behavior_test'
+    execution_backend='nav2_simulation'
     def __init__(self):
         self.calls=[]
         self.follow_ready=False
@@ -83,6 +84,7 @@ def test_nav2_cancel_retains_action_handle_across_monitor_cleanup():
     from companionbot_behavior.runtime.nav2_backend import Nav2NavigationBackend
     async def run():
         backend=Nav2NavigationBackend.__new__(Nav2NavigationBackend)
+        backend.execution_backend='nav2_simulation'
         backend.sequence=0;backend.source_epoch='fixture'
         backend._events_lock=threading.RLock();backend.active='task'
         backend.tasks={'task':Feedback(status='RUNNING',reason='fixture',task_id='task',

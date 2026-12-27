@@ -1,0 +1,14 @@
+{
+  "geometry_id": "5a3f5366d44eb1eb2019d5df8ace1275353baed6e0e5588df10f4a38b3cb5b00",
+  "radius_m": 0.045,
+  "track_m": 0.3126,
+  "nav_radius_m": 0.4112494408941692,
+  "imu_xyz_m": [
+    0,
+    0,
+    0.03
+  ],
+  "source_sha256": "3ae225bbf1ad1ce0381262f5f61654c471221a3931070d831449d181fa440023",
+  "contract_loaders_and_URDF_parse_passed": true,
+  "qualification": false
+}

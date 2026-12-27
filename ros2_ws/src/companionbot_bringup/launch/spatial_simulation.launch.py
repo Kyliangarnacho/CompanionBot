@@ -30,14 +30,15 @@ def start(context):
                 "lidar_config": str(share/"config/sim_lidar.yaml"),
                 "sim_lidar": "true", "provisional_camera": camera}
     visual_config = value('visual_companion_config')
-    if visual_config and camera == 'true':
+    rgbd_config = value('rgbd_config')
+    if sum((bool(visual_config), bool(rgbd_config), camera == 'true')) > 1:
         raise ValueError('select_one_sim_camera_or_provisional_camera_mount')
-    if camera == "true" or visual_config:
+    if camera == "true" or visual_config or rgbd_config:
         # Reuse the existing provisional extrinsic as the one source of this
         # fact. RSP is the only mount authority in this diagnostic graph.
-        if visual_config:
+        if visual_config or rgbd_config:
             from companionbot_simulation.core.visual_companion_scene import load_visual_camera
-            visual = json.loads(Path(visual_config).read_text())
+            visual = json.loads(Path(visual_config or rgbd_config).read_text())
             mount = load_visual_camera(repository_root()/visual['camera_config'])['camera_extrinsic']
             mappings['provisional_camera'] = 'true'  # Existing xacro mount switch; exact sim values below.
         else:
@@ -61,7 +62,7 @@ def start(context):
              parameters=[{"use_sim_time": True, "map_authority": value("map_authority")}]),
         Node(package="companionbot_simulation", executable="spatial_sim", namespace=namespace, output="screen",
              additional_env={"OPENBLAS_NUM_THREADS": "1", "OMP_NUM_THREADS": "1",
-                 **({'MUJOCO_GL':'egl'} if visual_config else {})},
+                 **({'MUJOCO_GL':'egl'} if visual_config or rgbd_config else {})},
              parameters=[{"use_sim_time": True, "output_dir": value("output_dir"), "scenario": value("scenario"),
                  "geometry_config": mappings["geometry_config"], "lidar_config": mappings["lidar_config"],
                  "duration_s": float(value("duration_s")), "realtime_factor": float(value("realtime_factor")),
@@ -76,7 +77,7 @@ def start(context):
                  "route_file": value("route_file"),
                  "navigation_map_id": value("navigation_map_id"),
                  "navigation_map_version": value("navigation_map_version"),
-                 "visual_companion_config": visual_config}]),
+                 "visual_companion_config": visual_config, "rgbd_config": rgbd_config}]),
     ]
     return [*nodes, *(RegisterEventHandler(OnProcessExit(target_action=node, on_exit=exit_with_runtime)) for node in nodes)]
 
@@ -90,6 +91,7 @@ def generate_launch_description():
                 "world": "indoor", "world_assets": "", "route_file": "",
                 "navigation_map_id": "", "navigation_map_version": "",
                 "visual_companion_config": "",
+                "rgbd_config": "",
                 "output_dir": str(repository_root()/"models/minisegway/spatial_slam_foundation/results/sessions"/uuid4().hex)}
     return LaunchDescription([*(DeclareLaunchArgument(k, default_value=v) for k, v in defaults.items()),
                               OpaqueFunction(function=start)])

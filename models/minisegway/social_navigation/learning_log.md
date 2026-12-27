@@ -1,0 +1,15 @@
+# Social Perception & Human-Aware Navigation V1 — learning log
+
+1. 时间门限属于表示层合同。真实reader的Header差恰120000000ns却被double减法变成0.1200000000000001，应该保留原始整数Header比较；超1ns与逆转仍须拒绝。独立夹具证明缺陷不能追溯恢复旧失败未记录的tuple。
+2. 可见躯干表面不能用固定人体半径补成真实中心。软偏好可围绕测得表面定义，但工程协方差、个人距离策略、身体占据与独立物理评价必须分开。
+3. 200ms TTL从采集起算。到达只剩约70ms、Costmap100ms/500ms更新时，即使发布8Hz仍可能几乎不提供持续代价。保持旧点到下一update会制造过期当前位置；低开销Gaussian无法修复感知覆盖。
+4. `velocity_valid`与方向可信是不同资格。表面历史速度noise、短ID重获与几何可行身份交换不能凭轨迹平滑消除；默认对称核、明确拒绝不稳定方向比补零heading可审计。
+5. 社会TTL必须覆盖bounds与costs两个phase，包括合法空人物帧；清旧范围不等于语义仍可用。旧/新世界bounds并集、完整快照替换、max保留unknown/occupied共同决定是否有残影。
+6. 官方path-invalid-only BT不会因亚致命偏好自动重规划。RPP按物理Inflation反解cost的距离也不能直接解释社会Gaussian；彩图不能证明动态绕行、提前等待或物理社会价值。
+7. 上游成熟不等于协议适用。旧Social插件无TTL/epoch、读写锁不对称、空reset与255代价不可直接接Jazzy。HuNav指标实现的圆距离、样本计数和时间索引也不能替代独立实体表面/接触评价。
+8. 软件fixture需遵守真实生命周期和更新边界。无bounds时Nav2可跳过cost phase，瞬态拒绝可能被下一次no_valid状态覆盖；测试应保留实际事件，不通过重复发布同sequence等方式伪造成功。fixture失败与实际Bookstore失败分开留证。
+9. 对照须保留完整新增感知负载。静止BASELINE/SHADOW的15000控制history exact证明shadow隔离，不能外推有人运动完成率或Pi5资源合格；RSS求和和单pair CPU变动也不能当唯一内存/提速。
+10. 有信息增益的一轮观测覆盖、速度质量与BT审查足以确定当前运动分支停止边界。交付已验证插件/shadow和明确未通过项，不能靠放宽TTL、切控制器或新增硬件得到“完成”。
+
+11. 新失效帧也要推进可信source水位；否则迟到但仍fresh的旧成功帧可能在invalid之后恢复人物位置。相同采集的重复unavailable可重复清除，不能反过来解除水位或epoch latch。
+12. 旧测试首帧未进入reader与生产数据时间逆转是不同证据。两次第6项callbacks=0的startup失败保留并停止；固定profile的10次成功不能覆盖它，也不能为让旧工具通过改deadline。最终CPU超过预设预算，即使仅0.052个百分点也保留FAIL，不用另一有利pair替换。

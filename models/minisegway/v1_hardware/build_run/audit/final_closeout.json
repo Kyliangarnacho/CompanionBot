@@ -1,0 +1,13 @@
+{
+  "delivery_source_and_copy_unchanged": true,
+  "delivered_file_count": 103,
+  "artifact_checks_passed": true,
+  "control_and_frozen_evidence_preserved": true,
+  "hardware_profile_motion_default_disabled": true,
+  "DESIGN_READY": false,
+  "SOFTWARE_READY": false,
+  "HARDWARE_VERIFIED": false,
+  "procurement_release": "HOLD",
+  "mismatched_paths": [],
+  "no_additional_physics_or_hardware_run": true
+}

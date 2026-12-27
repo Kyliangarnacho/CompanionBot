@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "release": "V1_Lite_Build_Release",
+  "date": "2026-11-06",
+  "PURCHASE_READY": false,
+  "HARDWARE_VERIFIED": false,
+  "DESIGN_READY": false,
+  "SOFTWARE_HARDWARE_MATCH_READY": false,
+  "intended_user_outcome_achieved": false,
+  "status": "HOLD_INCOMPLETE_PURCHASE_BUILD_RELEASE",
+  "requirements": {
+    "all_required_parts_with_reliable_domestic_SKU": false,
+    "complete_delivered_total_le_2000_cny": false,
+    "material_target_le_1800_plus_200_reserve_confirmed": false,
+    "mechanical_electrical_control_interfaces_resolved": false,
+    "CAD_wiring_firmware_profile_same_final_SKUs": false,
+    "first_boot_procedure_executable_through_balance": false
+  },
+  "budget": {
+    "currency": "CNY",
+    "hard_ceiling": 2000,
+    "material_target": 1800,
+    "minimum_reserve": 200,
+    "observed_subset_excluding_unknown_shipping_cny": 1741.83,
+    "complete_material_total_cny": null,
+    "complete_delivered_total_cny": null,
+    "unknown_is_not_zero": true,
+    "BOM_rows": 33,
+    "unpriced_rows": [
+      "C02",
+      "C03",
+      "C05",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "P01",
+      "P02",
+      "P04",
+      "P05",
+      "P06",
+      "E01",
+      "E02",
+      "I01",
+      "W01",
+      "T01",
+      "T02",
+      "R01"
+    ],
+    "verified_reused_parts": [],
+    "rejected_DRI0041_99_cny_excluded": true,
+    "claim_all_market_options_impossible": false,
+    "source": "BOM_Lite.csv"
+  },
+  "blockers": [
+    {
+      "id": "B1",
+      "area": "procurement/budget",
+      "finding": "No complete domestic in-stock basket and total <=2000. Observed subset1741.83 lacks required driver/battery/mechanical/safety/storage/cooling/tools/shipping."
+    },
+    {
+      "id": "B2",
+      "area": "actuator/firmware",
+      "finding": "FIT0186 differs from old Pololu motor constants/counts. DRI0041 rejected on manufacturer reversal/PWM guidance; old4035 domestic sourcing unverified. No Lite matched motion firmware."
+    },
+    {
+      "id": "B3",
+      "area": "mechanical",
+      "finding": "8mm supported-shaft CAD is candidate: wheel/hub/coupling/mount domestic SKUs, actual dimensions and machining quote unresolved."
+    },
+    {
+      "id": "B4",
+      "area": "power/safety",
+      "finding": "Battery/BMS/charger, independent protection, actual Pi5 supply and braking regen path not closed; wiring not energization-ready."
+    },
+    {
+      "id": "B5",
+      "area": "nominal/first-run",
+      "finding": "Same old hardware K single2deg/8s nominal condition failed original settling criteria; finite signed-voltage model is optimistic and excludes rejected driver reversal. No real hardware."
+    }
+  ],
+  "evidence": {
+    "history_audit": "results/audit/reviewed_history.json",
+    "software": "results/software/validation_summary.json",
+    "nominal_final": "results/nominal_final/summary.json",
+    "nominal_deviation": "results/nominal_review.json",
+    "mechanical": "mechanical/cad_validation.json",
+    "electrical": "electrical/validation.json",
+    "protected_inputs": "results/audit/protected_after.json"
+  },
+  "physical_actions_performed": {
+    "purchased": false,
+    "logged_into_private_accounts": false,
+    "flashed": false,
+    "energized": false,
+    "balanced": false,
+    "GUI_control": false,
+    "committed_or_pushed": false
+  },
+  "stop_decision": "Stop this bounded release audit; do not propose another pre-purchase research stage or silently enable unmatched hardware."
+}

@@ -1,0 +1,11 @@
+{
+  "review_date": "2026-11-11",
+  "url": "https://docs.baud-dance.com/assets/files/DRV8833%E6%A8%A1%E5%9D%97%E5%8E%9F%E7%90%86%E5%9B%BE-a3d00737bfc0170c6cb3ffe63b29d80f.pdf",
+  "R1_R2_ohm": 0.15,
+  "R3_sleep_pullup_to_VCC_ohm": 33000,
+  "R4_power_LED_series_ohm": 5100,
+  "FAULT_has_onboard_VM_pullup": false,
+  "FAULT_external_pullup": "10k toMCU3.3V",
+  "sleep_reset_max_v": 0.24705882352941178,
+  "hardware_verified": false
+}

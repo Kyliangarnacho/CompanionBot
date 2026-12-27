@@ -15,3 +15,5 @@
 历史研究配置 `models/minisegway/native_runtime/config/visual_stereo_runtime.json` 只用于显式仿真诊断：`metric_depth_source=native_stereo`、`stereo_validation=null`。当前真实固定grid的精度/覆盖及时效未通过原门禁，不能授权FOLLOW；旧诊断可运行独立 YOLODepth 和严格配对。正式 app 显式关闭旧米制深度。验证文件必须绑定camera/protocol/asset、实际source与5个已载ELF、detector/depth/ReID模型SHA、全部distinct heldout及原精度门限；失败文件被拒绝，不回退到单目输出。
 
 依赖interfaces，不依赖behavior/control/follow/simulation。RGB/Master本地消费者是behavior buffers；显式仿真adapter可把有效性结果交给既有C++FollowController，运动权限仍属于follow/MCU，当前未认证深度不会获准。物理C920 mount/距离语义仍provisional；1280×720标定K不自动缩放，read-complete不是曝光时间。`hardware_execution_ready=false`。GUI诊断由用户手动执行。参见[运行架构](../../../docs/RUNTIME_ARCHITECTURE.md)、[图像合同与实际边界](../../../models/minisegway/native_runtime/visual_contract.md)。
+
+RGB-D Foundation: 标准 RGB/Depth/CameraInfo + typed metadata/detections → C++ person_observation → typed recorder/markers，均为 shadow-only。正式 app 保留 RGB/YOLO/ByteTrack/Master/ReID，禁用旧 metric depth；单目深度、SGBM 和尺度研究原地保留 Legacy/Research。合同见 [RGBD_PERCEPTION](../../../docs/RGBD_PERCEPTION.md)。

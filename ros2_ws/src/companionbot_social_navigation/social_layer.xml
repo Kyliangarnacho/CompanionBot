@@ -1,0 +1,5 @@
+<library path="companionbot_social_layer">
+  <class name="companionbot_social_navigation::SocialLayer" type="companionbot::social::SocialLayer" base_class_type="nav2_costmap_2d::Layer">
+    <description>Finite-lived measured-surface preferences. No motion authority.</description>
+  </class>
+</library>

@@ -1,0 +1,10 @@
+{
+  "geometry_config": "/home/kylian/projects/CompanionBot/models/minisegway/V1_Lite_Build_Release/cost_revision/software/geometry/geometry.json",
+  "geometry_id": "cbeb684c50a6c0be38a2eca4c2cbc26cfe1c0299217981ec3659c91152089569",
+  "navigation_geometry_config": "/home/kylian/projects/CompanionBot/models/minisegway/V1_Lite_Build_Release/cost_revision/software/geometry/navigation_geometry.json",
+  "robot_description_file": "/home/kylian/projects/CompanionBot/models/minisegway/V1_Lite_Build_Release/cost_revision/software/geometry/robot.urdf",
+  "physical_geometry_calibration_accepted": false,
+  "unresolved": [
+    "physical mass/IMU/encoder signs/radius measurement"
+  ]
+}

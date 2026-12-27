@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "social_motion_qualified": false,
+  "scope": "Simulation only; qualification is an engineering launch prerequisite, never an MCU motion grant",
+  "blockers": [
+    "Continuous valid surface coverage at the unchanged 200ms TTL is unqualified",
+    "Surface uncertainty and direction are not calibrated human-centre or body-envelope estimates",
+    "Paired physical social-navigation acceptance has not passed"
+  ]
+}

@@ -13,3 +13,5 @@
 G474 的主 SRAM按96 KiB、CCM按32 KiB处理；下载的旧模板 linker 将主 RAM 写成128 KiB，本地派生时保守修正为96 KiB，并设8 KiB栈、0 heap，DMA不放CCM。MDK ARM startup 的 Stack_Size/Heap_Size只在 ignored `.venv/embedded/generated/` 产生派生副本，保留原版权与完整汇编，不改下载的上游文件。
 
 发放固件二进制时仍需随包保留这些第三方许可证；当前本地构建不构成重新授权。F4 上游仅调研，未在仓库伪造已支持的 F4 BSP。其余借鉴项目与 Adopt/Reject 依据见 [调研与选型](../models/minisegway/cross_language_embedded/UPSTREAM_AND_HARDWARE.md)。
+
+V1新增IMU复用[ST lsm6dsox-pid](https://github.com/STMicroelectronics/lsm6dsox-pid/tree/2e86793125f7f46b6195fce93a2b3cb76a51e564)，确切提交及三个文件SHA记录在`imu.upstream.lock.json`，BSD-3-Clause。`tools/embedded/fetch_imu.py`将官方register C/H和LICENSE留在ignored外部cache。V1发布包随附HAL、CMSIS和IMU许可证独立副本；板级SPI/HAL、编码器/电气转换是本地适配，未复制另一套控制器。

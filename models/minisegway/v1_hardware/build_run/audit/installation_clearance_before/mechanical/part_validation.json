@@ -1,0 +1,146 @@
+[
+  {
+    "name": "base",
+    "material": "6061-T6",
+    "size_mm": [
+      280,
+      290,
+      3
+    ],
+    "mass_kg_calculated": 0.6549686409294506,
+    "volume_mm3": 242580.97812201874,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "b9e42f4be512bff7a932f439ea070f9bdac2a6d32200da411709bc57ed28f9f7",
+    "dxf_sha256": "1f3a917b3332264cc9ae9a6ea2866dff6f0063e482aece6356df4f42021ac259",
+    "fabrication_status": "HOLD until motor clamp and fastener dry fit, all power gates separate"
+  },
+  {
+    "name": "power",
+    "material": "6061-T6",
+    "size_mm": [
+      280,
+      190,
+      3
+    ],
+    "mass_kg_calculated": 0.4226673007949845,
+    "volume_mm3": 156543.44473888315,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "871a57cc010a49607bfbc6c2712235680fd7ca9c231bd069565cfd3b43264ce0",
+    "dxf_sha256": "44597f6fad68889ccb02270c4d0ec568df3597795cdee0568ea5529866be3eb8",
+    "fabrication_status": "HOLD until motor clamp and fastener dry fit, all power gates separate"
+  },
+  {
+    "name": "electronics",
+    "material": "6061-T6",
+    "size_mm": [
+      280,
+      190,
+      3
+    ],
+    "mass_kg_calculated": 0.42658670728602244,
+    "volume_mm3": 157995.0767726009,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "3b937025f2b1c2634ea402542818dcb8f3f240d3656c53c3f1ee3ea9251409a7",
+    "dxf_sha256": "c6800d481e99c04a7b2468366d91aafea1cb15f0f79663e76c36ae2906cf9966",
+    "fabrication_status": "HOLD until motor clamp and fastener dry fit, all power gates separate"
+  },
+  {
+    "name": "tray",
+    "material": "6061-T6",
+    "size_mm": [
+      280,
+      190,
+      3
+    ],
+    "mass_kg_calculated": 0.42762950052999005,
+    "volume_mm3": 158381.2964925889,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "febff33f6beb8e74633af488874a853e0f0ac52f85909ad7cdbf5cd154fdc02c",
+    "dxf_sha256": "653afac5425cf2baccfe645ab618946c0201506395261cc7fbb22183e74b6cd1",
+    "fabrication_status": "HOLD until motor clamp and fastener dry fit, all power gates separate"
+  },
+  {
+    "name": "motor_shim_left_front",
+    "material": "6061-T6",
+    "size_mm": [
+      46,
+      8,
+      7
+    ],
+    "mass_kg_calculated": 0.006354016975827425,
+    "volume_mm3": 2353.339620676824,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "3bb683d47565d647e48560080b2c28b1e3e7796e78665c392542c25b3abb0d57",
+    "dxf_sha256": "89489d533cd701b25b3dc7bd2f307e05734014ed64d67df4d0b25c6e3868eabb",
+    "fabrication_status": "dimensioned own machining part; motor datum dry fit required"
+  },
+  {
+    "name": "motor_shim_left_rear",
+    "material": "6061-T6",
+    "size_mm": [
+      46,
+      8,
+      7
+    ],
+    "mass_kg_calculated": 0.006354016975827425,
+    "volume_mm3": 2353.339620676824,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "76aecd1a803e14629ee3471a77e4bdda844ec0ae6ee75bc185dbee674f7b0cf2",
+    "dxf_sha256": "cda41727ce44c412685d6253111a96812fb00987c967a5d5387c44a9a2911508",
+    "fabrication_status": "dimensioned own machining part; motor datum dry fit required"
+  },
+  {
+    "name": "motor_shim_right_front",
+    "material": "6061-T6",
+    "size_mm": [
+      46,
+      8,
+      7
+    ],
+    "mass_kg_calculated": 0.006354016975827425,
+    "volume_mm3": 2353.339620676824,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "08ba379ff7ef49a3342b129d3be3e4f613f7e383a125c0d81603a4236645299e",
+    "dxf_sha256": "76fa221127bd0d8b0298ce5ec145fa9656aeb37b825b43a1376f59861bfba326",
+    "fabrication_status": "dimensioned own machining part; motor datum dry fit required"
+  },
+  {
+    "name": "motor_shim_right_rear",
+    "material": "6061-T6",
+    "size_mm": [
+      46,
+      8,
+      7
+    ],
+    "mass_kg_calculated": 0.006354016975827425,
+    "volume_mm3": 2353.339620676824,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "58d228679fe8024676ca8f2c8cef13b65d0bd4daf306b765ffe364eb43eb9348",
+    "dxf_sha256": "1ca8bab6be187330751cfcbd6cf9f47e936dc51fd9ee15bbf1c9262f2e5ef0b7",
+    "fabrication_status": "dimensioned own machining part; motor datum dry fit required"
+  },
+  {
+    "name": "camera_platform",
+    "material": "6061-T6",
+    "size_mm": [
+      40,
+      90,
+      3
+    ],
+    "mass_kg_calculated": 0.028605257569229107,
+    "volume_mm3": 10594.539840455225,
+    "step_roundtrip_valid": true,
+    "dxf_to_brep_volume_matches": true,
+    "step_sha256": "3c332baa8cfc52f9765266b1d9a61bb07ee40d4f2649ff0c581a969a355a0917",
+    "dxf_sha256": "02f9f7f656ba251d22a31eb9bcd5ee8a1d4ea9fd06763ae783d6a553016780cc",
+    "fabrication_status": "camera screw projection check before assembly"
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "python": "/home/kylian/projects/CompanionBot/.venv/bin/python",
+  "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "numpy": "2.2.6",
+  "scipy": "1.14.1",
+  "mujoco": "3.2.0",
+  "files": [
+    {
+      "path": "/home/kylian/projects/CompanionBot/firmware/generated/frozen_config.json",
+      "sha256": "4583281fd3439ef96539c62ed8430add9dde914d8b37b181cd3f6ff444a27564"
+    },
+    {
+      "path": "/home/kylian/projects/CompanionBot/models/minisegway/mini_segway.xml",
+      "sha256": "d8ceaff1b6346a434dd860ac11ec40fc0b698b518c5a89ac37cdfa301bc6bf59"
+    },
+    {
+      "path": "/home/kylian/projects/CompanionBot/models/minisegway/reduced_twip.json",
+      "sha256": "17724699da80a7b5ba82cd09e7bb146a187ac67ed7bdadc6a6b9c0792e9b3f45"
+    },
+    {
+      "path": "/home/kylian/projects/CompanionBot/models/minisegway/lqr_baseline_config.json",
+      "sha256": "8bbc7d1b240601e56ef1ce167415be7dfe5c63c28ea1d34e14cfd86781c75b61"
+    },
+    {
+      "path": "/home/kylian/projects/CompanionBot/firmware/boards/nucleo_g474re/board_math.c",
+      "sha256": "9f6837b9d046f7295be48f2ff557c983380072e0a349c093c71e4ee7dd5cd3c0"
+    },
+    {
+      "path": "/home/kylian/projects/CompanionBot/firmware/boards/nucleo_g474re/board_io.c",
+      "sha256": "c071dec4c609e3db83484dbab069a9f38adf38666e76a2ae0ac5b9690f8e7728"
+    },
+    {
+      "path": "/home/kylian/projects/CompanionBot/ros2_ws/src/companionbot_control/native/src/control.c",
+      "sha256": "70c73c2e2191b9a6400d932ac4e44f6665bd13804f64d46563dc956babbc8a08"
+    },
+    {
+      "path": "/home/kylian/projects/CompanionBot/ros2_ws/src/companionbot_control/native/src/estimator.c",
+      "sha256": "95c43327c642e79b10aac4a4e1a18e47307c98a52ed6751588817cb839476eb0"
+    },
+    {
+      "path": "/home/kylian/projects/CompanionBot/ros2_ws/install/companionbot_control/lib/libcompanionbot_core.so",
+      "sha256": "0adcb7f05418a0c4bf159bc1e18ab8831d049003f094022dbe32ead47e3913c0"
+    },
+    {
+      "path": "/home/kylian/projects/CompanionBot/.venv/lib/python3.12/site-packages/scipy/linalg/_solvers.py",
+      "sha256": "e92386614fa7610d83ecc894298d88a16a349a57332ea3693f2be89cf0a74bdf"
+    },
+    {
+      "path": "/home/kylian/projects/CompanionBot/.venv/lib/python3.12/site-packages/scipy/signal/_lti_conversion.py",
+      "sha256": "995911324a19056ddfc1658273299e946bc77571325150ae84cac94940d19639"
+    },
+    {
+      "path": "/home/kylian/projects/CompanionBot/tools/hardware/closure_dynamics.py",
+      "sha256": "d851010c3480c840128ca5b6bf077978641e7b781c1798ec4647d162f1b4f2cf"
+    },
+    {
+      "path": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/design_closure/dynamics/preregistration.json",
+      "sha256": "ac400bd96386d51e0846175dac14d178fd531ba28018e4243d31b2b1dc9d67c5"
+    }
+  ]
+}

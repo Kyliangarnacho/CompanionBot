@@ -14,6 +14,7 @@ IWDG_HandleTypeDef hiwdg={0};
 static uint32_t sensor_cycles,release_again_at;
 static unsigned writes,disables,refreshes;
 static int test_arm=1;
+static int test_unknown_torque,test_maintenance,test_bench_ready=1;
 static uint8_t last_status[CB_WIRE_ENCODED];
 static uint16_t last_status_length;
 
@@ -43,10 +44,20 @@ int cb_board_physical_arm_requested(void) { return test_arm; }
 int cb_board_write_torques(double left,double right,double out[2]) {
     /* Explicit fake actuator for a host logic assertion, never an actual torque
      * implementation or part of production board_io. */
-    writes++;out[0]=left;out[1]=right;return 1;
+    writes++;out[0]=test_unknown_torque?NAN:left;out[1]=test_unknown_torque?NAN:right;return 1;
 }
+int cb_board_maintenance_boot(void) { return test_maintenance; }
+int cb_board_bench_ready(void) { return test_bench_ready; }
+int cb_board_write_bench(unsigned side,double duty) { assert(side<2 && fabs(duty)<=.1);writes++;return test_bench_ready; }
+const char cb_firmware_identity[]="HOST FIXTURE ONLY;wire=2";
 void cb_board_disable_actuators(void) { disables++; }
 uint32_t cb_board_boot_session(void) { return 77; }
+void cb_board_init(void) {}
+void cb_board_poll(void) {}
+uint64_t cb_board_time_us(void) { return DWT->CYCCNT/170u; }
+const cb_board_diagnostics *cb_board_diagnostic(void) {
+    static cb_board_diagnostics d; return &d;
+}
 
 static void put_double(uint8_t *p,double value) {
     uint64_t bits;unsigned i;memcpy(&bits,&value,8);
@@ -113,7 +124,54 @@ static void pending_resume_stop(void) {
 }
 int main(int argc,char **argv) {
     const char *mode=argc>1?argv[1]:"timely";
+    test_unknown_torque=!strcmp(mode,"unknown_torque");
+    test_maintenance=!strncmp(mode,"bench",5);
+    if(test_maintenance) test_arm=0;
     prepare();
+    if(test_maintenance) {
+        cb_frame f={0}; unsigned i,previous;
+        f.type=CB_MSG_MAINTENANCE; f.length=16; f.sequence=1;
+        cb_put_u32(f.payload,1);cb_put_u32(f.payload+4,0);cb_put_f32(f.payload+8,.05f);cb_put_u32(f.payload+12,20);
+        if(!strcmp(mode,"bench_invalid")) cb_put_f32(f.payload+8,.2f);
+        ingress(&f);
+        if(!strcmp(mode,"bench_invalid")) {assert(maintenance_state==0 && writes==0);return 0;}
+        assert(maintenance_state==1 && writes==0);
+        if(!strcmp(mode,"bench_no_button")) {for(i=0;i<2501;i++)release();assert(writes==0 && maintenance_state==4);return 0;}
+        test_arm=1;release();assert(maintenance_state==2 && writes==1);
+        if(!strcmp(mode,"bench_release")) test_arm=0;
+        if(!strcmp(mode,"bench_fault")) test_bench_ready=0;
+        for(i=0;i<11;i++) release();
+        assert(maintenance_state==(!strcmp(mode,"bench_release")||!strcmp(mode,"bench_fault")?4:3));
+        previous=writes;ingress(&f);assert(last_result==CB_SEQUENCE && writes==previous);
+        memset(&f,0,sizeof(f));f.type=CB_MSG_REFERENCE;f.length=640;ingress(&f);assert(last_result==CB_INVALID);
+        puts("Bounded maintenance fixture: physical edge, timeout, fault and replay gates; no normal control");return 0;
+    }
+    if(!strcmp(mode,"identity")) {
+        cb_frame f={0},decoded;cb_parser p={0};unsigned i;int result=0;
+        f.type=CB_MSG_IDENTITY_REQUEST;ingress(&f);
+        for(i=0;i<last_status_length;i++) result=cb_parser_feed(&p,last_status[i],&decoded);
+        assert(result==1 && decoded.type==132 && !strcmp((char*)decoded.payload,cb_firmware_identity));return 0;
+    }
+    if(!strcmp(mode,"maintenance_rejected")) {
+        cb_frame f={0};f.type=CB_MSG_MAINTENANCE;f.length=16;cb_put_u32(f.payload,1);
+        cb_put_u32(f.payload+4,2);ingress(&f);assert(last_result==CB_INVALID && writes==0);return 0;
+    }
+    if(!strcmp(mode,"clock")) {
+        cb_frame frame={0},decoded;cb_parser p={0};unsigned i;int result=0;
+        frame.type=6;frame.length=4;cb_put_u32(frame.payload,0x12345678);ingress(&frame);
+        for(i=0;i<last_status_length;i++) result=cb_parser_feed(&p,last_status[i],&decoded);
+        assert(result==1 && decoded.type==130 && decoded.length==20);
+        assert(cb_get_u32(decoded.payload)==0x12345678 && !mcu.has_last && writes==0);
+        puts("CLOCK request/reply is observational and does not grant control");return 0;
+    }
+    if(!strcmp(mode,"sensor_status")) {
+        cb_frame decoded;cb_parser p={0};unsigned i;int result=0;
+        for(i=0;i<10;i++) release();
+        for(i=0;i<last_status_length;i++) result=cb_parser_feed(&p,last_status[i],&decoded);
+        assert(result==1 && decoded.type==129 && decoded.length==128 && decoded.tick==10);
+        assert(cb_get_u32(decoded.payload)==1 && isfinite(cb_get_f32(decoded.payload+120)));
+        puts("SENSOR_STATUS coherent tick payload is encoded by real app");return 0;
+    }
     if(!strcmp(mode,"pending_resume_stop")) { pending_resume_stop(); return 0; }
     if(!strcmp(mode,"dma_duplicate")) {
         cb_app_rx_isr(1024);assert(head==1024);
@@ -140,6 +198,7 @@ int main(int argc,char **argv) {
     else sensor_cycles=1000;
     if(!strcmp(mode,"cross_release")) release_again_at=680000;
     cb_app_poll();
+    if(test_unknown_torque) assert(armed && writes==1 && !actual_valid && isnan(actual[0]) && !(faults&FAULT_ACTUATOR));
     if(!strcmp(mode,"dma_protocol")) assert(parser.accepted==1 && mcu.heartbeat_sequence==1 && head==tail);
     printf("{\"mode\":\"%s\",\"virtual_cycles\":%u,\"armed\":%d,\"actuator_writes\":%u,"
            "\"overruns\":%u,\"faults\":%u,\"disables\":%u,\"watchdog_refreshes\":%u}\n",

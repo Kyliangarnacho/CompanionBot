@@ -1,16 +1,21 @@
 # CompanionBot
 
+V1已有[制造资料、固件和hardware部署入口](docs/HARDWARE_V1.md)，原权限/producer到UART已通过软件联调；整机制造/保护仍HOLD、无实体验证，默认电机输出禁用。
+
+最新[V1-Lite采购与组装包](models/minisegway/V1_Lite_Build_Release/README.md)推荐Pi5＋G474轻量方案A，典型1712元、逐项封顶1970元；含实际器件适配、B独立按钮固件与首次启动资料。关键SKU/报价须付款前确认，默认DISARMED，实物尚未验证。
+
 CompanionBot 是面向双轮自平衡陪伴机器人的研究项目，结合自然交互、视觉感知、目标跟随与平衡控制，探索机器人如何理解用户、持续观察环境并执行受约束的行为。
 
 ## 项目功能
 
 | 功能 | 已有能力 | 当前验证范围 |
 | --- | --- | --- |
-| 视觉感知与目标锁定 | 人物检测、持续跟踪、人工选择 Master、丢失后 ReID 重绑定、深度与机器人相对位置观测 | 真实 C920；外参、pitch 与深度几何仍有待实机确认的参数 |
-| 目标跟随与运动规划 | 原生 KF/Governor、完整参考生命周期、二维转向、安全接管与单一运动权限 | MuJoCo 仿真；真实渲染模型链已接入，depth 精度门禁未过，视觉运动跟随尚未验收 |
+| 视觉感知与目标锁定 | 人物检测、持续跟踪、Master/ReID；RGB-D 多人空间观测基座 | D435 为唯一未来 RGB-D 参考；Bookstore 虚拟传感器与影子观测，实体未测 |
+| 目标跟随与运动规划 | 原生 KF/Governor、完整参考生命周期、二维转向、安全接管与单一运动权限 | MuJoCo 仿真；旧米制度量已封存，RGB-D 观测无运动权限，视觉运动跟随尚未验收 |
 | C++/C 运行层 | C++ task/lease/epoch、rclcpp 命令与空间节点、批量 ReferenceBlock、共享 C99 MCU 安全核心 | WSL 主机真实构建/运行；Pi 5 实时性与实体执行待测 |
 | 自平衡与轮端控制 | 状态估计、纵向 LQR、yaw PD、轮端转矩分配、共享 C 控制核心及 STM32 HAL 工程 | 冻结仿真与主机对照；Pi/MCU 完整实机链仍待接入 |
 | 商业场景与自主导航 | AWS Bookstore 完整资产、SLAM Toolbox 建图、AMCL、官方 Nav2 规划/避障与多目标导航 | WSL2 MuJoCo 真实物理与传感器估计；实体 LiDAR、Pi/MCU 执行与 GUI 人工验收待完成 |
+| 社会空间代价 | 唯一 C++ Nav2 Layer，消费真实 RGB-D 人物表面观测；固定动态人物测试场景 | 几何候选及规划读取期限未过资格，正式 SOCIAL 运动保持 NO-GO，见[报告](models/minisegway/observable_encounter_v1/final_report.md) |
 | 自然交互与行为请求 | 本地语音唤醒、多轮对话、按需视觉问答、场馆检索与歧义澄清、带路、流式语音、打断/取消/休眠 | Supervisor 审核；默认 Fake，显式 Nav2 模式接版本化地图目标与原平衡控制链 |
 
 当前主开发环境是 Ubuntu 24.04 + ROS 2 Jazzy。Windows 的真实设备证据保留；WSL2 使用无设备交互或感知回放，音频可通过 WSLg 桥检查。Bookstore 的实际建图、定位、多目标物理导航和 Agent 带路已验证，见 [商业场景导航与运行方式](docs/RETAIL_NAVIGATION.md)；原房间建图回归见 [二维建图说明](docs/SLAM_MAPPING.md)。实机视觉跟随及硬件执行尚未接通。
@@ -25,9 +30,9 @@ CompanionBot 是面向双轮自平衡陪伴机器人的研究项目，结合自�
 
 | 能力 | 证据及适用范围 |
 | --- | --- |
-| 完整感知执行 | C920 1280×720 最终无 GUI smoke：300 帧、124 组严格同帧配对、104 条 robot-relative observation；运行过 pending reference 与新 ID ReID reacquire |
-| 最终感知耗时 | 两次 Windows CPU 短测：depth 12.04–14.03 Hz、infer median 68.59–82.19 ms；detector 主链 25.60–27.23 Hz。两次原始结果均保留，不是 Pi 性能承诺 |
-| 独立 depth 代价 | 先前同分辨率对照中，加入 depth 使 detector 吞吐降低 6.12%，median call 增加 6.32 ms |
+| Legacy 感知执行（保留历史） | C920 1280×720 最终无 GUI smoke：300 帧、124 组严格同帧配对、104 条 robot-relative observation；运行过 pending reference 与新 ID ReID reacquire |
+| Legacy 感知耗时 | 两次 Windows CPU 短测：depth 12.04–14.03 Hz、infer median 68.59–82.19 ms；detector 主链 25.60–27.23 Hz。两次原始结果均保留，不是 Pi 性能承诺 |
+| Legacy depth 代价 | 先前同分辨率对照中，加入 depth 使 detector 吞吐降低 6.12%，median call 增加 6.32 ms |
 | 跟随估计与规划 | 带噪转弯 radial velocity RMSE：KF 0.056 vs raw 0.830 m/s；Stage 5 cached-KKT warm planning 3.75 ms，验证中无 reference underrun |
 | 平衡与抗扰 | 冻结仿真 baseline 在 ±8° 坡面通过；12/12 个 0.5–1.5 N 短推扰恢复；固定偏载和单轮冲激测试无 fall/轮饱和 |
 | 自然交互 | 真实多模态短测首文本 2.070 s、首 SAPI 提交 2.340 s；睡眠零模型请求/零问答取帧，流式取消与任务反馈有回归。耗时为有限开发机测量，非声学起声或普遍延迟保证 |
@@ -36,11 +41,9 @@ CompanionBot 是面向双轮自平衡陪伴机器人的研究项目，结合自�
 
 ## 当前状态与实机待办
 
-- Stage 7 最终 demo 提供 RGB bbox、Master 状态、torso depth、camera XYZ、provisional robot XY 与简洁 timing。三帧 reference、0.68 accept / 0.50 retry 阈值沿用已完成实现；没有 different-person negative calibration。
-- K/D 为继承的 C920e **1280×720** asset，禁止未经验证缩放 K。当前枚举 camera 与标定设备的物理身份仍需确认。
-- 模拟安装参数：相机在轮轴中点前方 0.08 m、上方 0.35 m，向下 10°；pitch provider 当前恒定 0°。真实安装后替换配置/时间对齐 provider。
-- YOLO26 depth 暂按 axial Z 解释；发布模型的全局几何 convention 与实际距离误差仍待确认。
-- 当前时间是 host read-complete，不能直接伪装成 Stage 6 的曝光 capture time。实际 pitch 时钟、相机延迟、stale/lost 策略和 Pi/MCU transport 是下一阶段接线任务。
+- 单台 RealSense D435 为未来主视觉参考；当前无设备。标准 RGB/Depth/CameraInfo、source epoch/同步和时间对应 TF 合同见 [RGB-D 人物观测](docs/RGBD_PERCEPTION.md)。
+- C920＋YOLO Depth、自制双 RGB/SGBM 和尺度拟合保留 Legacy/Research 源码及失败证据；正式 app 保留 RGB/YOLO/ByteTrack/Master/ReID，默认不加载旧深度模型，不产生旧米制观测。
+- RGB-D 人物数组接记录、RViz 和社会 Costmap shadow；正式 SOCIAL 运动与 FOLLOW 均未验收，实体安装/时钟/深度材料噪声与 Pi5 性能仍待验收。
 - Stage 3–6 保持冻结。当前 follower 减速场景曾到 0.759 m，不能把目标距离当成硬安全下界；Q actuator production OFF。
 - 交互支持受限的完整名字加口头打断，保留按钮/文字入口；尚无可靠 AEC 或远场噪声准确率认证。行为和导航反馈仍为模拟执行，不能等同实体运动或停止。
 

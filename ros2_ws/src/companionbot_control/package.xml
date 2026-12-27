@@ -23,6 +23,8 @@
   <exec_depend>companionbot_description</exec_depend>
   <test_depend>ament_cmake_pytest</test_depend>
   <test_depend>python3-pytest</test_depend>
-  <test_depend>companionbot_follow</test_depend>
+  <depend>companionbot_follow</depend>
+  <build_depend>pybind11-dev</build_depend>
+  <build_depend>python3-dev</build_depend>
   <export><build_type>ament_cmake</build_type></export>
 </package>

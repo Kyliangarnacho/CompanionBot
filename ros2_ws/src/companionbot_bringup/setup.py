@@ -14,6 +14,8 @@ setup(
     zip_safe=False, maintainer="CompanionBot",
     maintainer_email="maintainer@companionbot.local",
     description="The sole formal launch and explicitly diagnostic simulation launch", license="LicenseRef-CompanionBot",
-    entry_points={"console_scripts": []},
+    entry_points={"console_scripts": ["hardware_lidar = companionbot_bringup.hardware_lidar:main",
+                                        "hardware_device_guard = companionbot_bringup.hardware_device_guard:main",
+                                        "hardware_rgbd = companionbot_bringup.hardware_rgbd:main"]},
 )
 

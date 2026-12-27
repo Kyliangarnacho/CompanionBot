@@ -1,0 +1,20 @@
+{
+  "command_owner": "native_cpp_motion_authority",
+  "scheduler_owner": "native_cpp_navigation_runtime",
+  "mcu_owner": "shared_native_c99",
+  "scheduler_policy": {
+    "require_stable_candidate": false,
+    "minimum_delta_enabled": false,
+    "follow_force_full_dynamic": false,
+    "follow_defer_until_full_exit": false
+  },
+  "planner": "existing_LIGHTWEIGHT_Ruckig_0.19.4_cpp",
+  "physical_output_gate": "unchanged_MCU",
+  "safety_config_source": "/home/kylian/projects/CompanionBot/models/minisegway/stage6/config/stage6_4_2d_follow_config.json",
+  "map_id": "aws_bookstore",
+  "map_version": "b48c61b3b2bf76d5",
+  "max_velocity_m_s": 0.25,
+  "max_yaw_rate_rad_s": 0.5,
+  "velocity_smoother": false,
+  "hardware_execution_ready": false
+}

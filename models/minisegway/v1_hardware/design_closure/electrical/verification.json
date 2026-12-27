@@ -1,0 +1,14 @@
+{
+  "status": "PASS_ARTIFACT_CONSISTENCY_ONLY",
+  "components": 73,
+  "nets": 70,
+  "pins": 250,
+  "xml_roundtrip_matches_json": true,
+  "schematic_component_count": 73,
+  "kicad_import_or_erc_executed": false,
+  "circuit_simulation_executed": false,
+  "physical_measurements": false,
+  "procurement_release": "HOLD",
+  "independent_semantic_checks": "PASS:U2 pin map, receiver pulldowns, PMODE, VREF fail-low, trip range, expected power rejection,40cavities29terminals",
+  "source_documents_reviewed": 20
+}

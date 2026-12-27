@@ -1,0 +1,737 @@
+{
+  "completed": true,
+  "source_is_canonical": true,
+  "desktop_copy_is_independent": true,
+  "destination": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform",
+  "all_identical": true,
+  "files_copied_and_checked": 103,
+  "bytes": 4152867,
+  "DESIGN_READY": false,
+  "SOFTWARE_READY": false,
+  "HARDWARE_VERIFIED": false,
+  "procurement_release": "HOLD",
+  "raw_evidence_location": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run",
+  "files": [
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/BOM.csv",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/BOM.csv",
+      "sha256": "a59b54d5c797651d7945770edcf51dfcad9643d092de9a71ef84420b98951fbb",
+      "bytes": 18980,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/RELEASE_CHECKLIST.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/RELEASE_CHECKLIST.md",
+      "sha256": "ba65b96a086c467c3d1b0e0a50994b75437bf8cf2263e5f988e5200b6b882f8f",
+      "bytes": 2783,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/VALIDATION_PLAN.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/VALIDATION_PLAN.md",
+      "sha256": "1b7ad2b63ee51894a2969d03c1f97639b43096dfb627448ae921f41b274909b8",
+      "bytes": 3649,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/DELIVERY_README.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/DELIVERY_README.md",
+      "sha256": "028a034d2537472d9b472ca38fec339d2293ebbe2a59c0a7b9cc588726ff55dc",
+      "bytes": 1337,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/audit/document_checks.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/audit/document_checks.json",
+      "sha256": "fbd46b839d75b7861156321318d97263efed8177208de2f591b5655fe37c8361",
+      "bytes": 76,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/audit/frozen_final.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/audit/frozen_final.json",
+      "sha256": "33fa6a007773638c659107fff794110aa23c33afa2e4146a1df7b53b3cac009d",
+      "bytes": 209,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/audit/production_regression.log",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/audit/production_regression.log",
+      "sha256": "48ac35ab3c58de4156a31f1cdb6910550b93f17ca8d38c8436822e5a27aea3f5",
+      "bytes": 311,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/audit/production_regression.xml",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/audit/production_regression.xml",
+      "sha256": "a65e1f0d276b7ca56cd00e7e411e42824937816ca10003258ffb19e8ccc20b61",
+      "bytes": 12628,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/artifact_sha256.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/artifact_sha256.json",
+      "sha256": "fea0d56c295001ebe3eb4e11aaed47a24e34c5b9fdb23fd1c42acd69af8da2aa",
+      "bytes": 1333,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/connection_design.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/connection_design.json",
+      "sha256": "34f33c1151b11b9c54f318dbc36b484b93e1e66c95e799af500ae68f50837cff",
+      "bytes": 19637,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/connector_cavity_terminal_crimp.csv",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/connector_cavity_terminal_crimp.csv",
+      "sha256": "d8b6b5d163dd70f1fadd24ce4f7c202110300110de942741f7d295b5904c463d",
+      "bytes": 14022,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/driver_configuration.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/driver_configuration.md",
+      "sha256": "86c6556cbb03e33343cc5ffade02321c0502ed7f4e0d843c9fac1a752366d0a7",
+      "bytes": 4766,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/generation.log",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/generation.log",
+      "sha256": "bde53f062f4267962e2a553c35db53340d46ab5e08726fe85833f7c8f2ef50ff",
+      "bytes": 81,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/generation_final.log",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/generation_final.log",
+      "sha256": "bde53f062f4267962e2a553c35db53340d46ab5e08726fe85833f7c8f2ef50ff",
+      "bytes": 81,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/mcu_driver_wiring.csv",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/mcu_driver_wiring.csv",
+      "sha256": "9a9e1a2261c7eaf1aac9d8b0e6b5680b1ec801a2bdd401aa51edac4924739c47",
+      "bytes": 1091,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/net_connections.csv",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/net_connections.csv",
+      "sha256": "f68220f9fd5d943c2495d077677d5c85af4a590fd58b1a49e8bd47c0324f6c3f",
+      "bytes": 4448,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/power_connector_schedule.csv",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/power_connector_schedule.csv",
+      "sha256": "38a8716bc878dc4e7c48dcdf6df85d52f7a8656756d926d057aee17f7a78b1d1",
+      "bytes": 1736,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/power_safety-cache.lib",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/power_safety-cache.lib",
+      "sha256": "9e5c7faeb8d1485a1b9a901196c5a210c5a22a54e582b4ff7a178da5d5ac1389",
+      "bytes": 21794,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/power_safety.net",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/power_safety.net",
+      "sha256": "daac141831c344be7b426d66e2f89b9ecceeded63f8ba2666db9a46cc5f954be",
+      "bytes": 21806,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/power_safety.sch",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/power_safety.sch",
+      "sha256": "61cc902d160a2ea14a7b049f86f4d98e8d717bab4959a54edc6088789fe62681",
+      "bytes": 38507,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/release_status.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/release_status.json",
+      "sha256": "8ceaa2cdb9988cef88790136911798b76f0f1fdb6a46efd1e8c9cef1948ea767",
+      "bytes": 1888,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/safety_truth_table.csv",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/safety_truth_table.csv",
+      "sha256": "600d6bbf4123b06a831560f9449aecc34b8bb983f8bcf513a0ac94f75c5f2d43",
+      "bytes": 4771,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/electrical/verification.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/electrical/verification.json",
+      "sha256": "e3dbd4495e713e4b5104551188c436c7fe113fb8cf6b924d576508a32a234cc5",
+      "bytes": 319,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/firmware/release/calibration.h",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/firmware/release/calibration.h",
+      "sha256": "5b48fda694457701ba1b735129562bc8634a39f2a74f39bda5c36e586fc19121",
+      "bytes": 1381,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/firmware/release/companionbot_g474.bin",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/firmware/release/companionbot_g474.bin",
+      "sha256": "23dd62443030cc10a1bdbc898fe46a27112397883e07a15f2d29a43e7e3dc5ef",
+      "bytes": 59728,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/firmware/release/companionbot_g474.elf",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/firmware/release/companionbot_g474.elf",
+      "sha256": "b90c1f38f4816f9d90e90b35d06968b73c69b62d3258820ab04d77fd076586ec",
+      "bytes": 172904,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/firmware/release/companionbot_g474.hex",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/firmware/release/companionbot_g474.hex",
+      "sha256": "12c44911bfe2552864cfac3e6db9d0ef628b1dc596a6367ecb6408acaf841436",
+      "bytes": 167961,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/firmware/release/companionbot_g474.map",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/firmware/release/companionbot_g474.map",
+      "sha256": "9d067d7a3bfff98a57635ba2745f9f4a5d958477ac4f785ae7bf8330087e3df8",
+      "bytes": 476069,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/firmware/release/licenses/CMSIS_APACHE2.txt",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/firmware/release/licenses/CMSIS_APACHE2.txt",
+      "sha256": "44fd163ed2e04fe99f519f1093c2c39b21d9cc9371071de902ff0c2c8c3c57dc",
+      "bytes": 9753,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/firmware/release/licenses/ST_HAL_BSD3.txt",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/firmware/release/licenses/ST_HAL_BSD3.txt",
+      "sha256": "376c82bcef0be563bf59b93d05cfdd4b6295e4660b55b31dd8a883bf1d6637f7",
+      "bytes": 1485,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/firmware/release/licenses/ST_LSM6DSOX_BSD3.txt",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/firmware/release/licenses/ST_LSM6DSOX_BSD3.txt",
+      "sha256": "b54f36a43cf9b8f6292c8f0f3b4c267ebd59859587e0152c94305bc81dda68bc",
+      "bytes": 1518,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/firmware/release/licenses/ST_TEMPLATES.txt",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/firmware/release/licenses/ST_TEMPLATES.txt",
+      "sha256": "06a8a2c4dd0516964772c2629b18cdfc68b5e9f472ffe10c24dcc55850188bab",
+      "bytes": 1485,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/firmware/release/release_manifest.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/firmware/release/release_manifest.json",
+      "sha256": "04c5a520c7fe3ec3d8ea5a01ef0635ff0b0da9197a30185c0b47ce570fd619f9",
+      "bytes": 1750,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/firmware/validation_summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/firmware/validation_summary.json",
+      "sha256": "f8d430338ae6f9767848cfe5aef14ef1d6d89bc1586dd10fb2829c7cbac6782b",
+      "bytes": 2537,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/hardware_artifact_check.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/hardware_artifact_check.json",
+      "sha256": "9a479f5fe6d1964960ffab503672ba4c70f48e46464dce1bee7ab9e8ec177ff2",
+      "bytes": 1595,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/assembly.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/assembly.md",
+      "sha256": "c3485025aa8fa14bcff6a591d81d858d8635888e046d30fbf71e9e97a42c9dfe",
+      "bytes": 6964,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/assembly_envelopes.step",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/assembly_envelopes.step",
+      "sha256": "ec411bb4d85184132f92532c607f3f891c5c4cdf408be1c4cd1d7ef8bd200d82",
+      "bytes": 1291859,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/assembly_validation.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/assembly_validation.json",
+      "sha256": "a8405b0eba6902318e4f56ab2e338c2fe79b741f0e04c89242dd1a80e62aa605",
+      "bytes": 4261,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/assembly_validation_initial_provisional_track.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/assembly_validation_initial_provisional_track.json",
+      "sha256": "39db5f957a5221dee9edf5c3a69a459bea8bfdcf73822cf45729bb2f1754458a",
+      "bytes": 4259,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/base.dxf",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/base.dxf",
+      "sha256": "9450f1094af32d6e732b26556e05c513ab5a6bf2de69db2bd282d64841881295",
+      "bytes": 18600,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/base.step",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/base.step",
+      "sha256": "feb9363dec1c7236ce0d6e101f18ed4ef2991a7c45c1cac06076b0c2b7b103b8",
+      "bytes": 109059,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/camera_platform.dxf",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/camera_platform.dxf",
+      "sha256": "c2d765c20957357fe4a7289bfa3f03f6fa9c8ea96c767657e3432ec685c3fb89",
+      "bytes": 16295,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/camera_platform.step",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/camera_platform.step",
+      "sha256": "19ecd76d0910bacea864733aed8cd19c3b6fe1274cd9ada513f2e610fb085f08",
+      "bytes": 33606,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/component_mounts_and_mass.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/component_mounts_and_mass.json",
+      "sha256": "a91417f6f48f9129b3ecd9c8d131986e210e65d4428b9409df13c7590510afae",
+      "bytes": 3314,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/design.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/design.json",
+      "sha256": "50641ad354e1990cfb3c253c50404abf1148a2e23690445c50a93da6f16aa298",
+      "bytes": 17233,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/electronics.dxf",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/electronics.dxf",
+      "sha256": "58336b2823d7acea08ff8baa3729ff9f268b8ee82253503fd26598e6bfbac253",
+      "bytes": 21045,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/electronics.step",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/electronics.step",
+      "sha256": "750c73bb42af1e25336e1423b65cb5a48bd4ada3eac2734301ccd2a7cf6109da",
+      "bytes": 178397,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/generation.log",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/generation.log",
+      "sha256": "07ef0bcb3424db52bf545de5f64c8b2878a7554cc7093d097ab8a932535ca539",
+      "bytes": 106,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/generation_clearance_revision.log",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/generation_clearance_revision.log",
+      "sha256": "07ef0bcb3424db52bf545de5f64c8b2878a7554cc7093d097ab8a932535ca539",
+      "bytes": 106,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/generation_final.log",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/generation_final.log",
+      "sha256": "07ef0bcb3424db52bf545de5f64c8b2878a7554cc7093d097ab8a932535ca539",
+      "bytes": 106,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/hole_table.csv",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/hole_table.csv",
+      "sha256": "eebf7c8bb93b4010fc1ba32729d38c70cebdd69af46408883e927e1a32c813b0",
+      "bytes": 5743,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/initial_geometry_correction.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/initial_geometry_correction.json",
+      "sha256": "07d1a7e2b7de64f8952c758898dd119fcc597b49c7eca161ec36add1a8380462",
+      "bytes": 454,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/installation_clearance_validation.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/installation_clearance_validation.json",
+      "sha256": "436ab4a792ba3f5b3b61f6335c779948b7c8c51f9aa18a99f502fa81173ae8ac",
+      "bytes": 1473,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/manifest.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/manifest.json",
+      "sha256": "e3468db94a81a9c85ea2d305b85b9542c830a2948eea11b37490398c79bf1fbb",
+      "bytes": 3033,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/motor_shim_left_front.dxf",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/motor_shim_left_front.dxf",
+      "sha256": "f19160093335cff5e765e79ed62d25cb5a31c80316ffb495f9419c07c3f7cc06",
+      "bytes": 16000,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/motor_shim_left_front.step",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/motor_shim_left_front.step",
+      "sha256": "24b02cb5e25e641813de822fcc45902ae48845060044c2985ebf3c5a5a9e8b4c",
+      "bytes": 22683,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/motor_shim_left_rear.dxf",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/motor_shim_left_rear.dxf",
+      "sha256": "d61eaec8c9d9255913373db90c9c16673582b19a7ce69ee44bd3eb7b4f180c11",
+      "bytes": 16000,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/motor_shim_left_rear.step",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/motor_shim_left_rear.step",
+      "sha256": "1acb91c38f72f275d735763a3b15b9b2cce93afbe00616b6f67ebb3826fa9854",
+      "bytes": 22683,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/motor_shim_right_front.dxf",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/motor_shim_right_front.dxf",
+      "sha256": "f11d63caee3873713aee1670746361c2f7340fb356277b40f688e011d28abe38",
+      "bytes": 16000,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/motor_shim_right_front.step",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/motor_shim_right_front.step",
+      "sha256": "4fcd6812ab3aa4d71303c91e863114053a85363a83b80cbc1e5c8490d6b5f192",
+      "bytes": 22683,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/motor_shim_right_rear.dxf",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/motor_shim_right_rear.dxf",
+      "sha256": "80c55defdf2c98cdf322f7b485f8169bb216770c80645064a14298b1a251e689",
+      "bytes": 16000,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/motor_shim_right_rear.step",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/motor_shim_right_rear.step",
+      "sha256": "61a6a73aecc1b94af575511ab763ad678c6e91c9c12abec824e0b77501cc3669",
+      "bytes": 22683,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/part_validation.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/part_validation.json",
+      "sha256": "b87e508cd40c4b7370ba4f01703cc53703423f9e9a61f3c6c99f6f77abc24eae",
+      "bytes": 4989,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/power.dxf",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/power.dxf",
+      "sha256": "6bcf38f67e64cd31ecb180dea843eea8e459bc814970c50daebea86b7cad6987",
+      "bytes": 20072,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/power.step",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/power.step",
+      "sha256": "423447494401b1ed0ebf92a95374728f6c56d4cb291114cc020a40dbca64a712",
+      "bytes": 164617,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/remaining_interfaces.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/remaining_interfaces.json",
+      "sha256": "aac58a03fbe7d7bafd3d26d88b8833c41528584b181b898f2e58241d37c4ddb7",
+      "bytes": 1769,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/supplier_cad_inspection.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/supplier_cad_inspection.json",
+      "sha256": "606f6d98bb56bc9d37857a68e65693dbf9d8dc8c32a8d3743c7ad258a171145c",
+      "bytes": 1661,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/tray.dxf",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/tray.dxf",
+      "sha256": "aa49ca237b6f28a3275a3fcece374530d7d7ca358046abc479b398790b13d2ff",
+      "bytes": 18146,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/mechanical/tray.step",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/mechanical/tray.step",
+      "sha256": "af051694d8aed8b5d82c1b0980c800a6926c156e1216b634fb6d18f5f654bc3c",
+      "bytes": 96989,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/amcl_delivery/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/amcl_delivery/summary.json",
+      "sha256": "33178058c75529ee5d3992e67855d20e9ba91cee96a7c9e3ab046fb9df4a3272",
+      "bytes": 259,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/e2e_corrected/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/e2e_corrected/summary.json",
+      "sha256": "ee2a82fbd0a3107d98291b9d3585966968f0d4a7a5b2af24b84c9b5f107bc16e",
+      "bytes": 2678,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/e2e_final/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/e2e_final/summary.json",
+      "sha256": "7f9885477a3f31e0f685f7ed0f7314cde39655fabf9d05baed2e24e5ad3271e7",
+      "bytes": 2743,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/e2e_fixture_corrected/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/e2e_fixture_corrected/summary.json",
+      "sha256": "ea75bab886c56697fce167a5e65f461fe91061c89b5d8160f06a8ac3c220e541",
+      "bytes": 2802,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/e2e_host/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/e2e_host/summary.json",
+      "sha256": "6cf5dfb65f423fdcc42bfeb1aeb46dabb4c4c535b188603ab36b0e41b3afef65",
+      "bytes": 2676,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/e2e_initial/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/e2e_initial/summary.json",
+      "sha256": "ca075f191119d4ae902e3c870f8341513f2d5755d955341fce123646c63a4fc1",
+      "bytes": 2131,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/geometry_template/geometry.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/geometry_template/geometry.json",
+      "sha256": "a20787d81a2cabc268591bb322f9f460cf38754a27d7659cafd754f313067726",
+      "bytes": 819,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/geometry_template/lidar_timing_calibration.template.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/geometry_template/lidar_timing_calibration.template.json",
+      "sha256": "c9b4496b58254eb5614f612076f2ea4213c76290818bf9508a3819567d11279e",
+      "bytes": 201,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/geometry_template/navigation_geometry.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/geometry_template/navigation_geometry.json",
+      "sha256": "983d8020ba13c3ef4cc093842ebffd21e06a01c3ce89ef344592a6eebdf5dd6b",
+      "bytes": 388,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/geometry_template/profile_paths.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/geometry_template/profile_paths.json",
+      "sha256": "00d641d74199104602813e4654450cb8286f14f24f876b03210622c2c184e7fc",
+      "bytes": 749,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/geometry_template/robot.urdf",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/geometry_template/robot.urdf",
+      "sha256": "49654e6293ee81dd8e6233d820b7bf4c644ae79362aba62ce0e9bcec8a78e507",
+      "bytes": 3770,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/geometry_template/sensor_calibration.template.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/geometry_template/sensor_calibration.template.json",
+      "sha256": "eccd2d054afbc677e1573181c76c8b00b0efee409052c0cb7779e7a116ec6cd7",
+      "bytes": 286,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/geometry_validation.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/geometry_validation.json",
+      "sha256": "5ccbcd85464758fc56b9ad43bcf641fbd92a98109279a4c2b73942c0764e2c7c",
+      "bytes": 376,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/no_devices/hardware_preflight.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/no_devices/hardware_preflight.json",
+      "sha256": "de3aa5617450b7bbcebb4fe6a598a3c0000500d222c029090833ead06bc20774",
+      "bytes": 904,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/validation_summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/pi/validation_summary.json",
+      "sha256": "aafb71ffe91fd79a2f727476322099f5e15af0f819b1209ec84a8c1a01336848",
+      "bytes": 10751,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/regression/formal_navigation/resource_profile/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/regression/formal_navigation/resource_profile/summary.json",
+      "sha256": "6cdfc05b2480488185b1270803fa71456c00c45aa5ef33f4ee09ccd6e190f61e",
+      "bytes": 380453,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/regression/formal_navigation/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/regression/formal_navigation/summary.json",
+      "sha256": "9308c9d3779389fbe715ea549279f4444e5e76cbcf2fe116c61042241cc7e104",
+      "bytes": 231,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/regression/formal_navigation_qos_corrected/resource_profile/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/regression/formal_navigation_qos_corrected/resource_profile/summary.json",
+      "sha256": "ed7cc05b1e8e771850430a35da669942cd573deab85ba2b23b84ff2cb923b7d0",
+      "bytes": 376185,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/regression/formal_navigation_qos_corrected/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/regression/formal_navigation_qos_corrected/summary.json",
+      "sha256": "e96a31436f991bd1e27ba42997dc92ac2f6dce9734710abe4a0484506037faac",
+      "bytes": 2532,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/regression/pending_cancel/cancel_during_resume/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/regression/pending_cancel/cancel_during_resume/summary.json",
+      "sha256": "1f9affd43d28a16b071fcab9dd430e0d024bd465c1ae89a98d61a53f31e993aa",
+      "bytes": 873,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/regression/pending_cancel/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/regression/pending_cancel/summary.json",
+      "sha256": "4f7459f74a3580d3b9be4d362cb98208d30e773c21b60e3da0c85deeff1f48a4",
+      "bytes": 1028,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/regression/slam/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/regression/slam/summary.json",
+      "sha256": "bf8cce8d2b3e55f4610cc2c9a4ecefc28cb400a391842e9525a111c8ede062b4",
+      "bytes": 3208,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/regression/summary.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/build_run/regression/summary.json",
+      "sha256": "8657850a03825225159e0beba5b732552e9136f2e930a6a153742b3effdd13e4",
+      "bytes": 533,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/commissioning.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/commissioning.md",
+      "sha256": "add3db6f60755f51735ba3853a04a4000d2e0197a9fe3fbbafedc274dbc4d076",
+      "bytes": 9207,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/final_report.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/final_report.md",
+      "sha256": "36a83cb76f3f9ad8090bb060fff23b6e9ee4e5e069fc028cfe816dfa24b0dbbf",
+      "bytes": 9594,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/firmware.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/firmware.md",
+      "sha256": "745f90ee53ebb93a95f4d05c7a96af38290bfd495631ce6d77c452ef3478cfe2",
+      "bytes": 7416,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/hardware_design.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/hardware_design.md",
+      "sha256": "9af6156085049138834af4d0126d09c2112de7e90d1c53b4d8a43b50f5aca746",
+      "bytes": 19153,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/hardware_parameters.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/hardware_parameters.json",
+      "sha256": "3ae225bbf1ad1ce0381262f5f61654c471221a3931070d831449d181fa440023",
+      "bytes": 15787,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/learning_log.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/learning_log.md",
+      "sha256": "657a059b9897b660693639cb00088abba87630eced996a0ff2ab82c3ce77925b",
+      "bytes": 8428,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/pi_deployment.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/pi_deployment.md",
+      "sha256": "96fc2251ecb74d62cfefb10e56a1264f8357c873a01dadc13afac6b809f6aa21",
+      "bytes": 6535,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/pinout.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/pinout.md",
+      "sha256": "0316f18051954314039fd391da4686c37bdb19e3e745322c71714d40840a08a0",
+      "bytes": 5794,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/qualification.json",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/qualification.json",
+      "sha256": "2ab30e59564f6105920de97d8661effd380938e2fb601945e4c7c938c677bfd2",
+      "bytes": 3783,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/upstream_decisions.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/upstream_decisions.md",
+      "sha256": "4a642d67e6373c2b4221ab1317d612b583ae3016f332b3442383dd5d07ad1d66",
+      "bytes": 12790,
+      "identical": true
+    },
+    {
+      "source": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/wire_extension.md",
+      "copy": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Hardware_Ready_Platform/wire_extension.md",
+      "sha256": "250974fd08dc70c0e82b2c72f7bc068a8917a0433ab265d4f253278b00e80339",
+      "bytes": 4497,
+      "identical": true
+    }
+  ]
+}

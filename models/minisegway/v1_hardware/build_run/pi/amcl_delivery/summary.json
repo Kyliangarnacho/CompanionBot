@@ -1,0 +1,17 @@
+{
+  "joined_monotonic": 1390.303491177,
+  "retained": [
+    {
+      "stamp_s": 0.1,
+      "arrival_monotonic": 1390.344397261
+    }
+  ],
+  "volatile": [],
+  "endpoints": [
+    {
+      "name": "amcl",
+      "namespace": "/",
+      "durability": "1"
+    }
+  ]
+}

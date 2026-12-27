@@ -1,0 +1,26 @@
+{
+  "scope": "existing frozen software simulation regressions, no physical device",
+  "cases": [
+    {
+      "label": "slam",
+      "returncode": 0,
+      "duration_s": 98.065507411
+    },
+    {
+      "label": "slam_map",
+      "returncode": 0,
+      "duration_s": 10.445407806000048
+    },
+    {
+      "label": "formal_navigation",
+      "returncode": 1,
+      "duration_s": 26.701672140000028
+    },
+    {
+      "label": "pending_cancel",
+      "returncode": 0,
+      "duration_s": 9.807751585999995
+    }
+  ],
+  "passed": false
+}

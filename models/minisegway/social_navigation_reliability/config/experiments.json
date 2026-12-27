@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "scope": "finite host simulation investigation; no motion authorization",
+  "camera": "unchanged 640x480 8Hz existing single RGB-D contract",
+  "age_limit_s": 0.2,
+  "geometry_gates": "unchanged validity/foreground/MAD/overlap for diagnostic baseline",
+  "baseline_audit": {
+    "duration_s": 30,
+    "mode": "SHADOW",
+    "same_existing_model": true,
+    "source_frame_event_accounting": true,
+    "selected_raw_frames_stride": 8
+  },
+  "optimization_budget": {
+    "maximum_distinct_candidates": 2,
+    "maximum_runs_per_candidate": 2,
+    "stop_if_no_information_gain": true,
+    "quality_required": "held-out independent physical surface comparison; no broader acceptance without evidence"
+  },
+  "cpu_preregistered_pairs": {
+    "run_if_merged_hot_path_changes": true,
+    "pairs": 3,
+    "duration_s_each": 30,
+    "order": [
+      "BASELINE",
+      "SHADOW",
+      "SHADOW",
+      "BASELINE",
+      "BASELINE",
+      "SHADOW"
+    ],
+    "all_pairs_retained": true,
+    "budget_one_core_percentage_points": 10,
+    "criterion": "all three paired deltas <=10pp; report mean and range, no selection"
+  },
+  "formal_social_motion": false,
+  "motion_requires": "qualification.json and unchanged previous acceptance; fail closed otherwise",
+  "old_negative_evidence_preserved": true
+}

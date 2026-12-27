@@ -1,0 +1,125 @@
+{
+  "source_parameters_sha256": "064b362027ea096c1bd8cbeebf9acc54bac624e5502db301d8a465e1a0859197",
+  "design_parameters_sha256": "131417fd811c1b635e04d9ec65da84ff995244f8117c099f0c56bf9703e40f86",
+  "tool_sha256": "32bcad339b3b906b1c0f6f4a8ee6baf9ed041d45e1e3eb47626a6fcb27a5d651",
+  "versions": {
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "ezdxf": "1.4.5",
+    "numpy": "2.2.6",
+    "scipy": "1.14.1"
+  },
+  "parts": [
+    {
+      "part": "base",
+      "released": false,
+      "status": "HOLD",
+      "volume_mm3": 159409.14824629444,
+      "expected_volume_mm3": 159409.1482462944,
+      "mass_kg_at_2700kg_m3": 0.430404700264995,
+      "dimensions_mm": [
+        280.0,
+        190.0,
+        3.0
+      ],
+      "step_valid_solid": true,
+      "dxf_audit_errors": 0,
+      "dxf_to_brep_volume_matches": true,
+      "hole_count": 4,
+      "rectangular_slot_count": 0,
+      "remaining_interface_ids": [
+        "MOTOR_DATUM",
+        "MOTOR_BRACKET",
+        "IMU_CARRIER",
+        "STACK_JOINT"
+      ],
+      "step_sha256": "6f264efc524c8cf09a0e94229b9fa48410a5929fb898a3621300fa525ca1641b",
+      "dxf_sha256": "7515be8e2b09ce0ee9ebe70cf175c6f5b2db906bc426068fd773974deb4c90fc"
+    },
+    {
+      "part": "power",
+      "released": false,
+      "status": "HOLD",
+      "volume_mm3": 158821.14824629444,
+      "expected_volume_mm3": 158821.1482462944,
+      "mass_kg_at_2700kg_m3": 0.428817100264995,
+      "dimensions_mm": [
+        280.0,
+        190.0,
+        3.0
+      ],
+      "step_valid_solid": true,
+      "dxf_audit_errors": 0,
+      "dxf_to_brep_volume_matches": true,
+      "hole_count": 4,
+      "rectangular_slot_count": 4,
+      "remaining_interface_ids": [
+        "CONVERTER_MOUNT",
+        "BATTERY_RESTRAINT",
+        "STACK_JOINT"
+      ],
+      "step_sha256": "811f7b88729f30a546db365992cfb467242a2298db302bc07feb59a7865792cf",
+      "dxf_sha256": "23b4b9623efa3141a23dea46b9c135eb9eea68e6c29a467b7d3bffe503238f02"
+    },
+    {
+      "part": "electronics",
+      "released": false,
+      "status": "HOLD",
+      "volume_mm3": 159312.6385199762,
+      "expected_volume_mm3": 159312.63851997614,
+      "mass_kg_at_2700kg_m3": 0.43014412400393576,
+      "dimensions_mm": [
+        280.0,
+        190.0,
+        3.0
+      ],
+      "step_valid_solid": true,
+      "dxf_audit_errors": 0,
+      "dxf_to_brep_volume_matches": true,
+      "hole_count": 8,
+      "rectangular_slot_count": 0,
+      "remaining_interface_ids": [
+        "NUCLEO_CARRIER",
+        "PI_DATUM",
+        "DRIVER_CARRIER",
+        "RELAY_ESTOP",
+        "D435_BRACKET",
+        "STACK_JOINT"
+      ],
+      "step_sha256": "b7a4d16ac90ff0ae9c04202b0feb2fbe903f4e4015a403dc4daa9b89d1c41b2b",
+      "dxf_sha256": "ec9904a1a04f96ec00a4ceefbe004f76bfd96bcc3742af80aead1ce872e43c4d"
+    },
+    {
+      "part": "tray",
+      "released": false,
+      "status": "HOLD",
+      "volume_mm3": 158641.14824629444,
+      "expected_volume_mm3": 158641.1482462944,
+      "mass_kg_at_2700kg_m3": 0.428331100264995,
+      "dimensions_mm": [
+        280.0,
+        190.0,
+        3.0
+      ],
+      "step_valid_solid": true,
+      "dxf_audit_errors": 0,
+      "dxf_to_brep_volume_matches": true,
+      "hole_count": 4,
+      "rectangular_slot_count": 4,
+      "remaining_interface_ids": [
+        "PAYLOAD_RESTRAINT",
+        "LIDAR_MAST",
+        "STACK_JOINT"
+      ],
+      "step_sha256": "ab41ac379d7cf5b358163195b311852f0c467c5970d98b1285e4c4ccc9f0a5a8",
+      "dxf_sha256": "f0bf02be796422e0dccb0aee53dfa0183a4a084e152926e00da0bec62c91bd21"
+    }
+  ],
+  "own_plate_assembly_solid_count": 4,
+  "own_plate_plate_intersection_volume_mm3": 0,
+  "full_robot_interference_checked": false,
+  "fasteners_and_cables_checked": false,
+  "proposed_cut_plate_total_mass_kg": 1.7176970247989207,
+  "mass_delta_not_adopted_in_canonical": true,
+  "HARDWARE_VERIFIED": false
+}

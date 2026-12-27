@@ -23,6 +23,7 @@ from companionbot_contracts.paths import repository_root
 from companionbot_contracts.stamps import source_stamp
 from companionbot_contracts.ros_diagnostics import publish_status
 from companionbot_simulation.runtime.spatial_session import SpatialSession
+from companionbot_simulation.runtime.spatial_trace import SpatialTrace
 from companionbot_simulation.core.virtual_imu import load_imu_hardware_config
 
 
@@ -51,6 +52,7 @@ class SpatialSimulation(Node):
         self.scan_pub = self.create_publisher(LaserScan, "scan", qos_profile_sensor_data)
         self.clock_pub = self.create_publisher(ClockMessage, "/clock", 10)
         self.diagnostic_pub = self.create_publisher(DiagnosticArray, "diagnostics", 10)
+        self.timing_trace = SpatialTrace()
         self.lock = threading.Lock()
         self.pending = self.pending_scan = None
         self.state_superseded = self.scan_superseded = 0
@@ -70,6 +72,11 @@ class SpatialSimulation(Node):
         self.steady = Clock(clock_type=ClockType.STEADY_TIME)
         scenario = parameter("scenario", "mixed")
         visual_config = parameter('visual_companion_config', '')
+        rgbd_config = parameter('rgbd_config', '')
+        self.rgbd_source = None
+        if rgbd_config:
+            from companionbot_simulation.ros.rgbd_source import RGBDSourcePublisher
+            self.rgbd_source = RGBDSourcePublisher(self, source_time)
         self.navigation = None
         if scenario == "navigation":
             from companionbot_simulation.ros.navigation_ingress import NavigationIngress
@@ -87,7 +94,10 @@ class SpatialSimulation(Node):
             viewer=parameter("viewer", False),
             motion_adapter=self.navigation.adapter if self.navigation else None,
             visual_config=visual_config or None,
-            posthoc=self.record_truth if self.truth is not None else None)
+            rgbd_config=rgbd_config or None,
+            on_rgbd=self.rgbd_source.offer if self.rgbd_source else None,
+            posthoc=self.record_truth if self.truth is not None else None,
+            timing_trace=self.timing_trace if self.timing_trace.enabled else None)
         self.imu_config = load_imu_hardware_config()
         self.last_imu_stamp = -1.
         self.create_timer(.005, self.publish_pending, clock=self.steady)
@@ -116,14 +126,22 @@ class SpatialSimulation(Node):
 
     def observe(self, frame):
         with self.lock:
+            if self.pending is not None:
+                old = self.pending["state"]
+                self.timing_trace.record("snapshot_overwritten", old.sequence, round(old.time_s*1e9), self.session.physics_tick)
             self.state_superseded += self.pending is not None
             self.pending = frame
             if frame["scan"] is not None:
                 self.scan_superseded += self.pending_scan is not None
                 self.pending_scan = frame["scan"]
+            self.timing_trace.record("snapshot_enqueued", frame["state"].sequence,
+                round(frame["state"].time_s*1e9), self.session.physics_tick)
             self.state = "RUNNING"
 
     def publish_pending(self):
+        self.timing_trace.record("executor_timer_begin")
+        if self.rgbd_source is not None:
+            self.rgbd_source.publish_pending()
         if self.worker.ident is None and not self.error:
             if (self.state_pub.get_subscription_count() > 0 and
                     (not self.wait_for_scan_consumer or self.scan_pub.get_subscription_count() > 0)):
@@ -136,6 +154,8 @@ class SpatialSimulation(Node):
         if frame is None:
             return
         sample = frame["state"]
+        source_ns = round(sample.time_s*1e9)
+        self.timing_trace.record("snapshot_dequeued", sample.sequence, source_ns, self.session.physics_tick)
         message = BalanceState()
         message.header.stamp, message.header.frame_id = source_time(sample.time_s), "base_link"
         message.meta = source_stamp("mujoco:spatial", sample.epoch, sample.sequence, sample.time_s,
@@ -154,8 +174,12 @@ class SpatialSimulation(Node):
         message.imu_measurement_age_s = sample.imu_age_s
         # This is the one simulation clock authority. State/IMU/scan keep their
         # own sample times even if queue coalescing delays their publication.
+        self.timing_trace.record("clock_publish_attempt", sample.sequence, source_ns)
         self.clock_pub.publish(ClockMessage(clock=message.header.stamp))
+        self.timing_trace.record("clock_publish_return", sample.sequence, source_ns)
+        self.timing_trace.record("state_publish_attempt", sample.sequence, source_ns, auxiliary=self.state_published+1)
         self.state_pub.publish(message)
+        self.timing_trace.record("state_publish_return", sample.sequence, source_ns, auxiliary=self.state_published+1)
         self.state_published += 1
         if sample.imu_valid and not sample.imu_stale and sample.imu_sample_time_s > self.last_imu_stamp:
             imu = Imu()
@@ -195,6 +219,7 @@ class SpatialSimulation(Node):
                 "world": self.session.world,
                 "navigation": self.navigation.adapter.snapshot(include_events=False) if self.navigation else None,
                 "navigation_ingress": self.navigation.snapshot() if self.navigation else None,
+                "rgbd_source": self.rgbd_source.snapshot() if self.rgbd_source else None,
                 "cleanup_errors": self.cleanup_errors}
 
     def report(self):
@@ -270,6 +295,11 @@ def main():
             if rclpy.ok():
                 node.report()
             (node.session.output_dir/"runtime.json").write_text(json.dumps(node.snapshot(), indent=2) + "\n")
+            if node.rgbd_source is not None:
+                (node.session.output_dir/'rgbd_publications.json').write_text(
+                    json.dumps(node.rgbd_source.rows, indent=2)+'\n')
+            if not node.worker.is_alive():
+                node.timing_trace.write(node.session.epoch)
             node.destroy_node()
         rclpy.try_shutdown()
     if node is not None and node.error:

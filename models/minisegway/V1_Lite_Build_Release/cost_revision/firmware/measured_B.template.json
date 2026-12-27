@@ -1,0 +1,32 @@
+{
+  "configuration_id": "v1-lite-a-jga25-drv8833-2s-20261107-local-buttons",
+  "calibration_accepted": false,
+  "lqr_qualified": false,
+  "bench_qualified": false,
+  "values": {
+    "IMU_MPU6050": 1,
+    "DRIVER_DRV8833": 1,
+    "WHEEL_RADIUS_M": 0.0325,
+    "COUNTS_PER_REV": 1022.4,
+    "LEFT_SIGN": 1,
+    "RIGHT_SIGN": 1,
+    "MOTOR_LEFT_SIGN": 1,
+    "MOTOR_RIGHT_SIGN": -1,
+    "NOMINAL_PITCH": -0.050544776080593684,
+    "RESISTANCE_OHM": 12,
+    "KT_WHEEL_NM_A": 0.204626949,
+    "KE_WHEEL_V_S_RAD": 0.5438823249301545,
+    "NO_LOAD_CURRENT_A": 0.0,
+    "CURRENT_LIMIT_A": 0.3,
+    "ADC_REFERENCE_V": 3.3,
+    "BUS_DIVIDER_RATIO": 6.0,
+    "BUS_MIN_V": 6.4,
+    "BUS_MAX_V": 8.6,
+    "MOTOR_VOLTAGE_CAP_V": 8.4,
+    "WHEEL_LIMIT_NM": 0.0613880847,
+    "IMU_FILTER_DELAY_S": 0.002,
+    "GYRO_BIAS_X": 0.0,
+    "GYRO_BIAS_Y": 0.0,
+    "GYRO_BIAS_Z": 0.0
+  }
+}

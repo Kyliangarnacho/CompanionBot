@@ -1,0 +1,72 @@
+{
+  "run_id": "interaction_d894f2bbd9ac40a1b220e2d0d26d0fd5",
+  "state": "CLOSED",
+  "python": "/home/kylian/projects/CompanionBot/.venv/bin/python",
+  "config": {
+    "model": "qwen3.8-flash",
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "wake_phrase": "你好小柒",
+    "wake_asr_phrase": null,
+    "idle_timeout_s": 30.0,
+    "idle_sleep_message": "小柒先走啦。",
+    "wake_fuzzy": true,
+    "run_timeout_s": 30.0,
+    "frame_max_age_s": 1.0,
+    "robot_max_age_s": 0.5,
+    "request_limit": 4,
+    "tool_calls_limit": 4,
+    "total_tokens_limit": 12000,
+    "max_output_tokens": 512,
+    "max_history_turns": 4,
+    "catalog_pending_ttl_s": 120.0,
+    "audio_confidence_min": 0.85,
+    "audio_question_confidence_min": 0.6,
+    "audio_wake_confidence_min": 0.35,
+    "audio_interrupt_confidence_min": 0.5,
+    "asr_silence_s": 0.9,
+    "echo_guard_s": 0.6
+  },
+  "execution_backend": "nav2_simulation",
+  "hardware_execution_ready": false,
+  "camera_enabled": false,
+  "source": null,
+  "agent_config_path": "/home/kylian/projects/CompanionBot/models/minisegway/stage8/config/agent.json",
+  "errors": [],
+  "started_at_s": 1202.164838413,
+  "ros": {
+    "nodes": [
+      "/companionbot/interaction"
+    ],
+    "executors": [
+      "ros-interaction"
+    ],
+    "executor_errors": [],
+    "interaction": {
+      "session_tick_s": 1225.732563043,
+      "error_type": "",
+      "inbox": {
+        "capacity": 64,
+        "pending": 0,
+        "accepted": 0,
+        "rejected": 0,
+        "superseded": 0,
+        "closed": true
+      },
+      "session_state": "SLEEP",
+      "state": "STOPPING",
+      "last_input_reason": "none",
+      "diagnostics_period_s": 1.0
+    },
+    "perception": null,
+    "threads_stopped": true
+  },
+  "inbox": {
+    "capacity": 64,
+    "pending": 0,
+    "accepted": 0,
+    "rejected": 0,
+    "superseded": 0,
+    "closed": true
+  },
+  "ended_at_s": 1226.05656332
+}

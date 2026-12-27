@@ -6,6 +6,8 @@
 
 硬件部署中，只有 Full 在显式启用任务导航时才会复用本页的任务、Action 与权限链。Lite 不支持任务导航。通信和执行边界见[跨语言控制合同](CROSS_LANGUAGE_EMBEDDED.md)。
 
+UART与实体空间入口见[硬件合同](HARDWARE_V1.md)。原NavigationIngress的AMCL订阅匹配官方KeepLast(1)、reliable、transient-local，接收晚发现时的原始保留pose，不重盖时间；定位健康仍独立要求fresh map→odom。Build/Run的实际晚订阅对照和正式两次任务复验见[Pi验证](../models/minisegway/v1_hardware/build_run/pi/validation_summary.json)，硬件资格保持false。
+
 ## 书店定位与带路的数据流
 
 下图对应 `mode:=localization`。建图时由 SLAM Toolbox 独占 map→odom，使用单独的有限路线。启动定位图会校验绑定中的地图文件与版本，允许尚待可达性验证的候选图做规划检查。正式后端加载绑定时还要求可达性证据，并核对场馆目录修订。
@@ -141,6 +143,12 @@ ros2 launch companionbot_bringup retail_simulation.launch.py mode:=localization 
 有终端 TTY 时可直接输入“你好小柒，带我去服务台”。ROS 服务模式不会读取管道 stdin；自动客户端应沿用 `/companionbot/interaction/input` 的 UserInput/SourceStamp 与 freshness 合同，不能把 `queued` 当成导航 ACK。正式入口的 headless 服务验收见 `verify_formal_navigation.py`。
 
 MuJoCo 运行仍由原有限实验 runner 承担，当前实际验收到250s；长期无人值守与 Pi/实体持续运行另需资源/设备验收。Ctrl+C 或 required process 退出关闭整图并撤销任务；不恢复物理 gate。
+
+## 社会代价配置
+
+同一 localization launch 的 `social_mode:=BASELINE|SHADOW|SOCIAL` 选择社会层；默认 BASELINE 保持原参数。SHADOW 在两张原 Costmap 的 Inflation 后增加唯一插件，只输出 `/<local|global>_costmap/social_layer/{surface_costs,status}`。SOCIAL 必须通过独立工程资格；当前观测覆盖未达标，launch 明确拒绝，不能直接作为带路运动模式。完整表面几何、TTL/清除和数据流见 [社会导航合同](SOCIAL_NAVIGATION.md)，有限真实 shadow 工具为 `tools/verification/verify_social_shadow.py`，不是第二正式 Demo。
+
+固定动态人物传感器场景与有限8/15Hz诊断见[Observable Encounter V1](../models/minisegway/observable_encounter_v1/final_report.md)。原生PlannerServer/Smac对cached grid的读取没有逐人物source deadline；软件Action已保留期限后仍读取代价的反例。没有将global-only、提高更新率或候选BT直接接入正式带路，原导航与Action/权限合同保持。
 
 ## 用户手动可视化
 

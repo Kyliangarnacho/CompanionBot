@@ -1,0 +1,53 @@
+{
+  "scope": "ARM cross-build and explicit host HAL fixtures; no real hardware",
+  "arm_build_passed": true,
+  "host_ctest_passed": true,
+  "host_ctest_cases": 42,
+  "calibration_pytest_passed": true,
+  "canonical_calibration_and_generated_board_projects_checked": true,
+  "template_roundtrip_byte_equal": true,
+  "release_manifest_sha256": "04c5a520c7fe3ec3d8ea5a01ef0635ff0b0da9197a30185c0b47ce570fd619f9",
+  "firmware_identity": "CompanionBot-v1-build-run-r1;wire=2;sensor=1;maintenance=1;driver=4035-ref3318;calibration-sha256=5b48fda694457701ba1b735129562bc8634a39f2a74f39bda5c36e586fc19121",
+  "qualifications": {
+    "CALIBRATION_ACCEPTED": false,
+    "LQR_QUALIFIED": false,
+    "BENCH_QUALIFIED": false
+  },
+  "arm_memory_bytes": {
+    "ROM": 59728,
+    "main_RAM": 20576,
+    "CCM": 0
+  },
+  "flash_command_dry_run_only": true,
+  "physical_tests_performed": false,
+  "HARDWARE_VERIFIED": false,
+  "retained_failures": [
+    "calibration_pytest.log: pytest collection lacked ROS overlay",
+    "calibration_pytest_overlay.log: fixture still used old configuration_id; corrected fixture to canonical ID"
+  ],
+  "remaining": [
+    "DRV8874 modified carrier dynamic current/thermal protection",
+    "measured ADC reference/CS scaling and startup wake",
+    "physical IMU/encoder/motor polarity and latency",
+    "500Hz real MCU WCET/IRQ timing",
+    "physical boot/E-stop/driver reset/regen tests",
+    "torque identification and protected initial balance"
+  ],
+  "installation_identity_refresh": {
+    "source_sha256": "5b7ea14dcd7d6db2e32f4a0d1cba60fa35d6bcd2f2c92b66dad0d0903187de94",
+    "calibration_sha256": "54ae1d053f94f5a33bdcc454d366ea9358a155da8dba2046d94c024f323014fc",
+    "only_header_source_identity_changed": true,
+    "physical_control_coefficients_unchanged": true,
+    "arm_build_log": "arm_build_installation_revision.log",
+    "previous_release": "identity_history/before_installation_revision_2642777402a0/release",
+    "host_ctest_not_repeated_for_source_hash_only_change": true
+  },
+  "final_identity_refresh": {
+    "canonical_sha256": "3ae225bbf1ad1ce0381262f5f61654c471221a3931070d831449d181fa440023",
+    "calibration_sha256": "5b48fda694457701ba1b735129562bc8634a39f2a74f39bda5c36e586fc19121",
+    "physical_coefficients_unchanged": true,
+    "reason": "correct procurement status evidence index; placement revision already built and checked",
+    "arm_build_log": "arm_build_status_index_metadata.log",
+    "previous_release": "identity_history/before_status_index_metadata_54ae1d053f94/release"
+  }
+}

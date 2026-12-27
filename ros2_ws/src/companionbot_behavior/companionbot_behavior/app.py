@@ -75,10 +75,15 @@ def camera_runner(args, frames, shutdown, enqueue, run_id, ready=None, masters=N
             masters.clear()
 
 
-def main(argv=None):
+def main(argv=None, *, hardware_runner=None):
     os.chdir(ROOT)  # One absolute launch command also resolves existing model caches.
     cli = parser()
     cli.description = __doc__
+    cli.add_argument("--platform-profile", choices=("simulation", "hardware"), default="simulation",
+                     help="Real device profile; calibration and local physical arm gates remain mandatory")
+    cli.add_argument("--hardware-config", type=Path, default=ROOT / "hardware/pi5/profile.json")
+    cli.add_argument("--hardware-preflight-only", action="store_true")
+    cli.add_argument("--hardware-motion-file", type=Path, help="Explicit finite local V1-Lite operator request; calibrated profile and physical arm required")
     sources = cli.add_mutually_exclusive_group(required=True)
     sources.add_argument("--camera-device", type=lambda s: int(s) if s.isdecimal() else s)
     sources.add_argument("--video", type=Path, help="Replay through the unchanged Stage 7 full chain")
@@ -111,6 +116,21 @@ def main(argv=None):
     if args.output_dir is None:
         args.output_dir = ROOT / "models/minisegway/runtime_architecture/results/sessions" / uuid4().hex
     args.output_dir = args.output_dir.resolve()
+    if args.hardware_motion_file and args.platform_profile != "hardware":
+        cli.error("--hardware-motion-file requires --platform-profile hardware")
+    if args.platform_profile == "hardware":
+        if not args.no_camera or args.fake:
+            cli.error("hardware requires --no-camera and no --fake; official RGB-D driver owns the camera")
+        if not args.headless:
+            cli.error("hardware diagnostics require --headless")
+        if args.output_dir.is_relative_to(ROOT / "models/minisegway/runtime_architecture"):
+            args.output_dir = ROOT / "models/minisegway/v1_hardware/results/sessions" / uuid4().hex
+        # The repository entry composes deployment and behavior. Keep the
+        # behavior package independent of bringup (which depends on behavior).
+        if hardware_runner is None:
+            cli.error("start hardware profile through scripts/demo_stage8_interaction.py")
+        hardware_runner(args, ROOT)
+        return
     if args.diagnose_audio:
         from companionbot_behavior.core.devices import microphone_diagnostics
         result = microphone_diagnostics(args.audio_device, samplerate=args.audio_samplerate)

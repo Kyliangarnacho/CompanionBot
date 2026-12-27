@@ -1,0 +1,90 @@
+{
+  "schema_version": 2,
+  "project": "CompanionBot V1 Balance Plant Feasibility & Hardware Design Closure",
+  "candidate": "v1-hardware-rc0",
+  "DESIGN_READY": false,
+  "SOFTWARE_READY": false,
+  "HARDWARE_VERIFIED": false,
+  "procurement_release": "HOLD",
+  "motion_release": "HOLD",
+  "engineering_goal_complete": false,
+  "design_blockers": [
+    "PRIMARY MECH_RADIAL_LOAD: maximum loaded-side shaft gravity reaction22.483N unloaded/23.709N rated versus manufacturer approximate1..1.5kgf practical guidance (upper14.710N); no released independent support assembly.",
+    "Hardware-controller full uncertainty matrix fails: r1 nominal stable but strict settling failures; r2 one finite I0 command correction gives97/120 rated passes. Remaining physical parameter uncertainty is not qualified.",
+    "G2 low-current hardware protection rejected. ModifiedDRV8874 carrier4035 alternative has a calculated static current threshold but is not a released existing-HAL replacement.",
+    "Brake pulse SOA/BMS rejection, complete5V protection and single-line fault behavior are not fully closed.",
+    "Full mounting interfaces, wheel load capacity, connector cavity orientation and assembly/manufacturing package are not released."
+  ],
+  "software_blockers": [
+    "The existing NavigationRuntime still couples its Pi scheduler to its software MCU endpoint; full task/authority/producer to real UART transport is not implemented.",
+    "Hardware mode is explicit unarmed device diagnostics; it does not implement a production hardware Agent/Nav2 backend.",
+    "Qualified physical source-time, complete hardware geometry/extrinsics and scan-to-navigation adaptation remain unavailable.",
+    "A bounded local electrical motor bench-test mode is not implemented or verified.",
+    "Original formal Agent/Nav2 regression failed this run with zero pose callbacks and25s readiness timeout; root cause remains uncertified.",
+    "Pi5 native ARM64 dependency/driver build and deployment have not been executed."
+  ],
+  "hardware_blockers": [
+    "No real devices, flash/readback, power-on, sensor or motor measurements.",
+    "No physical current/torque, actuator polarity, emergency-stop or clock/WCET evidence.",
+    "No physical mechanical assembly, load test, thermal test or balance test."
+  ],
+  "dynamics_experiment": {
+    "case_count": 6,
+    "fallen_cases": 6,
+    "scope": "Budget-derived MJCF, sensorized C99 estimator, unchanged frozen gain and torque limit; ideal wheel torque.",
+    "hardware_stability_demonstrated": false,
+    "later_geometry_corrections_do_not_overwrite_negative_result": true,
+    "evidence": "results/dynamics_corrected_axes/summary.json",
+    "parameters_sha256": "6a2a6fd96393fda72b6285f2b78aa88e0460d017442a2ae765680fa5878e3618",
+    "original_attempt": "results/dynamics/summary.json; retained with incorrect inertia-axis mapping and old layout; not final dynamic evidence"
+  },
+  "final_software_checks": {
+    "build_packages": 9,
+    "pytest_tests_passed": 701,
+    "colcon_tests": 802,
+    "colcon_errors": 0,
+    "colcon_failures": 0,
+    "firmware_host_ctest": 33,
+    "ARM_cross_build": true,
+    "ROM_bytes": 57408,
+    "RAM_bytes_including_stack": 19784,
+    "original_Agent_Nav2_regression": "FAIL retained",
+    "final_software_unit_checks_passed": true,
+    "evidence": "results/verification_summary.json"
+  },
+  "prohibited_actions_performed": false,
+  "design_closure": {
+    "bounded_review_complete": true,
+    "decision": "HOLD",
+    "primary_blocker": {
+      "id": "MECH_RADIAL_LOAD",
+      "summary": "PRIMARY MECH_RADIAL_LOAD: maximum loaded-side shaft gravity reaction22.483N unloaded/23.709N rated versus manufacturer approximate1..1.5kgf practical guidance (upper14.710N); no released independent support assembly.",
+      "source": "https://www.pololu.com/product/4753/faqs",
+      "manufacturer_guidance_is_not_certified_rating": true
+    },
+    "rated_payload_kg": 0.25,
+    "one_kg_is_stress_only": true,
+    "controller_syntheses_used": 1,
+    "finite_parameter_corrections_used": 1,
+    "control_qualification": "conditional nominal feasibility only; full registered range failed",
+    "rated_corrected_cases_passed": 97,
+    "rated_corrected_cases_total": 120,
+    "stress_corrected_cases_passed": 5,
+    "stress_corrected_cases_total": 10,
+    "all_controller_versions_and_negative_evidence_retained": true,
+    "mechanical_architectures_evaluated": 2,
+    "dc_driver_candidates_evaluated": 3,
+    "power_schemes_max": 2,
+    "seven_required_answers": {
+      "motor_and_mounting_carry_rated_load": "NO: direct mounting rejected; decoupled support not released",
+      "hardware_plant_has_feasible_balance_controller": "Nominal center-load cases yes conditionally; full bounded qualification NO",
+      "driver_current_protection_qualified": "NO forG2;4035 alternative design not released",
+      "power_brake_emergency_stop_closed": "NO",
+      "bom_procurement_released": "NO",
+      "manufacturing_and_harness_released": "NO; editable partial artifacts explicitly HOLD",
+      "physical_verification": "NOT PERFORMED; hardware, thermal, current, timing, load and catch-stand balance remain"
+    },
+    "evidence_root": "design_closure/",
+    "prior_qualification_exact_copy": "design_closure/audit/prior_documents/qualification.json"
+  }
+}

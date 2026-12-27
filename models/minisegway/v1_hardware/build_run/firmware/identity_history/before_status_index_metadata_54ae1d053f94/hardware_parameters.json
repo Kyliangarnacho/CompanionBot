@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "selection_date": "2026-10-28",
+  "configuration_id": "v1-build-run-r1",
+  "status": {
+    "DESIGN_READY": false,
+    "HARDWARE_VERIFIED": false,
+    "procurement_release": "HOLD: power/protection and mechanical verification gates; build_run/release_status.json"
+  },
+  "coordinate_convention": "ROS +x forward +y left +z up; origin axle midpoint; dimensions xyz in metres",
+  "geometry": {
+    "wheel_radius_m": 0.045,
+    "wheel_width_m": 0.01,
+    "track_width_m": 0.3126,
+    "base_plate_dimensions_m": [
+      0.28,
+      0.29,
+      0.003
+    ],
+    "axle_height_above_floor_m": 0.045,
+    "plate_z_m": [
+      -0.0255,
+      0.045,
+      0.13,
+      0.23
+    ],
+    "motor_output_face_y_m": [
+      -0.075,
+      0.075
+    ],
+    "wheel_to_plate_edge_clearance_m": 0.0063,
+    "mount_positions_nominal_only": true,
+    "lidar_scan_height_design_m": 0.365,
+    "lidar_support_note": "rearvertical x=-110mm z231.5..325mm plus horizontal arm topz325mm;LiDAR shell bottomz325mm;mounting holes HOLD",
+    "manufacturing_configuration": "build_run/mechanical/design.json",
+    "manufacturing_assembly_is_verified": false
+  },
+  "motor": {
+    "manufacturer": "Pololu",
+    "sku": "4753",
+    "quantity": 2,
+    "voltage_nominal_v": 12,
+    "gear_ratio": 50,
+    "motor_quadrature_counts_per_rev": 64,
+    "counts_per_output_rev": 3200,
+    "count_semantics": "64 already includes both edges both channels, do not multiply by four again",
+    "no_load_rpm": 200,
+    "no_load_current_a": 0.2,
+    "stall_current_extrapolated_a": 5.5,
+    "stall_torque_extrapolated_nm": 2.0593965,
+    "continuous_current_design_bound_a": 1.375,
+    "continuous_torque_rating_nm": null,
+    "model_R_ohm": 2.1818181818181817,
+    "wheel_torque_per_amp_estimate_nm_a": 0.3885653773584906,
+    "voltage_model_calibrated": false,
+    "shaft_diameter_m": 0.006,
+    "shaft_extension_m": 0.016,
+    "encoder_vcc_v": 5,
+    "encoder_level_translation": "SN74LVC14APWR powered3.3V; four channels invert both A/B, no edge multiplier change"
+  },
+  "driver": {
+    "manufacturer": "Pololu/TI",
+    "sku": "4035 / DRV8874PWPR",
+    "quantity": 2,
+    "nominal_supply_v": 12,
+    "absolute_maximum_v": 40,
+    "continuous_current_a": 2.1,
+    "sense_v_per_a": 1.1205,
+    "current_sense_semantics": "valid only during active drive, sampled in PWM on window; no signed/continuous torque feedback",
+    "default_current_limit_a": null,
+    "current_limit_requirement": "Modified4035: PMODE=GND;remove R2/R4;R3=2490ohm0.1%;IMODE Hi-Z;REF3318 divider3.40k/10.0k;trip static1.11854..1.28939A;overshoot and thermal HOLD",
+    "vref_resistor_ohm": null,
+    "vref_resistor_basis": "Independent1.34328358V reference, not G2 resistor curve",
+    "current_sense_offset_v": 0.0,
+    "current_sense_v_per_a": 1.1205,
+    "software_current_target_a": 1.1,
+    "control_mode": "PH_EN",
+    "configuration_id": "drv8874-4035-ref3318-r1",
+    "hardware_trip_static_min_a": 1.1185389137637445,
+    "hardware_trip_static_max_a": 1.2893887535037083,
+    "current_protection_verified": false
+  },
+  "imu": {
+    "manufacturer": "Adafruit/ST",
+    "sku": "4438 / LSM6DSOX",
+    "interface": "SPI 3.3V",
+    "supply_v": 3.3,
+    "dimensions_m": [
+      0.0256,
+      0.0178,
+      0.0046
+    ]
+  },
+  "lidar": {
+    "manufacturer": "SLAMTEC",
+    "sku": "RPLIDAR A1M8-R6 development kit including original USB adapter and motor-control leads",
+    "baudrate": 115200,
+    "supply_v": 5,
+    "current_budget_a": 0.6,
+    "scan_hz_design": 5,
+    "hardware_source_timestamp_available": false
+  },
+  "power": {
+    "battery_sku": "Bioenno BLF-1206A",
+    "battery_nominal_v": 12,
+    "battery_max_v": 14.6,
+    "battery_capacity_ah": 6,
+    "battery_continuous_a": 12,
+    "battery_peak_a": 24,
+    "battery_peak_duration_s": 2,
+    "converter_sku": "Mean Well SD-50A-5",
+    "converter_setpoint_v": 5.1,
+    "converter_rated_output_a": 10,
+    "converter_efficiency_conservative": 0.7,
+    "pi_current_budget_a": 5,
+    "usb_current_budget_a": 1.6,
+    "low_voltage_load_budget_w": 34,
+    "motor_equivalent_voltage_max_v": 12,
+    "clamp_sku": "Pololu3778",
+    "clamp_setpoint_v": 16,
+    "clamp_continuous_braking_approved": false,
+    "arm_voltage_min_v": 11.8
+  },
+  "components": [
+    {
+      "name": "motor_left",
+      "mass_kg": 0.205,
+      "center_xyz_m": [
+        0,
+        0.03995,
+        0.007
+      ],
+      "envelope_xyz_m": [
+        0.037,
+        0.0701,
+        0.037
+      ],
+      "basis": "manufacturer",
+      "rotating": false
+    },
+    {
+      "name": "motor_right",
+      "mass_kg": 0.205,
+      "center_xyz_m": [
+        0,
+        -0.03995,
+        0.007
+      ],
+      "envelope_xyz_m": [
+        0.037,
+        0.0701,
+        0.037
+      ],
+      "basis": "manufacturer",
+      "rotating": false
+    },
+    {
+      "name": "battery",
+      "mass_kg": 0.7,
+      "center_xyz_m": [
+        0.035,
+        0,
+        0.081
+      ],
+      "envelope_xyz_m": [
+        0.108,
+        0.064,
+        0.069
+      ],
+      "basis": "manufacturer",
+      "rotating": false
+    },
+    {
+      "name": "dc_converter",
+      "mass_kg": 0.5,
+      "center_xyz_m": [
+        -0.075,
+        0,
+        0.0655
+      ],
+      "envelope_xyz_m": [
+        0.097,
+        0.159,
+        0.038
+      ],
+      "basis": "datasheet package mass budget",
+      "rotating": false
+    },
+    {
+      "name": "base_plate",
+      "mass_kg": 0.6549686409294506,
+      "center_xyz_m": [
+        0,
+        0,
+        -0.0255
+      ],
+      "envelope_xyz_m": [
+        0.28,
+        0.29,
+        0.003
+      ],
+      "basis": "build_run generated CAD volume x2700kg/m3; not weighed",
+      "rotating": false
+    },
+    {
+      "name": "electronics_plate",
+      "mass_kg": 0.431,
+      "center_xyz_m": [
+        0,
+        0,
+        0.13
+      ],
+      "envelope_xyz_m": [
+        0.28,
+        0.19,
+        0.003
+      ],
+      "basis": "2700kg/m3 aluminium geometric budget",
+      "rotating": false
+    },
+    {
+      "name": "tray_plate",
+      "mass_kg": 0.431,
+      "center_xyz_m": [
+        0,
+        0,
+        0.23
+      ],
+      "envelope_xyz_m": [
+        0.28,
+        0.19,
+        0.003
+      ],
+      "basis": "2700kg/m3 aluminium geometric budget",
+      "rotating": false
+    },
+    {
+      "name": "pi5_and_cooler",
+      "mass_kg": 0.075,
+      "center_xyz_m": [
+        -0.055,
+        0,
+        0.151
+      ],
+      "envelope_xyz_m": [
+        0.085,
+        0.056,
+        0.03
+      ],
+      "basis": "budget: actual weigh required",
+      "rotating": false
+    },
+    {
+      "name": "nucleo_g474re",
+      "mass_kg": 0.05,
+      "center_xyz_m": [
+        0.055,
+        0.035,
+        0.15
+      ],
+      "envelope_xyz_m": [
+        0.0825,
+        0.07,
+        0.023
+      ],
+      "basis": "budget board envelope; build_run clearance correction shifts board centrex55mm for camera-platform clearance; actual edge clamps pending",
+      "rotating": false
+    },
+    {
+      "name": "lsm6dsox_breakout",
+      "mass_kg": 0.0017,
+      "center_xyz_m": [
+        0,
+        0,
+        0.03
+      ],
+      "envelope_xyz_m": [
+        0.0256,
+        0.0178,
+        0.0046
+      ],
+      "basis": "manufacturer envelope; build_run r1 clearance correction: envelope centrez30mm gives2.2mm motor-top clearance; rigid carrier datum/calibration unverified",
+      "rotating": false
+    },
+    {
+      "name": "d435_and_mount",
+      "mass_kg": 0.1,
+      "center_xyz_m": [
+        0.13,
+        0,
+        0.175
+      ],
+      "envelope_xyz_m": [
+        0.025,
+        0.09,
+        0.025
+      ],
+      "basis": "camera envelope manufacturer; mount mass budget",
+      "rotating": false
+    },
+    {
+      "name": "rplidar_a1",
+      "mass_kg": 0.17,
+      "center_xyz_m": [
+        0,
+        0,
+        0.355
+      ],
+      "envelope_xyz_m": [
+        0.0985,
+        0.0985,
+        0.06
+      ],
+      "basis": "Adafruit4010 full98.5mm width60mm height conservative square envelope",
+      "rotating": false
+    },
+    {
+      "name": "drivers_and_shunt",
+      "mass_kg": 0.05,
+      "center_xyz_m": [
+        -0.075,
+        0.065,
+        0.15
+      ],
+      "envelope_xyz_m": [
+        0.075,
+        0.035,
+        0.02
+      ],
+      "basis": "budget",
+      "rotating": false
+    },
+    {
+      "name": "contactors_estop_fuses",
+      "mass_kg": 0.22,
+      "center_xyz_m": [
+        0.025,
+        -0.065,
+        0.155
+      ],
+      "envelope_xyz_m": [
+        0.075,
+        0.045,
+        0.04
+      ],
+      "basis": "budget: selected components drawings pending",
+      "rotating": false
+    },
+    {
+      "name": "standoffs_brackets_fasteners",
+      "mass_kg": 0.2,
+      "center_xyz_m": [
+        0,
+        0,
+        0.09
+      ],
+      "envelope_xyz_m": [
+        0.28,
+        0.19,
+        0.23
+      ],
+      "basis": "budget",
+      "rotating": false
+    },
+    {
+      "name": "harness_and_guards",
+      "mass_kg": 0.22,
+      "center_xyz_m": [
+        0,
+        0,
+        0.12
+      ],
+      "envelope_xyz_m": [
+        0.28,
+        0.19,
+        0.23
+      ],
+      "basis": "budget",
+      "rotating": false
+    },
+    {
+      "name": "wheel_left",
+      "mass_kg": 0.03,
+      "center_xyz_m": [
+        0,
+        0.1563,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.09,
+        0.01,
+        0.09
+      ],
+      "basis": "Pololu1435+1999 mass budget; official supplier STEP stack centre; not weighed",
+      "rotating": true
+    },
+    {
+      "name": "wheel_right",
+      "mass_kg": 0.03,
+      "center_xyz_m": [
+        0,
+        -0.1563,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.09,
+        0.01,
+        0.09
+      ],
+      "basis": "Pololu1435+1999 mass budget; official supplier STEP stack centre; not weighed",
+      "rotating": true
+    },
+    {
+      "name": "power_shelf",
+      "mass_kg": 0.431,
+      "center_xyz_m": [
+        0,
+        0,
+        0.045
+      ],
+      "envelope_xyz_m": [
+        0.28,
+        0.19,
+        0.003
+      ],
+      "basis": "2700kg/m3 aluminium geometric budget",
+      "rotating": false
+    },
+    {
+      "name": "lidar_mast_vertical",
+      "mass_kg": 0.02,
+      "center_xyz_m": [
+        -0.11,
+        0,
+        0.27825
+      ],
+      "envelope_xyz_m": [
+        0.02,
+        0.02,
+        0.0935
+      ],
+      "basis": "20x20x1mm aluminium square tube93.5mm long ~19.2g;mounting bracket separate mass allowance in arm",
+      "rotating": false
+    },
+    {
+      "name": "lidar_mast_arm",
+      "mass_kg": 0.06,
+      "center_xyz_m": [
+        -0.055,
+        0,
+        0.324
+      ],
+      "envelope_xyz_m": [
+        0.13,
+        0.06,
+        0.002
+      ],
+      "basis": "130x60x2mm aluminium arm42.1g plus17.9g bracket/fastener budget;LiDAR bolt interface HOLD",
+      "rotating": false
+    }
+  ],
+  "payload": {
+    "initial_commissioning_kg": 0,
+    "design_payload_kg": 0.25,
+    "stress_experiment_kg": 1,
+    "center_xyz_m": [
+      0,
+      0,
+      0.245
+    ],
+    "allowed_forward_offset_m": 0.03,
+    "secured_only": true,
+    "maximum_height_above_tray_m": 0.08,
+    "maximum_footprint_xy_m": [
+      0.12,
+      0.12
+    ]
+  },
+  "dynamics_experiment": {
+    "body_mass_kg": 4.5007,
+    "body_com_height_above_axle_m": 0.10275123869620281,
+    "body_com_xyz_m": [
+      -0.0010276179261003834,
+      -0.0020663452351856377,
+      0.10275123869620281
+    ],
+    "body_diaginertia_kg_m2": [
+      0.0499654591178237,
+      0.06128147781093605,
+      0.0330645798597379
+    ],
+    "inertia_basis": "uniform box envelopes plus parallel-axis sums; motors approximated as boxes; not measured CAD inertias",
+    "wheel_radius_m": 0.045,
+    "track_width_m": 0.22,
+    "single_wheel_rotating_mass_kg": 0.03,
+    "counts_per_output_rev": 3200,
+    "nominal_pitch_rad": 0.010000693716468011,
+    "plant_parameters_verified": false
+  },
+  "required_identification": [
+    "actual assembled mass and COM/inertia",
+    "loaded wheel radius/track",
+    "motor polarity and encoder polarity",
+    "winding resistance versus temperature, effective wheel Kt, back EMF Ke, gearbox efficiency/backlash",
+    "PWM deadzone friction and braking",
+    "CS offset/gain/on-window settling and ADC reference",
+    "battery terminal impedance and regen bus transient",
+    "IMU orientation bias scale latency",
+    "Existing hardware LQR r1 correction preserved; measured hardware qualification before physical balance; no new synthesis authorized"
+  ],
+  "electrical": {
+    "adc_reference_v_candidate": 3.3,
+    "bus_divider_top_ohm": 100000,
+    "bus_divider_bottom_ohm": 20000,
+    "bus_divider_ratio": 6.0,
+    "bus_adc_capacitance_f": 1e-07,
+    "slp_gate": "TI SN74LVC2G08DCTR dual AND;3.3V;one interlock input shared;per-output1k pulldown;power-off low-state test required",
+    "slp_pulldown_ohm": 1000,
+    "interlock_pulldown_ohm": 10000,
+    "encoder_buffer": "TI SN74LVC14AD powered3.3V;5Vtolerantinputs;SOIC14 pitch1.27mm adapter",
+    "ground": "batterynegative star;dedicated motor returns;no motor current through signal/USB ground"
+  },
+  "design_closure": {
+    "project": "V1 Balance Plant Feasibility & Hardware Design Closure",
+    "date": "2026-11-01",
+    "disposition": "HOLD",
+    "primary_blocker_id": "MECH_RADIAL_LOAD",
+    "canonical_geometry_changed": false,
+    "physical_output_authorized": false,
+    "motor_direct_radial_load_guidance_kgf": [
+      1,
+      1.5
+    ],
+    "motor_guidance_source": "https://www.pololu.com/product/4753/faqs",
+    "current_driver_2992_disposition": "REJECT: no guaranteed low-current protection tolerance",
+    "alternative_driver_design": "design_closure/electrical/; DRV8874 carrier4035 candidate only, not selected for existing firmware",
+    "mechanical_design": "design_closure/mechanical/",
+    "bounded_dynamics": "design_closure/dynamics/",
+    "original_parameters_exact_copy": "design_closure/audit/prior_documents/hardware_parameters.json",
+    "motor_constants_geometry_and_frozen_control_unchanged": true,
+    "candidate_hardware_control_is_offline_only": true,
+    "configuration_id_semantics": "v1-hardware-rc0 still describes the inhibited existing board/configuration; evaluated alternatives are not silently installed",
+    "average_wheel_contact_load_unloaded_kgf": 2.28035,
+    "average_wheel_contact_load_rated_kgf": 2.40535,
+    "average_shaft_radial_static_load_unloaded_kgf": 2.25035,
+    "average_shaft_radial_static_load_rated_kgf": 2.37535,
+    "maximum_rated_shaft_radial_static_load_n": 23.70877991840909,
+    "load_semantics": "Shaft reaction excludes each wheel/hub0.03kg self-weight; contact force includes it"
+  },
+  "build_run": {
+    "date": "2026-11-02",
+    "mechanical": "build_run/mechanical/",
+    "electrical": "build_run/electrical/",
+    "old_frozen_geometry_and_dynamics": "design_closure/audit/prior_documents/hardware_parameters.json",
+    "geometry_changed_explicitly": true,
+    "track_old_m": 0.22,
+    "track_new_design_m": 0.3126,
+    "control_resynthesis": false,
+    "dynamics_experiment_fields_are_frozen_historical_budget": true,
+    "physical_output_authorized": false,
+    "installation_clearance_revision": {
+      "date": "2026-11-06",
+      "motor_clamp_abs_y_m": [
+        0.057,
+        0.068
+      ],
+      "motor_clamp_contact": "both8mm-wide37mm clamps on gearbox y51..75mm, not34.8mm motor can",
+      "imu_center_xyz_m": [
+        0,
+        0,
+        0.03
+      ],
+      "nucleo_center_xyz_m": [
+        0.055,
+        0.035,
+        0.15
+      ],
+      "camera_platform_bottom_z_m": 0.1595,
+      "camera_leg_length_m": 0.028,
+      "threaded_rod_length_m": 0.27,
+      "prior_parameters": "build_run/audit/installation_clearance_before/hardware_parameters.json",
+      "control_coefficients_changed": false
+    }
+  }
+}

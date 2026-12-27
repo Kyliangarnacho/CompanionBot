@@ -1,0 +1,41 @@
+{
+  "own_part_checks": [
+    {
+      "part": "lower_plate",
+      "step_valid": true,
+      "dxf_roundtrip": true,
+      "volume_mm3": 79799.1244582683,
+      "acrylic_mass_kg": 0.09416296686075659
+    },
+    {
+      "part": "upper_plate",
+      "step_valid": true,
+      "dxf_roundtrip": true,
+      "volume_mm3": 62699.62410240266,
+      "acrylic_mass_kg": 0.07398555644083514
+    },
+    {
+      "part": "motor_bracket_left",
+      "step_valid": true,
+      "stl_exported": true,
+      "volume_mm3": 5758.228132042596,
+      "PETG_mass_kg": 0.007312949727694097
+    },
+    {
+      "part": "motor_bracket_right",
+      "step_valid": true,
+      "stl_exported": true,
+      "volume_mm3": 5758.228132042596,
+      "PETG_mass_kg": 0.007312949727694097
+    },
+    {
+      "part": "nucleo_edge_clip",
+      "quantity": 4,
+      "step_valid": true,
+      "volume_mm3": 1025.7407260931634,
+      "PETG_mass_kg_each": 0.0013026907221383175
+    }
+  ],
+  "hardware_verified": false,
+  "scope": "Actual own STEP validity and plate DXF reimport/volume; no purchased mesh or bearing-life claim"
+}

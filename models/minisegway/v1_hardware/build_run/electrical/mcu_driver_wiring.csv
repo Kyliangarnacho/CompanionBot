@@ -1,0 +1,11 @@
+wheel,signal,mcu_pin,module_pad,wire,condition
+left,PWM,PA8/TIM1_CH1,EN/IN1,24AWG twisted signal/ground,20kHz;local10k GND;zero at boot
+left,direction,PB0,PH/IN2,24AWG twisted signal/ground,local10k GND;polarity calibration
+left,enable,PB10,U2 AND→SLEEP,24AWG twisted signal/ground,receiver-local1k GND;independent E-stop interlock
+left,fault,PC6,FAULT,24AWG twisted signal/ground,open drain;10k3.3V at MCU;open wire undetected
+left,current magnitude,PC0/ADC1_IN6,CS/IPROPI,24AWG twisted signal/ground,gain1.1205V/A offset0;drive-window validity;not actualNm
+right,PWM,PA9/TIM1_CH2,EN/IN1,24AWG twisted signal/ground,20kHz;local10k GND;zero at boot
+right,direction,PB1,PH/IN2,24AWG twisted signal/ground,local10k GND;polarity calibration
+right,enable,PB11,U2 AND→SLEEP,24AWG twisted signal/ground,receiver-local1k GND;independent E-stop interlock
+right,fault,PC7,FAULT,24AWG twisted signal/ground,open drain;10k3.3V at MCU;open wire undetected
+right,current magnitude,PC1/ADC1_IN7,CS/IPROPI,24AWG twisted signal/ground,gain1.1205V/A offset0;drive-window validity;not actualNm

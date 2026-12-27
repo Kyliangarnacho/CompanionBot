@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "geometry_id": "cbeb684c50a6c0be38a2eca4c2cbc26cfe1c0299217981ec3659c91152089569",
+  "physical_sensor_calibration_accepted": false,
+  "physical_geometry_calibration_accepted": false,
+  "physical_actuator_calibration_accepted": false,
+  "evidence_files": []
+}

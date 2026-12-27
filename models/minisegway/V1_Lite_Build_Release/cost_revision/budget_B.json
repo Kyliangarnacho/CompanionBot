@@ -1,0 +1,35 @@
+{
+  "plan": "B",
+  "selected": false,
+  "totals_cny": {
+    "low": 580,
+    "typical": 739,
+    "conservative": 983,
+    "maximum_buy": 925
+  },
+  "hard_budget_cny": 2000,
+  "purchase_quotes_not_locked": true,
+  "price_types_must_not_be_combined_as_transactions": true,
+  "row_ids": [
+    "MCU",
+    "IMU",
+    "DRV",
+    "MOTOR",
+    "WHEEL",
+    "BRACKET",
+    "FRAME",
+    "FIX",
+    "BAT",
+    "CHARGE",
+    "POWER",
+    "USB",
+    "WIRE",
+    "FUSE",
+    "SWITCH",
+    "PASSIVE",
+    "STAND",
+    "TOOLS",
+    "SHIP",
+    "BUTTON"
+  ]
+}

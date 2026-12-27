@@ -133,7 +133,10 @@ class NavigationIngressRuntime::Impl {
           measured(2, [&] { odom(*message); });
         });
     pose_sub_ = node_->create_subscription<geometry_msgs::msg::PoseWithCovarianceStamped>(
-        "/amcl_pose", rclcpp::QoS(10), [this](geometry_msgs::msg::PoseWithCovarianceStamped::ConstSharedPtr message) {
+        // AMCL publishes its stationary initial pose once with retained QoS.
+        // Match upstream so late discovery obtains that original message;
+        // its source stamp is preserved and current TF remains independently gated.
+        "/amcl_pose", rclcpp::QoS(1).transient_local().reliable(), [this](geometry_msgs::msg::PoseWithCovarianceStamped::ConstSharedPtr message) {
           measured(3, [&] { pose(*message); });
         });
     tf_sub_ = node_->create_subscription<tf2_msgs::msg::TFMessage>(

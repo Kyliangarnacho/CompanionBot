@@ -1,0 +1,5 @@
+{
+  "slam_parameter_source": "/home/kylian/projects/CompanionBot/ros2_ws/install/companionbot_bringup/share/companionbot_bringup/config/slam.yaml",
+  "slam_parameter_sha256": "c3dee20135e9c2fb8e017db55944b1262cd86c5f48caf2770e863db09319f42f",
+  "extra_launch_arguments": []
+}

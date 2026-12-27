@@ -1,4 +1,5 @@
 #include "main.h"
+void EXTI4_IRQHandler(void) { HAL_GPIO_EXTI_IRQHandler(GPIO_PIN_4); }
 void NMI_Handler(void) { Error_Handler(); }
 void HardFault_Handler(void) { Error_Handler(); }
 void MemManage_Handler(void) { Error_Handler(); }

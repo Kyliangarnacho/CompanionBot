@@ -1,0 +1,27 @@
+[
+  {
+    "name": "final_report.md",
+    "desktop_exists": true,
+    "matches_prior_snapshot": true
+  },
+  {
+    "name": "learning_log.md",
+    "desktop_exists": true,
+    "matches_prior_snapshot": true
+  },
+  {
+    "name": "BOM.csv",
+    "desktop_exists": true,
+    "matches_prior_snapshot": true
+  },
+  {
+    "name": "hardware_parameters.json",
+    "desktop_exists": true,
+    "matches_prior_snapshot": true
+  },
+  {
+    "name": "qualification.json",
+    "desktop_exists": true,
+    "matches_prior_snapshot": true
+  }
+]

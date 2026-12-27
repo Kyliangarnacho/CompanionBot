@@ -1,0 +1,10 @@
+{
+  "registration_before_rerun": true,
+  "basis": "campaign_r1_run nominal 10/10 no fall but 0/10 original settling; all traces preserved. Speed sign in board voltage model causes 2*R*I0=0.8727V command jump across zero. Test one causal finite correction.",
+  "change": "Only cb_voltage_model parameter no_load_current=.2->0 in command path. Physical Coulomb friction remains Kt*.2 and all physical plant parameters/ranges/scenarios/Q/R/K unchanged.",
+  "synthesis_count": 1,
+  "parameter_correction_count": 1,
+  "source_control": "campaign_r1_run/hardware_control_r1.json",
+  "stop_condition": "If fixed full matrix still fails, no further parameter or gain changes; HOLD current controller/actuation design.",
+  "not_a_claim": "No-load current was not measured to be zero; this disables the uncalibrated feedforward, never modifies the physical motor data."
+}

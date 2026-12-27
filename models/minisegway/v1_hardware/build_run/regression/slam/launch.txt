@@ -1,0 +1,49 @@
+[INFO] [launch]: All log files can be found below /home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/regression/slam/ros_logs/2026-11-02-23-30-31-448223-Mbappe7-18345
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [async_slam_toolbox_node-1]: process started with pid [18388]
+[INFO] [robot_state_publisher-2]: process started with pid [18389]
+[INFO] [spatial_state-3]: process started with pid [18390]
+[INFO] [tf_authority-4]: process started with pid [18391]
+[INFO] [spatial_sim-5]: process started with pid [18392]
+[robot_state_publisher-2] [WARN] [1793687431.925810935] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-2] [INFO] [1793687431.925935114] [companionbot.robot_state_publisher]: Robot initialized
+[async_slam_toolbox_node-1] [INFO] [1793687431.942834618] [slam_toolbox]: Node using stack size 40000000
+[async_slam_toolbox_node-1] [INFO] [1793687432.278265037] [slam_toolbox]: Configuring
+[async_slam_toolbox_node-1] [INFO] [1793687432.297314947] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-1] [INFO] [1793687432.297594487] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[async_slam_toolbox_node-1] [INFO] [1793687432.314973446] [slam_toolbox]: Activating
+[async_slam_toolbox_node-1] Info: clipped range threshold to be within minimum and maximum range!
+[async_slam_toolbox_node-1] Registering sensor: [Custom Described Lidar]
+[async_slam_toolbox_node-1] WARNING: Logging before InitGoogleLogging() is written to STDERR
+[async_slam_toolbox_node-1] W20261102 23:31:06.224553 18463 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 8.  Bounding to maximum number available.
+[async_slam_toolbox_node-1] [INFO] [1793687472.107107196] [slam_toolbox]: Message Filter dropping message: frame 'lidar_link' at time 40.100 for reason 'discarding message because the queue is full'
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[robot_state_publisher-2] [INFO] [1793687521.806981747] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 18389]
+[INFO] [tf_authority-4]: process has finished cleanly [pid 18391]
+[INFO] [spatial_state-3]: process has finished cleanly [pid 18390]
+[INFO] [async_slam_toolbox_node-1]: process has finished cleanly [pid 18388]
+[INFO] [spatial_sim-5]: process has finished cleanly [pid 18392]
+[tf_authority-4] [INFO] [1793687521.807028880] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[spatial_state-3] [INFO] [1793687521.807066980] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[async_slam_toolbox_node-1] [INFO] [1793687521.807452249] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[spatial_state-3] [INFO] [1793687521.808177999] [companionbot.spatial_state]: spatial_reader_summary {"accepted":4100,"callbacks":4100,"max_accepted_gap_ns":20000000,"rejected":0,"state":"CLOSED"}
+[async_slam_toolbox_node-1] Save To File /home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/regression/slam/maps/indoor.posegraph 
+[async_slam_toolbox_node-1] Mapper <- Module
+[async_slam_toolbox_node-1] Mapper <- m_pSequentialScanMatcher
+[async_slam_toolbox_node-1] Mapper <- m_pGraph
+[async_slam_toolbox_node-1] MapperGraph <- Graph; Graph <- m_Edges; Graph <- m_Vertices
+[async_slam_toolbox_node-1] MapperGraph <- m_pMapper; MapperGraph <- m_pLoopScanMatcher; MapperGraph <- m_pTraversal
+[async_slam_toolbox_node-1] Mapper <- m_pMapperSensorManager
+[async_slam_toolbox_node-1] MapperSensorManager <- m_ScanManagers; MapperSensorManager <- m_Scans
+[async_slam_toolbox_node-1] Mapper <- m_Listeners
+[async_slam_toolbox_node-1] **Finished serializing Mapper**
+[async_slam_toolbox_node-1] Save To File
+[async_slam_toolbox_node-1] **Serializing Dataset**
+[async_slam_toolbox_node-1] Dataset <- m_SensorNameLookup
+[async_slam_toolbox_node-1] Dataset <- m_Data
+[async_slam_toolbox_node-1] Dataset <- m_Lasers
+[async_slam_toolbox_node-1] Dataset <- m_pDatasetInfo
+[async_slam_toolbox_node-1] **Finished serializing Dataset**
+[async_slam_toolbox_node-1] Unregistering sensor: Custom Described Lidar

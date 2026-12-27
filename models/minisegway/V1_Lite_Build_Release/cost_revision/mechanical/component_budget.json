@@ -1,0 +1,450 @@
+{
+  "configuration_id": "v1-lite-a-jga25-drv8833-2s-20261107",
+  "geometry": {
+    "wheel_radius_m": 0.0325,
+    "wheel_width_m": 0.026,
+    "track_width_m": 0.18,
+    "wheel_hub": "WHEELTEC65x26mm rubber wheel with matching4mm clamping hex hub; engage>=8mm; wheel force line<=20mm from motor gearbox face",
+    "lower_plate_size_m": [
+      0.17,
+      0.12,
+      0.004
+    ],
+    "upper_plate_size_m": [
+      0.17,
+      0.12,
+      0.004
+    ],
+    "lower_plate_bottom_z_m": -0.022,
+    "upper_plate_bottom_z_m": 0.092,
+    "standoff_clear_length_m": 0.11,
+    "motor_output_face_y_m": [
+      -0.07,
+      0.07
+    ],
+    "motor_mount": "25mm metal L bracket with2xM3/17mm face; matching supplied foot slots preferred. Simple PETG counterpart included as manufacturable fallback, not a new shaft mechanism.",
+    "imu_position_m": [
+      -0.025,
+      -0.024,
+      -0.01
+    ],
+    "mass_cap_kg": 1.0,
+    "payload_allowed_kg": 0,
+    "stock_plate_source": "https://www.qianshuixing.com/ (search170*120*4MM acrylic chassis); rectangular stock plus4 corner holes and supplied bracket foot slots, noCNC shaft/pillow block/coupling train",
+    "revision_note": "Before any Lite synthesis/run: replaced unverified65x15mm request with sourced65x26mm commodity wheel; track180mm gives5mm nominal tire/bracket clearance and20mm force lever. Original176/160 proposals were not experimental plants."
+  },
+  "components": [
+    {
+      "name": "bottom_plate",
+      "mass_kg": 0.096288,
+      "center_xyz_m": [
+        0,
+        0,
+        -0.02
+      ],
+      "envelope_xyz_m": [
+        0.17,
+        0.12,
+        0.004
+      ],
+      "rotating": false,
+      "basis": "170x120x4mm acrylic stock at1180kg/m3; holes ignored conservatively",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "top_plate",
+      "mass_kg": 0.074718,
+      "center_xyz_m": [
+        0,
+        0,
+        0.094
+      ],
+      "envelope_xyz_m": [
+        0.17,
+        0.12,
+        0.004
+      ],
+      "rotating": false,
+      "basis": "Same acrylic stock less70x30 and65x38mm access windows; holes ignored",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "motor_-1",
+      "mass_kg": 0.099,
+      "center_xyz_m": [
+        0,
+        -0.044,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.025,
+        0.052,
+        0.025
+      ],
+      "rotating": false,
+      "basis": "JGA25-371 manufacturer99g typical; envelope allowance includes encoder",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "wheel_-1",
+      "mass_kg": 0.032,
+      "center_xyz_m": [
+        0,
+        -0.09,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.065,
+        0.026,
+        0.065
+      ],
+      "rotating": true,
+      "basis": "65x26mm hex wheel seller category32g; actual selected WHEELTEC part must be weighed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "hub_-1",
+      "mass_kg": 0.025,
+      "center_xyz_m": [
+        0,
+        -0.087,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.014,
+        0.03,
+        0.014
+      ],
+      "rotating": true,
+      "basis": "Conservative metal12mmhex/30mm hub allowance; not a supplier weight guarantee",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "motor_bracket_-1",
+      "mass_kg": 0.015,
+      "center_xyz_m": [
+        0,
+        -0.061,
+        -0.007
+      ],
+      "envelope_xyz_m": [
+        0.032,
+        0.022,
+        0.034
+      ],
+      "rotating": false,
+      "basis": "2mm steel25mm L-bracket allowance;17mm motor pitch",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "motor_1",
+      "mass_kg": 0.099,
+      "center_xyz_m": [
+        0,
+        0.044,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.025,
+        0.052,
+        0.025
+      ],
+      "rotating": false,
+      "basis": "JGA25-371 manufacturer99g typical; envelope allowance includes encoder",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "wheel_1",
+      "mass_kg": 0.032,
+      "center_xyz_m": [
+        0,
+        0.09,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.065,
+        0.026,
+        0.065
+      ],
+      "rotating": true,
+      "basis": "65x26mm hex wheel seller category32g; actual selected WHEELTEC part must be weighed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "hub_1",
+      "mass_kg": 0.025,
+      "center_xyz_m": [
+        0,
+        0.087,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.014,
+        0.03,
+        0.014
+      ],
+      "rotating": true,
+      "basis": "Conservative metal12mmhex/30mm hub allowance; not a supplier weight guarantee",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "motor_bracket_1",
+      "mass_kg": 0.015,
+      "center_xyz_m": [
+        0,
+        0.061,
+        -0.007
+      ],
+      "envelope_xyz_m": [
+        0.032,
+        0.022,
+        0.034
+      ],
+      "rotating": false,
+      "basis": "2mm steel25mm L-bracket allowance;17mm motor pitch",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "pi5",
+      "mass_kg": 0.046,
+      "center_xyz_m": [
+        -0.042,
+        0,
+        0.109
+      ],
+      "envelope_xyz_m": [
+        0.085,
+        0.056,
+        0.02
+      ],
+      "rotating": false,
+      "basis": "Pi5 bareboard nominal46g budget; no case",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "active_cooler",
+      "mass_kg": 0.027,
+      "center_xyz_m": [
+        -0.042,
+        0,
+        0.124
+      ],
+      "envelope_xyz_m": [
+        0.065,
+        0.045,
+        0.018
+      ],
+      "rotating": false,
+      "basis": "SC1148 nominal27g; airflow kept open",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "nucleo_g474re",
+      "mass_kg": 0.05,
+      "center_xyz_m": [
+        0.043,
+        0,
+        0.109
+      ],
+      "envelope_xyz_m": [
+        0.083,
+        0.07,
+        0.02
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "battery_2s",
+      "mass_kg": 0.1,
+      "center_xyz_m": [
+        0.048,
+        0,
+        -0.008
+      ],
+      "envelope_xyz_m": [
+        0.066,
+        0.04,
+        0.02
+      ],
+      "rotating": false,
+      "basis": "2S1P18650 protected pack nominal100g; supplier must fit66x40x20mm/actual totalmass<=1kg",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "dcdc_5v",
+      "mass_kg": 0.02,
+      "center_xyz_m": [
+        -0.055,
+        0,
+        -0.009
+      ],
+      "envelope_xyz_m": [
+        0.032,
+        0.026,
+        0.018
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "drv8833",
+      "mass_kg": 0.003,
+      "center_xyz_m": [
+        -0.055,
+        0.03,
+        -0.012
+      ],
+      "envelope_xyz_m": [
+        0.0181,
+        0.0155,
+        0.01
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "imu_gy521",
+      "mass_kg": 0.003,
+      "center_xyz_m": [
+        -0.025,
+        -0.024,
+        -0.01
+      ],
+      "envelope_xyz_m": [
+        0.02,
+        0.016,
+        0.005
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "four_columns",
+      "mass_kg": 0.0233,
+      "center_xyz_m": [
+        0,
+        0,
+        0.037
+      ],
+      "envelope_xyz_m": [
+        0.158,
+        0.108,
+        0.11
+      ],
+      "rotating": false,
+      "basis": "Four3mm aluminum hex110mm pillars geometric allowance",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "fasteners_clips",
+      "mass_kg": 0.025,
+      "center_xyz_m": [
+        0,
+        0,
+        0.05
+      ],
+      "envelope_xyz_m": [
+        0.16,
+        0.11,
+        0.12
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "harness_connectors",
+      "mass_kg": 0.035,
+      "center_xyz_m": [
+        0,
+        0,
+        0.035
+      ],
+      "envelope_xyz_m": [
+        0.15,
+        0.1,
+        0.1
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "switch_fuses_cap",
+      "mass_kg": 0.02,
+      "center_xyz_m": [
+        -0.055,
+        -0.042,
+        -0.005
+      ],
+      "envelope_xyz_m": [
+        0.04,
+        0.025,
+        0.025
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "microSD",
+      "mass_kg": 0.003,
+      "center_xyz_m": [
+        -0.078,
+        0,
+        0.109
+      ],
+      "envelope_xyz_m": [
+        0.015,
+        0.011,
+        0.002
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "battery_straps_tip_guards",
+      "mass_kg": 0.015,
+      "center_xyz_m": [
+        0,
+        0,
+        0.02
+      ],
+      "envelope_xyz_m": [
+        0.16,
+        0.11,
+        0.1
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "imu_rigid_standoffs",
+      "mass_kg": 0.005,
+      "center_xyz_m": [
+        -0.025,
+        -0.024,
+        -0.014
+      ],
+      "envelope_xyz_m": [
+        0.025,
+        0.02,
+        0.008
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    }
+  ],
+  "total_mass_kg": 0.888306,
+  "all_actual_masses_unknown": true,
+  "scope": "Final nominal budget for one Lite feasibility check; not a measured robot; no payload",
+  "mass_cap_kg": 1.0
+}

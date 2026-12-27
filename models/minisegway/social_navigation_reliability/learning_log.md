@@ -1,0 +1,14 @@
+# Social Navigation Reliability — learning log
+
+1. 有效观测 Hz 必须按完整 source epoch/sequence 与位置门禁计算。上一轮225份检测结果、220份可用数组最终仅42帧有位置；主损耗是深度ROI质量拒绝，不能把模型稳定段约几十毫秒的推理时间称为全部原因。
+2. `ambiguous_depth_boundary` 是门禁结果，不是已证明的遮挡类别。相对 median 的固定深度支持比例会同时响应身体曲面、相机俯仰造成的深度坡度和背景混入。缩小ROI提高通过数不能证明正确关联，更不能恢复人体中心；未有独立质量/持续覆盖证据就不纳入正式几何。
+3. 200ms从采集起算。检测到达后再等10ms轮询会直接消耗TTL；事件到达即尝试原非阻塞处理可以消除这段等待，但不能修复ROI拒绝、冷启动或不可观测场景。
+4. 插桩也是负载。把原始帧压缩放到render worker会拖慢后续采集，不能将这样的诊断run和无此负载的旧run直接比较。退出后导出减少关键路径干扰，但最多64组额外immutable像素引用仍消耗可量化RSS。
+5. publish结束与callback到达不是严格因果测量边界。callback可以先于发送端完成日志；负差不等于时钟逆转。需记录各topic的发布边界，缺少旧事件就保留unknown，不能用aggregate覆盖数推定每个frame的丢失原因。
+6. update时的TTL与planner读取缓存grid时的TTL不同。global2Hz清图和cached `current_`不足以保证读取时人物仍≤200ms；提高BT重规划频率本身也不能解决该时效断点。
+7. 成熟Smac可以响应亚致命软代价，但RPP对pose cost的Inflation反解没有社会来源标签。软件路径变化、目标四元数exact与mock FollowPath连续性都不能替代实际Action、终点转向、租约和物理轨迹证据。
+8. MCU进入SAFE_HOLD与实体停稳不是同一个事件。原约0.205m/s真实物理trace中，最大平面位移约0.203m，持续低于0.03m/s最慢需3.492s；首次短暂低速或理论恒减速度公式会漏掉余振。
+9. DDS graph匹配不证明应用reader已就绪。用当前reader PID的真实clock diagnostics证明时钟到达后再单发state，修复的是fixture就绪假设；这不允许追溯编造旧失败的包级原因，也不应改生产QoS或门限。
+10. 资源样本必须先证明完整运行。错误ROS参数造成的启动失败只能算无效性能样本；预注册批次、全部负结果和原10点预算一起保留，不能用启动CPU或某个有利pair改绿旧FAIL。
+11. 诊断结果应在产生时持久化。rclpy UUID元素可能是numpy.uint8，`list()`不转换JSON标量；实际非空UUID要逐元素转int。最终summary失败不能靠Costmap截图恢复已经丢失的Action结果。
+12. 缺少社会观测时不能凭清图、fresh_empty或另一个人仍有效续旧任务。需要社会能力的失效deadline必须由已有唯一MotionAuthority和原权限链执行；资格不足时保留false并停止运动分支，比增加无法验收的新状态机更可审计。

@@ -17,6 +17,9 @@ struct SpatialSample {
   std::array<double, 2> wheel_angles_rad{}, wheel_velocities_rad_s{};
   double imu_sample_time_s{}, imu_available_time_s{}, imu_age_s{};
   bool imu_valid{true}, imu_stale{false}, encoder_valid{true};
+  // ROS reader preserves the original Header integer. Legacy ROS-free replay
+  // inputs contain seconds only. Never reconstruct this field after conversion.
+  std::optional<std::int64_t> header_ns;
   void validate() const;
 };
 
@@ -36,12 +39,14 @@ class PlanarOdometry {
   PlanarEstimate update(const SpatialSample & sample);
   const std::string & fault() const noexcept {return fault_;}
   const OdometryConfig & config() const noexcept {return config_;}
+  std::int64_t max_gap_ns() const noexcept {return max_gap_ns_;}
   const std::optional<SpatialSample> & previous() const noexcept {return previous_;}
  private:
   OdometryConfig config_;
   std::optional<SpatialSample> previous_;
   PlanarEstimate estimate_;
   std::string fault_;
+  std::int64_t max_gap_ns_{};
 };
 
 struct Geometry {
@@ -75,7 +80,7 @@ class SourceGate {
  public:
   explicit SourceGate(SourceConfig config);
   void validate(const SourceMetadata & meta, const SpatialSample & sample,
-                double ros_now_s) const;
+                double ros_now_s, std::optional<std::int64_t> ros_now_ns = std::nullopt) const;
   // Commit only after the sample and odometry have both been accepted.
   void commit(const SourceMetadata & meta, const SpatialSample & sample);
   bool simulated() const noexcept {return config_.expected_clock_domain == "mujoco_sim";}

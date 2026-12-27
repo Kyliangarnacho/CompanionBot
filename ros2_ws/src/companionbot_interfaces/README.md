@@ -12,3 +12,5 @@
 CMake 生成 companionbot_interfaces.msg/srv；标准 Python install-dir 安装不同 namespace 的 companionbot_contracts，避免与 rosidl targets 冲突。packets/paths 是 ROS-free；stamps/ros_diagnostics 仅供 ROS adapter 使用。UserInput response 返回 input_id，旧生成代码客户端须重建。SourceStamp version 2 与 binary version 1 各有含义。接口及实际消费者见 [运行架构](../../../docs/RUNTIME_ARCHITECTURE.md)。
 
 `BalanceState.msg` 是被动空间估计合同，Header 为映射后的 estimate horizon，meta 保留原 clock/epoch；几何 hash、IMU sample/available/age 与 validity 必须显式。`spatial_geometry.py` 校验 MJCF 派生几何和仿真 LiDAR 参数。仿真由 spatial_sim 生产。设备输入由 mcu_bridge 对 SENSOR 129 执行时钟和有效性检查，需显式启用空间发布和有效标定。实体未验证，见 [空间合同](../../../docs/SPATIAL_STATE.md)。
+
+RGB-D Foundation 添加独立v1感知合同：`RgbdFrameMetadata` 为标准Image/CameraInfo的采集关联sidecar，`PersonDetectionArray` 复制原RGB SourceStamp v2，`PersonObservationArray` 提供表面位置、odom速度validity/协方差与失效reason。模拟source→原YOLO/ByteTrack→C++几何→C++recorder/markers实际消费；不改变ReferenceBlock、MCU wire或motion权限。详见 [RGBD_PERCEPTION](../../../docs/RGBD_PERCEPTION.md)。

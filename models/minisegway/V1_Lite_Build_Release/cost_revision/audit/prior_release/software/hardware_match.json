@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "configuration_id": "v1-lite-fit0186-dri0041-unresolved",
+  "software_hardware_match_accepted": false,
+  "hardware_verified": false,
+  "evidence_files": [],
+  "candidate_motor": "DFRobot FIT0186 12V 43.8:1 encoder gearmotor",
+  "candidate_driver": "DFRobot DRI0041 dual 7A IN1/IN2/ENA H bridge",
+  "reference_firmware_is_lite_firmware": false,
+  "reference_firmware_motor": "Pololu 4753 50:1 3200 counts/output-rev",
+  "reference_firmware_driver": "modified Pololu4035 DRV8874 PH/EN IPROPI nFAULT",
+  "blockers": [
+    "DFRobot FIT0186 motor/encoder counts and R/Kt/Ke are not the reference coefficients; reduction alone is not enough",
+    "DRI0041 IN1/IN2/ENA and optical input-current requirements do not match DRV8874 PH/EN/nSLEEP; no CS/nFAULT pins may be invented",
+    "Existing board_io 11.8..15.2V bus window assumes previous battery and cannot approve a new battery",
+    "Lite mechanical budget is provided, but exact purchased wheel/hub/shaft/bracket SKUs, measured geometry and physical polarity/calibration remain unresolved",
+    "Verified-price subset already consumes most budget; battery/mechanics and required protection have no complete price/stock quote. A complete <=2000 CNY basket is unconfirmed, not a universal impossibility claim.",
+    "DRI0041 minimum5us PWM is documented at https://wiki.dfrobot.com/dri0041/ ; https://wiki.dfrobot.com/dri0041/docs/18957 recommends >0.1s braking before reversal. Existing20kHz has10% minimum guaranteed pulse; 5% maintenance and unqualified500Hz reversals cannot be approved by pin remapping. No adaptation enabled."
+  ],
+  "configuration_id_scope": "Historical rejected FIT0186/DRI0041 comparison candidate; not an accepted purchase or firmware configuration",
+  "candidate_driver_rejected": true,
+  "selected_driver": null,
+  "mechanical_budget_file": "models/minisegway/V1_Lite_Build_Release/mechanical/candidate_parameters.json"
+}

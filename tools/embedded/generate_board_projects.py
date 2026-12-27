@@ -6,15 +6,16 @@ checks; this script never claims to have run either application.
 """
 from pathlib import Path
 import argparse
+import hashlib
 import os
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[2]
 UPSTREAM = ROOT / ".venv/embedded/upstream/STM32CubeG4"
 BOARD = ROOT / "firmware/boards/nucleo_g474re"
-HAL_MODULES = "hal hal_cortex hal_dma hal_dma_ex hal_exti hal_flash hal_flash_ex hal_flash_ramfunc hal_gpio hal_iwdg hal_pwr hal_pwr_ex hal_rcc hal_rcc_ex hal_tim hal_tim_ex hal_uart hal_uart_ex".split()
+HAL_MODULES = "hal hal_adc hal_adc_ex hal_spi hal_i2c hal_i2c_ex hal_cortex hal_dma hal_dma_ex hal_exti hal_flash hal_flash_ex hal_flash_ramfunc hal_gpio hal_iwdg hal_pwr hal_pwr_ex hal_rcc hal_rcc_ex hal_tim hal_tim_ex hal_uart hal_uart_ex".split()
 
-def ioc():
+def ioc(lite=False):
     source = UPSTREAM / "Projects/NUCLEO-G474RE/Examples/UART/UART_ReceptionToIdle_CircularDMA/UART_ReceptionToIdle_CircularDMA.ioc"
     data = {}
     for line in source.read_text().splitlines():
@@ -64,6 +65,49 @@ def ioc():
     data["RCC.IPParameters"] = ",".join(sorted(rcc))
     for name, priority in (("DMA1_Channel1_IRQn", 2), ("DMA1_Channel2_IRQn", 2), ("USART2_IRQn", 2), ("TIM6_DAC_IRQn", 1), ("SysTick_IRQn", 15)):
         data["NVIC."+name] = f"true\\:{priority}\\:0\\:false\\:false\\:true\\:true\\:true\\:true"
+    # Reviewable V1 pin/peripheral assignment; checked-in HAL implements it.
+    # CubeMX regeneration remains a user review step, not a validated GUI run.
+    ips = ["ADC1", "DMA", "GPIO", "IWDG", "NVIC", "RCC", "SPI2", "SYS", "TIM1", "TIM2", "TIM3", "TIM6", "USART2"]
+    if lite: ips.append("I2C1")
+    for key in list(data):
+        if key.startswith("Mcu.IP") or key.startswith("Mcu.Pin"):
+            del data[key]
+    for i, ip in enumerate(ips): data[f"Mcu.IP{i}"] = ip
+    data["Mcu.IPNb"] = str(len(ips))
+    pins = {"PA0":"TIM2_CH1", "PA1":"TIM2_CH2", "PA2":"USART2_TX", "PA3":"USART2_RX",
+        "PA5":"GPIO_Output", "PA6":"TIM3_CH1", "PA7":"TIM3_CH2", "PA8":"TIM1_CH1", "PA9":"TIM1_CH2",
+        "PA13":"SYS_JTMS-SWDIO", "PA14":"SYS_JTCK-SWCLK", "PB0":"GPIO_Output", "PB1":"GPIO_Output",
+        "PB10":"GPIO_Output", "PB11":"GPIO_Output", "PB12":"GPIO_Output", "PB13":"SPI2_SCK",
+        "PB14":"SPI2_MISO", "PB15":"SPI2_MOSI", "PC0":"ADC1_IN6", "PC1":"ADC1_IN7", "PC2":"ADC1_IN8",
+        "PC4":"GPXTI4", "PC6":"GPIO_Input", "PC7":"GPIO_Input", "PC8":"GPIO_Input", "PC9":"GPIO_Input", "PC13":"GPIO_Input",
+        "VP_SYS_VS_Systick":"SYS_VS_Systick", "VP_SYS_VS_DBSignals":"SYS_VS_DBSignals",
+        "VP_TIM6_VS_ClockSourceINT":"TIM6_VS_ClockSourceINT", "VP_IWDG_VS_IWDG":"IWDG_VS_IWDG"}
+    if lite:
+        pins.update({"PA10":"TIM1_CH3","PA11":"TIM1_CH4","PB8":"I2C1_SCL","PB9":"I2C1_SDA",
+            "PB0":"GPIO_Input","PB1":"GPIO_Input"})
+    for i,(pin,signal) in enumerate(pins.items()):
+        data[f"Mcu.Pin{i}"]=pin; data[f"{pin}.Signal"]=signal
+    data["Mcu.PinsNb"]=str(len(pins))
+    for pin in ("PA0","PA1","PA6","PA7"): data[pin+".Mode"]="Encoder_Interface"
+    for timer in ("TIM2","TIM3"):
+        data.update({timer+".EncoderMode":"TIM_ENCODERMODE_TI12",timer+".Period":"65535",timer+".Prescaler":"0",
+            timer+".IC1Filter":"6",timer+".IC2Filter":"6",timer+".IPParameters":"Prescaler,Period,EncoderMode,IC1Filter,IC2Filter"})
+    data.update({"TIM1.Prescaler":"0","TIM1.Period":"8499","TIM1.IPParameters":"Prescaler,Period",
+        "PA8.Mode":"PWM Generation1 CH1", "PA9.Mode":"PWM Generation2 CH2",
+        "SPI2.Mode":"SPI_MODE_MASTER","SPI2.BaudRatePrescaler":"SPI_BAUDRATEPRESCALER_32",
+        "SPI2.CLKPolarity":"SPI_POLARITY_HIGH","SPI2.CLKPhase":"SPI_PHASE_2EDGE",
+        "SPI2.IPParameters":"Mode,BaudRatePrescaler,CLKPolarity,CLKPhase",
+        "ADC1.ClockPrescaler":"ADC_CLOCK_SYNC_PCLK_DIV4","ADC1.Resolution":"ADC_RESOLUTION_12B",
+        "ADC1.IPParameters":"ClockPrescaler,Resolution", "PC4.GPIO_ModeDefaultEXTI":"GPIO_MODE_IT_RISING",
+        "NVIC.EXTI4_IRQn":"true\\:1\\:0\\:false\\:false\\:true\\:true\\:true\\:true"})
+    if lite:
+        data.update({"PA10.Mode":"PWM Generation3 CH3","PA11.Mode":"PWM Generation4 CH4",
+            "PB0.GPIO_PuPd":"GPIO_PULLDOWN","PB0.GPIOParameters":"GPIO_PuPd",
+            "PB1.GPIO_PuPd":"GPIO_PULLDOWN","PB1.GPIOParameters":"GPIO_PuPd",
+            "PB8.Mode":"I2C","PB9.Mode":"I2C","I2C1.Timing":"0x8090141B","I2C1.IPParameters":"Timing",
+            "RCC.I2C1Freq_Value":"170000000",
+            "ProjectManager.ProjectName":"companionbot_g474_lite",
+            "ProjectManager.ProjectFileName":"companionbot_g474_lite.ioc"})
     return "#MicroXplorer Configuration settings - do not modify\n" + "\n".join(f"{k}={v}" for k,v in sorted(data.items())) + "\n"
 
 def keil():
@@ -77,13 +121,14 @@ def keil():
     common = prefix + "TargetOption/TargetCommonOption/"
     set_value(prefix+"TargetName", "CompanionBot_G474RE")
     set_value(common+"Cpu", 'IROM(0x08000000,0x80000) IRAM(0x20000000,0x18000) IRAM2(0x10000000,0x8000) CLOCK(170000000) FPU2 CPUTYPE("Cortex-M4")')
-    output_dir=os.path.relpath(ROOT/"models/minisegway/cross_language_embedded/results/mdk_output",BOARD/"MDK-ARM").replace("/","\\")+"\\"
+    output_dir=os.path.relpath(ROOT/"models/minisegway/v1_hardware/results/firmware/mdk_output",BOARD/"MDK-ARM").replace("/","\\")+"\\"
     set_value(common+"OutputDirectory",output_dir)
     set_value(common+"ListingPath",output_dir)
     set_value(common+"OutputName", "companionbot_g474")
     set_value(common+"CreateHexFile", "1")
     ads = prefix+"TargetOption/TargetArmAds/"
-    set_value(ads+"Cads/VariousControls/Define", "STM32G474xx,USE_HAL_DRIVER")
+    sha=hashlib.sha256((BOARD/"hardware_calibration.h").read_bytes()).hexdigest()
+    set_value(ads+"Cads/VariousControls/Define", 'STM32G474xx,USE_HAL_DRIVER,CB_HARDWARE_CALIBRATION_HEADER="hardware_calibration.h",CB_FW_CONFIG_SHA="'+sha+'"')
     set_value(ads+"Cads/VariousControls/MiscControls", "-std=c99 -ffp-contract=off")
     set_value(ads+"LDads/umfTarg", "0")
     set_value(ads+"LDads/useFile", "1")
@@ -91,12 +136,13 @@ def keil():
     base = BOARD / "MDK-ARM"
     rel = lambda p: os.path.relpath(p,base).replace("/", "\\")
     includes = [BOARD/"Core/Inc", BOARD, ROOT/"firmware/app", ROOT/"firmware/generated",
-                ROOT/"ros2_ws/src/companionbot_control/native/include", UPSTREAM/"Drivers/STM32G4xx_HAL_Driver/Inc",
+                ROOT/"ros2_ws/src/companionbot_control/native/include", ROOT/".venv/embedded/upstream/lsm6dsox-pid", UPSTREAM/"Drivers/STM32G4xx_HAL_Driver/Inc",
                 UPSTREAM/"Drivers/CMSIS/Include", UPSTREAM/"Drivers/CMSIS/Device/ST/STM32G4xx/Include"]
     set_value(ads+"Cads/VariousControls/IncludePath", ";".join(map(rel,includes)))
     groups = root.find(prefix+"Groups"); groups.clear()
     files = {
-        "CompanionBot app and board": list((BOARD/"Core/Src").glob("*.c")) + [BOARD/"board_io.c", ROOT/"firmware/app/app.c"],
+        "CompanionBot app and board": list((BOARD/"Core/Src").glob("*.c")) + [BOARD/"board_io.c", BOARD/"board_math.c", ROOT/"firmware/app/app.c", ROOT/"firmware/app/identity.c", ROOT/"firmware/app/local_operator.c"],
+        "ST IMU external": [ROOT/".venv/embedded/upstream/lsm6dsox-pid/lsm6dsox_reg.c"],
         "Shared C control core": list((ROOT/"ros2_ws/src/companionbot_control/native/src").glob("*.c")),
         "ST HAL external": [UPSTREAM/"Drivers/STM32G4xx_HAL_Driver/Src"/f"stm32g4xx_{module}.c" for module in HAL_MODULES],
         "ST CMSIS external": [UPSTREAM/"Drivers/CMSIS/Device/ST/STM32G4xx/Source/Templates/system_stm32g4xx.c",
@@ -128,7 +174,7 @@ def main():
         if not target.is_file() or target.read_text()!=startup: raise SystemExit("Generated Keil startup differs")
     else:
         target.parent.mkdir(parents=True,exist_ok=True);target.write_text(startup)
-    outputs = {BOARD/"companionbot_g474.ioc": ioc(), BOARD/"MDK-ARM/companionbot_g474.uvprojx":keil(),
+    outputs = {BOARD/"companionbot_g474.ioc": ioc(), BOARD/"companionbot_g474_lite.ioc":ioc(True), BOARD/"MDK-ARM/companionbot_g474.uvprojx":keil(),
         BOARD/"MDK-ARM/companionbot_g474.sct":
         "; CompanionBot: 512 KiB Flash, 96 KiB DMA-accessible SRAM; ST startup is external.\n"
         "LR_IROM1 0x08000000 0x00080000 {\n  ER_IROM1 0x08000000 0x00080000 {\n"

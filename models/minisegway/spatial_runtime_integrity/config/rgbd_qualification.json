@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "scope": "Offline sensor qualification only; no runtime input or motion authorization",
+  "seed": 20261027,
+  "hypotheses": [
+    "A fixed-depth support gate can reject a clean visible curved human surface.",
+    "The previously fixed narrow ROI can improve surface support but may still admit background or another person.",
+    "Per-person valid observation freshness and actual costmap adoption, rather than array Hz, determine timeliness."
+  ],
+  "candidates": {
+    "production": [0.30, 0.70, 0.20, 0.65],
+    "previous_narrow": [0.35, 0.65, 0.20, 0.45]
+  },
+  "candidate_origin": "social_navigation_reliability/config/roi_ablation.json; frozen before this project",
+  "unchanged_depth_gates": {
+    "minimum_samples": 12,
+    "minimum_valid_fraction": 0.65,
+    "minimum_median_support_fraction": 0.8,
+    "maximum_mad_m": 0.1,
+    "support_half_width_m": "max(0.08,0.03*median)",
+    "minimum_depth_m": 0.2,
+    "maximum_depth_m": 8.0,
+    "overlap_fraction_min_box_area": 0.2
+  },
+  "inherited_qualification": {
+    "ray_z_rmse_max_m": 0.03,
+    "ray_z_abs_p95_max_m": 0.09,
+    "source_and_host_ttl_s": 0.2,
+    "per_visible_person_costmap_cycle_coverage_min": 0.95,
+    "no_new_false_background_or_person_acceptance_tolerance": true,
+    "covariance_calibration": "uncertified; no invented confidence or physical error bound"
+  },
+  "posthoc_label_definition": {
+    "raster_surface_match_m": 0.01,
+    "meaning": "diagnostic ray/raster agreement tolerance inherited from prior pixel audit, not a physical certification threshold",
+    "clean_sample": "Every stride-2 sampled ROI pixel has valid depth agreeing with the same closest posed actor skin within diagnostic tolerance",
+    "mixed_or_unsafe": "Background, foreground occluder, other actor, invalid depth or unmatched geometry remain explicit per-pixel labels"
+  },
+  "archive_runs": {
+    "development": "models/minisegway/social_navigation_reliability/results/audit_before",
+    "repeat_same_scene_1": "models/minisegway/social_navigation_reliability/results/audit_after_run1",
+    "repeat_same_scene_2": "models/minisegway/social_navigation_reliability/results/audit_after_run2"
+  },
+  "archive_sampling": "Every saved sensor_frame_*.npz, without outcome selection; exact epoch+sequence+source only. Skin reconstructed from original mocap animation at 16ms scene update time, required to agree vertex-for-vertex with all archived posed skins before label use. Repeats are not independent held-out scenes.",
+  "independent_scenes": {
+    "development": [
+      {"id":"dev_near_left","actors":[[1.5,-0.35,0.0,0.0],[3.2,1.0,0.0,0.0]]},
+      {"id":"dev_middle_front","actors":[[2.4,0.0,0.0,3.141592653589793],[3.0,1.1,0.0,0.0]]},
+      {"id":"dev_far_side","actors":[[4.0,0.45,0.0,1.5707963267948966],[4.2,-0.7,0.0,0.0]]},
+      {"id":"dev_overlap","actors":[[2.0,0.0,0.0,0.0],[2.8,0.1,0.0,3.141592653589793]]},
+      {"id":"dev_edge","actors":[[2.1,-1.0,0.0,0.0],[2.7,0.9,0.0,1.5707963267948966]]},
+      {"id":"dev_shelf","actors":[[5.0,-0.5,0.0,0.0],[5.0,0.6,0.0,0.0]]}
+    ],
+    "heldout": [
+      {"id":"test_near_right","actors":[[1.8,0.4,0.0,0.7853981633974483],[3.4,-1.0,0.0,-1.5707963267948966]]},
+      {"id":"test_middle_back","actors":[[2.8,0.1,0.0,-0.7853981633974483],[3.4,-1.1,0.0,3.141592653589793]]},
+      {"id":"test_far_oblique","actors":[[3.6,-0.45,0.0,2.356194490192345],[4.6,0.8,0.0,-0.7853981633974483]]},
+      {"id":"test_cross_occlusion","actors":[[2.2,-0.08,0.0,1.5707963267948966],[3.2,0.0,0.0,-1.5707963267948966]]},
+      {"id":"test_edge_right","actors":[[2.4,1.1,0.0,2.356194490192345],[3.1,-0.95,0.0,0.7853981633974483]]},
+      {"id":"test_background","actors":[[4.6,0.3,0.0,-2.356194490192345],[5.4,-0.7,0.0,0.7853981633974483]]}
+    ],
+    "animation_times_s": [0.18, 0.67],
+    "robot_pose": "Archived first source frame physical chassis pose; original camera/K/scene/plant unchanged. Poses are measurement fixtures, not navigation task scenarios. Actor-static intersections are recorded rather than hidden.",
+    "inference": "Original checkpoint, original PersonDetector+ByteTrack, 640 imgsz, confidence .25, CPU two threads; RGB-only inputs. Tracker is reset between independent scene/epoch pairs."
+  },
+  "finite_stop": [
+    "Exactly one existing ROI candidate; no parameter search or further alternative model.",
+    "If exact archived skin reconstruction fails, label only originally saved exact-source skins and record the uncovered frames.",
+    "If either development or independent held-out surface/association evidence fails, retain production geometry unchanged.",
+    "Even successful offline geometry does not pass live TF, epoch, ID, downstream TTL, planner-read or motion qualification.",
+    "No SOCIAL physical execution until all gates independently pass."
+  ],
+  "runtime_policy_changed": false,
+  "social_motion_authorized": false
+}

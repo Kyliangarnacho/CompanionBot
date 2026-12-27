@@ -1,0 +1,12 @@
+{
+  "status": "PASS_ARTIFACT_CONSISTENCY_ONLY",
+  "components": 75,
+  "nets": 71,
+  "pins": 255,
+  "xml_roundtrip_matches_json": true,
+  "schematic_component_count": 75,
+  "kicad_import_or_erc_executed": false,
+  "circuit_simulation_executed": false,
+  "physical_measurements": false,
+  "procurement_release": "HOLD"
+}

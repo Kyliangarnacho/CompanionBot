@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "firmware_identity": "CompanionBot-v1-build-run-r1;wire=2;sensor=1;maintenance=1;driver=4035-ref3318;calibration-sha256=5b48fda694457701ba1b735129562bc8634a39f2a74f39bda5c36e586fc19121",
+  "calibration_header": "calibration.h",
+  "calibration_source": "/home/kylian/projects/CompanionBot/firmware/boards/nucleo_g474re/hardware_calibration.h",
+  "calibration_sha256": "5b48fda694457701ba1b735129562bc8634a39f2a74f39bda5c36e586fc19121",
+  "HARDWARE_VERIFIED": false,
+  "qualifications": {
+    "CALIBRATION_ACCEPTED": false,
+    "LQR_QUALIFIED": false,
+    "BENCH_QUALIFIED": false
+  },
+  "files": {
+    "companionbot_g474.elf": "b90c1f38f4816f9d90e90b35d06968b73c69b62d3258820ab04d77fd076586ec",
+    "companionbot_g474.bin": "23dd62443030cc10a1bdbc898fe46a27112397883e07a15f2d29a43e7e3dc5ef",
+    "companionbot_g474.hex": "12c44911bfe2552864cfac3e6db9d0ef628b1dc596a6367ecb6408acaf841436",
+    "companionbot_g474.map": "9d067d7a3bfff98a57635ba2745f9f4a5d958477ac4f785ae7bf8330087e3df8"
+  },
+  "upstream_locks": {
+    "firmware/upstream.lock.json": "ca0a4e167741631f5aec50aa1024732f1ed52f3dd6d047c99f3535516f4c4252",
+    "firmware/imu.upstream.lock.json": "d5dfb24c4205af9449ba722fb4f6dc1867d9c454a5352dfd4bc0b4957de1b2c4"
+  },
+  "licenses": {
+    "ST_HAL_BSD3.txt": "376c82bcef0be563bf59b93d05cfdd4b6295e4660b55b31dd8a883bf1d6637f7",
+    "CMSIS_APACHE2.txt": "44fd163ed2e04fe99f519f1093c2c39b21d9cc9371071de902ff0c2c8c3c57dc",
+    "ST_TEMPLATES.txt": "06a8a2c4dd0516964772c2629b18cdfc68b5e9f472ffe10c24dcc55850188bab",
+    "ST_LSM6DSOX_BSD3.txt": "b54f36a43cf9b8f6292c8f0f3b4c267ebd59859587e0152c94305bc81dda68bc"
+  },
+  "compiler": "arm-none-eabi-gcc (15:13.2.rel1-2) 13.2.1 20231009",
+  "physical_tests_performed": false
+}

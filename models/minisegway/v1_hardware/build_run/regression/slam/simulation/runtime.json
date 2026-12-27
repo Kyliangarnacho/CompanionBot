@@ -1,0 +1,20 @@
+{
+  "state": "CLOSED",
+  "error": "",
+  "control_samples": 41000,
+  "state_published": 4100,
+  "imu_published": 4100,
+  "scan_published": 820,
+  "state_superseded": 0,
+  "scan_superseded": 0,
+  "scan_dropout_count": 0,
+  "pacing_slip_s": 0.2930354489999445,
+  "physics_dt_s": 0.001,
+  "controller_dt_s": 0.002,
+  "hardware_execution_ready": false,
+  "world": "indoor",
+  "navigation": null,
+  "navigation_ingress": null,
+  "rgbd_source": null,
+  "cleanup_errors": []
+}

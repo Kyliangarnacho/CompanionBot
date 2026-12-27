@@ -1,0 +1,138 @@
+<robot name="companionbot_v1_design_template">
+  <link name="base_link">
+    <visual name="motor_left">
+      <origin xyz="0 0.03995 0.007" />
+      <geometry>
+        <box size="0.037 0.0701 0.037" />
+      </geometry>
+    </visual>
+    <visual name="motor_right">
+      <origin xyz="0 -0.03995 0.007" />
+      <geometry>
+        <box size="0.037 0.0701 0.037" />
+      </geometry>
+    </visual>
+    <visual name="battery">
+      <origin xyz="0.035 0 0.081" />
+      <geometry>
+        <box size="0.108 0.064 0.069" />
+      </geometry>
+    </visual>
+    <visual name="dc_converter">
+      <origin xyz="-0.075 0 0.0655" />
+      <geometry>
+        <box size="0.097 0.159 0.038" />
+      </geometry>
+    </visual>
+    <visual name="base_plate">
+      <origin xyz="0 0 -0.0255" />
+      <geometry>
+        <box size="0.28 0.29 0.003" />
+      </geometry>
+    </visual>
+    <visual name="electronics_plate">
+      <origin xyz="0 0 0.13" />
+      <geometry>
+        <box size="0.28 0.19 0.003" />
+      </geometry>
+    </visual>
+    <visual name="tray_plate">
+      <origin xyz="0 0 0.23" />
+      <geometry>
+        <box size="0.28 0.19 0.003" />
+      </geometry>
+    </visual>
+    <visual name="pi5_and_cooler">
+      <origin xyz="-0.055 0 0.151" />
+      <geometry>
+        <box size="0.085 0.056 0.03" />
+      </geometry>
+    </visual>
+    <visual name="nucleo_g474re">
+      <origin xyz="0.055 0.035 0.15" />
+      <geometry>
+        <box size="0.0825 0.07 0.023" />
+      </geometry>
+    </visual>
+    <visual name="lsm6dsox_breakout">
+      <origin xyz="0 0 0.03" />
+      <geometry>
+        <box size="0.0256 0.0178 0.0046" />
+      </geometry>
+    </visual>
+    <visual name="d435_and_mount">
+      <origin xyz="0.13 0 0.175" />
+      <geometry>
+        <box size="0.025 0.09 0.025" />
+      </geometry>
+    </visual>
+    <visual name="rplidar_a1">
+      <origin xyz="0 0 0.355" />
+      <geometry>
+        <box size="0.0985 0.0985 0.06" />
+      </geometry>
+    </visual>
+    <visual name="drivers_and_shunt">
+      <origin xyz="-0.075 0.065 0.15" />
+      <geometry>
+        <box size="0.075 0.035 0.02" />
+      </geometry>
+    </visual>
+    <visual name="contactors_estop_fuses">
+      <origin xyz="0.025 -0.065 0.155" />
+      <geometry>
+        <box size="0.075 0.045 0.04" />
+      </geometry>
+    </visual>
+    <visual name="standoffs_brackets_fasteners">
+      <origin xyz="0 0 0.09" />
+      <geometry>
+        <box size="0.28 0.19 0.23" />
+      </geometry>
+    </visual>
+    <visual name="harness_and_guards">
+      <origin xyz="0 0 0.12" />
+      <geometry>
+        <box size="0.28 0.19 0.23" />
+      </geometry>
+    </visual>
+    <visual name="power_shelf">
+      <origin xyz="0 0 0.045" />
+      <geometry>
+        <box size="0.28 0.19 0.003" />
+      </geometry>
+    </visual>
+    <visual name="lidar_mast_vertical">
+      <origin xyz="-0.11 0 0.27825" />
+      <geometry>
+        <box size="0.02 0.02 0.0935" />
+      </geometry>
+    </visual>
+    <visual name="lidar_mast_arm">
+      <origin xyz="-0.055 0 0.324" />
+      <geometry>
+        <box size="0.13 0.06 0.002" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="imu_link" />
+  <joint name="imu_mount" type="fixed">
+    <parent link="base_link" />
+    <child link="imu_link" />
+    <origin xyz="0 0 0.03" />
+  </joint>
+  <link name="left_wheel_link" />
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="left_wheel_link" />
+    <origin xyz="0 0.1563 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="right_wheel_link" />
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="right_wheel_link" />
+    <origin xyz="0 -0.1563 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+</robot>

@@ -70,6 +70,12 @@ CMakeCache.txt
 /models/minisegway/spatial_slam_foundation/results/
 /models/minisegway/retail_navigation/results/
 /models/minisegway/native_runtime/results/
+# Local RGB-D frames, posed-surface GT, raw traces, resource data and build logs.
+/models/minisegway/rgbd_foundation/results/
+/models/minisegway/social_navigation/results/
+/models/minisegway/social_navigation_reliability/results/
+/models/minisegway/spatial_runtime_integrity/results/
+/models/minisegway/observable_encounter_v1/results/
 /models/minisegway/**/reference/**/*.csv
 /models/minisegway/**/reference/**/*.json
 /models/minisegway/**/reference/**/*.npz
@@ -77,3 +83,5 @@ CMakeCache.txt
 /models/minisegway/**/reference/**/*.svg
 /models/minisegway/**/reference/**/*.zip
 !/models/minisegway/**/reference/**/config/*.json
+# V1 hardware RC build, deployment and raw validation evidence.
+/models/minisegway/v1_hardware/results/

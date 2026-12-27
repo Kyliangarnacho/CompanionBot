@@ -1,0 +1,6 @@
+{
+  "passed": false,
+  "scope": "formal app + offline original FunctionModel + actual Nav2/physics; no GUI/hardware",
+  "error": "TimeoutError('formal_acceptance_deadline')",
+  "resource_profile": "resource_profile/summary.json"
+}

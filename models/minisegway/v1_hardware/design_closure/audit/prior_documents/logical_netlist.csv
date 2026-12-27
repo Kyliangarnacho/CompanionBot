@@ -1,0 +1,35 @@
+net,source_endpoint,destination_endpoint,voltage_domain,wire_and_protection,release_boundary
+BAT_PLUS,BAT1 positive,F1 15A thenS1 master,10.8..14.6V,16AWG fusewithin100mm,connectorpart/cavity drawing HOLD
+STAR_GND,BAT1 negative,motorreturn andconverterreturn individualstar,0V,16AWG dedicatedmotorreturns,no motorcurrent throughUSB/signalground
+LOGIC_IN,S1 distribution,F2 7.5A thenSD50 VIN,12V,16AWG fused,polarity/OVP/transient test HOLD
+PI_5V,SD50 VOUT,F3 5A thenPiGPIO2and4,5.10V,16AWG shorttwo5V andsufficientGND,GPIO overvoltage/protection design HOLD
+SENSOR_5V,SD50 VOUT,F4 2A sensors/encoderbuffer input5V,5V,24AWG branch,do not parallelNucleoE5V/STLINKUSB
+MOTOR_IN,S1 distribution,F5 7.5A thenK1 NO thenG2L/R VIN,12V,16AWG noMicroFit signalcrimp,relayDCinterrupt/weldtest HOLD
+L_MOTOR,G2L OUTA/OUTB,MotorL terminalpair,switched12V,PP30 16AWG,polaritycalibration required
+R_MOTOR,G2R OUTA/OUTB,MotorR terminalpair,switched12V,PP30 16AWG,polaritycalibration required
+L_SHUNT,G2L VM/GND,ShuntL3778 and2200uF35V,16V clamp,shortlocalpowerloop,neverVM input orparallelotherVM;pulse SOA HOLD
+R_SHUNT,G2R VM/GND,ShuntR3778 and2200uF35V,16V clamp,shortlocalpowerloop,neverVM input orparallelotherVM;pulse SOA HOLD
+COIL_RESET,S1 ->F6 1A ->E-stopNC1,RESET NO parallelK2NO1 thenK2coil+,12V,coil diodecathode+,K2socket terminalnumbers HOLD
+MAIN_COIL,K2NO2,K1coil+,12V,coil diodecathode+,dropout/weldcheck HOLD
+INTERLOCK,Nucleo3.3V throughE-stopNC2,PC8 plusU2inputs1B/2B,3.3V,10kGNDpulldown,NEVER12V intoNC2/MCU
+SLP_LEFT,PB10 throughU2pin1A,U2pin1Y ->G2L SLP,3.3V,PB10input10kdown;SLPoutput1kdown,poweroffagainstG2pullup HOLD
+SLP_RIGHT,PB11 throughU2pin2A,U2pin2Y ->G2R SLP,3.3V,PB11input10kdown;SLPoutput1kdown,poweroffagainstG2pullup HOLD
+U2_POWER,Nucleo3.3V/GND,U2pin8/pin4,3.3V,100nF bypass,SM8DCT package NOT SOIC14
+PWM_LEFT,PA8 TIM1CH1,G2L PWM,3.3V,24AWG shortreturn,20kHz
+PWM_RIGHT,PA9 TIM1CH2,G2R PWM,3.3V,24AWG shortreturn,20kHz
+DIR_LEFT,PB0,G2L DIR,3.3V,24AWG,pin mapping inpinout.md
+DIR_RIGHT,PB1,G2R DIR,3.3V,24AWG,pin mapping inpinout.md
+FAULT_LEFT,G2L FLT,PC6,3.3V,10k3.3Vpullup,open-drain only
+FAULT_RIGHT,G2R FLT,PC7,3.3V,10k3.3Vpullup,open-drain only
+CS_LEFT,G2L CS,PC0 ADC,0..3.3V candidate,NO capacitor atCS;diagnosticinput,drivewindow only;offset/gain calibration
+CS_RIGHT,G2R CS,PC1 ADC,0..3.3V candidate,NO capacitor atCS;diagnosticinput,drivewindow only;offset/gain calibration
+BUS_ADC,SW_VM through100k/20kdivider,PC2 ADC,0..3.3V,100nFtoGND atADC;1kseries,ratio6.0;ADC3.3V mustmeasure
+ENC_LEFT_AB,MotorL encoderA/B5V,U1Schmittin ->PA0/PA1TIM2,5Vinput3.3Voutput,24AWGtwistground;invertbothA/B,exactMicroFitcavities HOLD
+ENC_RIGHT_AB,MotorR encoderA/B5V,U1Schmittin ->PA6/PA7TIM3,5Vinput3.3Voutput,24AWGtwistground;invertbothA/B,exactMicroFitcavities HOLD
+SPI_SCK,PB13SPI2,LSM6DSOXSCK,3.3V,short<=150mmavoidmotorloop,cavitynumbering HOLD
+SPI_MISO,LSM6DSOXSDO,PB14SPI2,3.3V,shortreturn,cavitynumbering HOLD
+SPI_MOSI,PB15SPI2,LSM6DSOXSDI,3.3V,shortreturn,cavitynumbering HOLD
+SPI_CS,PB12,LSM6DSOXCS,3.3V,shortreturn,cavitynumbering HOLD
+IMU_DRDY,LSM6DSOXINT1,PC4EXTI4,3.3V,shortreturn,SBs mustmatchpinout.md
+UART_VCP,STLINKVCP,USART2PA2/PA3,3.3V boardinternal,9216008N1,no secondMCUhostUART
+PHYSICAL_ARM,NucleoB1,PC13,3.3V boardinternal,localbuttonedge,neverremoteARM

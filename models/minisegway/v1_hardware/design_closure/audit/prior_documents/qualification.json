@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "project": "CompanionBot V1 Hardware-Ready Platform",
+  "candidate": "v1-hardware-rc0",
+  "DESIGN_READY": false,
+  "SOFTWARE_READY": false,
+  "HARDWARE_VERIFIED": false,
+  "procurement_release": "HOLD",
+  "motion_release": "HOLD",
+  "engineering_goal_complete": false,
+  "design_blockers": [
+    "No manufacturer output-shaft radial-load / wheel load rating for the selected unsupported wheel mounting.",
+    "G2 current-chop accuracy at the proposed approximately3A setting is unqualified; a10k resistor estimate is not a guaranteed protective setting.",
+    "Full manufacturing hole drawings, connector cavity/crimp schedule and complete5V overvoltage/reverse-current protection are not released.",
+    "Brake-energy/clamp coordination and fail-safe SLP behavior with power loss require a closed electrical design and qualification."
+  ],
+  "software_blockers": [
+    "The existing NavigationRuntime still couples its Pi scheduler to its software MCU endpoint; full task/authority/producer to real UART transport is not implemented.",
+    "Hardware mode is explicit unarmed device diagnostics; it does not implement a production hardware Agent/Nav2 backend.",
+    "Qualified physical source-time, complete hardware geometry/extrinsics and scan-to-navigation adaptation remain unavailable.",
+    "A bounded local electrical motor bench-test mode is not implemented or verified.",
+    "Original formal Agent/Nav2 regression failed this run with zero pose callbacks and25s readiness timeout; root cause remains uncertified.",
+    "Pi5 native ARM64 dependency/driver build and deployment have not been executed."
+  ],
+  "hardware_blockers": [
+    "No real devices, flash/readback, power-on, sensor or motor measurements.",
+    "No physical current/torque, actuator polarity, emergency-stop or clock/WCET evidence.",
+    "No physical mechanical assembly, load test, thermal test or balance test."
+  ],
+  "dynamics_experiment": {
+    "case_count": 6,
+    "fallen_cases": 6,
+    "scope": "Budget-derived MJCF, sensorized C99 estimator, unchanged frozen gain and torque limit; ideal wheel torque.",
+    "hardware_stability_demonstrated": false,
+    "later_geometry_corrections_do_not_overwrite_negative_result": true,
+    "evidence": "results/dynamics_corrected_axes/summary.json",
+    "parameters_sha256": "6a2a6fd96393fda72b6285f2b78aa88e0460d017442a2ae765680fa5878e3618",
+    "original_attempt": "results/dynamics/summary.json; retained with incorrect inertia-axis mapping and old layout; not final dynamic evidence"
+  },
+  "final_software_checks": {
+    "build_packages": 9,
+    "pytest_tests_passed": 701,
+    "colcon_tests": 802,
+    "colcon_errors": 0,
+    "colcon_failures": 0,
+    "firmware_host_ctest": 33,
+    "ARM_cross_build": true,
+    "ROM_bytes": 57408,
+    "RAM_bytes_including_stack": 19784,
+    "original_Agent_Nav2_regression": "FAIL retained",
+    "final_software_unit_checks_passed": true,
+    "evidence": "results/verification_summary.json"
+  },
+  "prohibited_actions_performed": false
+}

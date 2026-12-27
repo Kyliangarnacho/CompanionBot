@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "query_date": "2026-11-07",
+  "scope": "Compute/MCU/IMU price compression; no login/order or GUI operation",
+  "price_policy": "No verified transaction history obtained. Listing/index/secondary observations and planning ceilings remain distinct; coupon/multi-buy/mixed-SKU prices excluded.",
+  "recommendation": {
+    "mcu": "NUCLEO-G474RE original MB1367 with onboard ST-LINK/VCP",
+    "imu": "GY-521 MPU6050 eight-pin module including INT; I2C400k, not SPI or serial angle-output IMU",
+    "pi": "Raspberry Pi5 4GB used first; same platform; negotiate <=950CNY and test. If complete A basket exceeds2000 use B as user authorized."
+  },
+  "budget_lines": [
+    {
+      "part": "Pi5 4GB used bare board",
+      "quantity": 1,
+      "low_cny": 750,
+      "typical_cny": 850,
+      "conservative_cny": 950,
+      "purchase_ceiling_cny": 950,
+      "price_type": "planning range derived from recent secondary listing observations, not multiple authenticated active listings",
+      "derivation": "low follows explicitly described4GB700-plus/800 context; typical850 and conservative950 are budget allowances above observed~800/880; require checkout confirmation",
+      "source_ids": [
+        "pi_used_oct09",
+        "pi_market_sep20"
+      ],
+      "confidence": "limited",
+      "search_keywords": [
+        "闲鱼 树莓派5 4G 4GB 无维修 能启动",
+        "淘宝 树莓派5 4GB 裸板 不含套餐"
+      ],
+      "over_ceiling": "Compare same4GB board from another seller; if whole A basket cannot stay<=2000, defer Pi and use B. Do not switch MCU/ARM platform."
+    },
+    {
+      "part": "Pi5 4GB new bare board",
+      "quantity": 1,
+      "low_cny": 1150,
+      "typical_cny": 1150,
+      "conservative_cny": 1150,
+      "purchase_ceiling_cny": 1150,
+      "price_type": "single real seller listing, no invented lower new-board price",
+      "source_ids": [
+        "pi_new"
+      ],
+      "confidence": "price observed, stock unconfirmed",
+      "decision": "alternative only if complete A basket still<=2000; no source for a reliable multi-seller fixed4GB new low range"
+    },
+    {
+      "part": "NUCLEO-G474RE MB1367 complete board",
+      "quantity": 1,
+      "low_cny": 175,
+      "typical_cny": 180,
+      "conservative_cny": 210,
+      "purchase_ceiling_cny": 210,
+      "price_type": "same exact board seller/index listing range; not realized transaction",
+      "source_ids": [
+        "nucleo_icbase",
+        "nucleo_taobao"
+      ],
+      "confidence": "medium, checkout/identity confirmation required",
+      "search_keywords": [
+        "NUCLEO-G474RE STM32G474RET6 原装 ST-LINK",
+        "力源芯城 NUCLEO-G474RE"
+      ],
+      "over_ceiling": "Use other same NUCLEO-G474RE channel<=210. Do not substitute G431 or assume unknown coreboard is pin compatible."
+    },
+    {
+      "part": "GY-521 MPU6050 8pin with INT",
+      "quantity": 1,
+      "low_cny": 8,
+      "typical_cny": 12,
+      "conservative_cny": 18,
+      "purchase_ceiling_cny": 20,
+      "price_type": "multi-seller same module index listing6.38/8.25/11.62/14.25; low rounded8, typical12, conservative18 covers stock variation not an observed18 quote",
+      "source_ids": [
+        "gy521_yourcee",
+        "gy521_youxin",
+        "gy521_zejie",
+        "gy521_wgsd"
+      ],
+      "confidence": "medium, index not checkout",
+      "shipping_included": false,
+      "search_keywords": [
+        "优信电子 GY-521 MPU6050 8针 INT 原理图",
+        "GY-521 MPU6050 8PIN SDA SCL INT"
+      ],
+      "over_ceiling": "Same8pin GY521 from next listed store<=20; no automatic switch to4pin or serial angle-output board"
+    }
+  ],
+  "coreboard_comparison": {
+    "source_ids": [
+      "core_youxin"
+    ],
+    "observed_module_category_cny": [
+      47,
+      51
+    ],
+    "RET6_specific_price_confirmed": false,
+    "debugger_and_UART_included": false,
+    "same_device_resources": {
+      "chip_required": "STM32G474RET6",
+      "flash_bytes": 524288,
+      "total_sram_bytes": 131072,
+      "required_external_resources": [
+        "SWDIO/SWCLK/NRST",
+        "stable3.3V",
+        "UART",
+        "encoderTIM2/3",
+        "PWM TIM1",
+        "I2C orSPI",
+        "ADC"
+      ]
+    },
+    "decision": "Keep Nucleo: modest saving cannot justify unverified board pin/schematic and omitted programmer/UART cost."
+  },
+  "imu_driver_primary_sources": [
+    {
+      "url": "https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Register-Map1.pdf",
+      "author": "InvenSense",
+      "revision": "4.2 listed at manufacturer search",
+      "availability": "oldURL now redirects to manufacturer new search, directfetch failed"
+    },
+    {
+      "url": "https://cdn.sparkfun.com/datasheets/Sensors/Accelerometers/RM-MPU-6000A.pdf",
+      "author": "InvenSense",
+      "revision": "4.0 2012-03-09",
+      "availability": "readable original-author document mirror; not a price source"
+    },
+    {
+      "url": "https://cdn.sparkfun.com/datasheets/Components/General%20IC/PS-MPU-6000A.pdf",
+      "author": "InvenSense",
+      "revision": "3.1 2011-10-24",
+      "availability": "readable original-author product specification mirror; not a purchase source"
+    }
+  ],
+  "imu_interface_notes": {
+    "bus": "I2C up to400kHz; MPU6050 not SPI",
+    "address_7bit": "0x68 withAD0 low,0x69 high",
+    "identity_register": "0x75 expected0x68 (bit0 notAD0)",
+    "raw_data": "14byte signed big-endian from0x3B:accel3,temp,gyro3",
+    "required_pins": [
+      "VCC",
+      "GND",
+      "SCL",
+      "SDA",
+      "XDA unused",
+      "XCL unused",
+      "AD0 GND",
+      "INT DRDY"
+    ],
+    "logic": "Module supply/regulator and SDA/SCL/INT pullups must remain3.3V compatible withG474; never assume chip5V tolerance",
+    "implementation": "Adapt existing board sensor interface, raw SI conversion and source-time age; no DMP algorithm/second estimator. Gyro500dps=>65.5LSB/(deg/s), accel4g=>8192LSB/g are selectable example settings, not claims about already configured firmware."
+  },
+  "incoming_checks": {
+    "pi": [
+      "RaspberryPi5 board identity and actual4GB RAM",
+      "Boot known Ubuntu24.04arm64 SD",
+      "All four USB ports, microSD, Ethernet and WiFi",
+      "Fan runs and no damaged connectors/repair/corrosion",
+      "Real5V supply stability/undervoltage status with intended load",
+      "Read/write test supplied SD; do not count untested gift card as64G verified"
+    ],
+    "nucleo": [
+      "MCU marksSTM32G474RET6 and MB1367 board revision",
+      "ST-LINK enumerates, SWD identify/flash verify and VCP",
+      "Actual jumper configuration and3.3V/5V",
+      "Reset and defaultDISARMED; no G431/F103 replacement"
+    ],
+    "imu": [
+      "8pin board hasINT and matching GY521 silkscreen",
+      "WHO_AM_I0x68 and 0x68/69 bus identity",
+      "No I2C errors/dropout, DRDY continues, no stuck saturation",
+      "Six orientations gravity scale, static gyro residual, axis sign",
+      "Module logic/pullups3.3V; reject wrong MPU6500/clone identity rather than fudge gain"
+    ]
+  },
+  "limitations": [
+    "No direct authenticated idle-fish sold-history or current fixed4GB seller listing obtained; Pi used budget needs manual same-spec quote confirmation.",
+    "Current sensor/MCU prices mostly normal listing fields returned by shopping indices, not checkout locks.",
+    "No state is automatically PURCHASE_READY from these component prices; root must combine complete mechanics, power and matched firmware."
+  ],
+  "sources": [
+    {
+      "id": "pi_used_oct09",
+      "url": "https://post.smzdm.com/p/am934p9k/",
+      "publication_date": "2026-10-09",
+      "queried": "2026-11-07",
+      "kind": "secondary_recent_listing_observation",
+      "description": "文章明确描述闲鱼4GB七百多和约800的收购讨论，另有880全新未拆挂牌；未提供可验证订单或固定商品ID。",
+      "usable_for": "used procurement target only",
+      "not_a_verified_transaction": true
+    },
+    {
+      "id": "pi_market_sep20",
+      "url": "https://www.sina.cn/gc/article/nismeri1946202.html",
+      "publication_date": "2026-09-20",
+      "queried": "2026-11-07",
+      "kind": "secondary_market_commentary",
+      "description": "称4GB国内约750；没有订单凭证，不能将原文成交表述作为本项目已验证成交。",
+      "not_a_verified_transaction": true
+    },
+    {
+      "id": "pi_new",
+      "url": "https://mall.dfrobot.com.cn/goods-3782.html",
+      "queried": "2026-11-06",
+      "kind": "seller_observed_listing",
+      "shop": "DFRobot创客商城",
+      "sku": "DFR1118 Raspberry Pi5 4GB裸板",
+      "price_cny": 1150,
+      "shipping_cny": 0,
+      "stock": "页面字段空，待下单确认"
+    },
+    {
+      "id": "pi_mixed_reject",
+      "url": "https://tao.hooos.com/goods_4R6nbMZIgtNK0aAxzNUwwATNtg-oMZ778FBKNKZrz4sR.html",
+      "queried": "2026-11-07",
+      "kind": "aggregator_index",
+      "shop": "大菠萝电子连锁商城",
+      "indexed_listing_cny": 464,
+      "disposition": "REJECT_PRICE_FOR_4GB",
+      "description": "2GB/4GB/8GB/16GB混SKU最低价，不能确认4GB价；优惠活动亦已过期。"
+    },
+    {
+      "id": "nucleo_icbase",
+      "url": "https://m.icbase.com/class/product/6033974",
+      "queried": "2026-11-06",
+      "kind": "search_index_seller",
+      "shop": "力源芯城ICBase",
+      "sku": "NUCLEO-G474RE",
+      "price_cny": 180,
+      "stock": "索引库存3，页面超时；需下单确认"
+    },
+    {
+      "id": "nucleo_taobao",
+      "url": "https://tao.hooos.com/tag_stm32g474ret6.html",
+      "queried": "2026-11-07",
+      "kind": "aggregator_index",
+      "description": "同一准确NUCLEO-G474RE完整开发板：Digikey品牌开发板代理商原标175(不采用券后167)，神州电子仪器店原标210(不采用券后185)。不属于裸芯片。",
+      "listing_prices_cny": [
+        175,
+        210
+      ]
+    },
+    {
+      "id": "core_youxin",
+      "url": "https://tao.k7dj.com/goods-aRxwPMWQtotMYR4P4aaiQz5sjty-WkRwwpuXdNYAva2cd.html",
+      "queried": "2026-11-07",
+      "kind": "aggregator_index",
+      "shop": "深圳市优信电子科技有限公司",
+      "model_title": "STM32G474RCT6/RET6核心板",
+      "normal_listing_cny": 51,
+      "indexed_offer_cny": 47,
+      "description": "RC/RE混SKU，只能证明完整核心板类别可低价；不能保证47是RET6，不含ST-LINK。未取得该实物版本原理图/排针次序。",
+      "disposition": "NOT_SELECTED_TO_AVOID_UNRESOLVED_BOARD_PORT"
+    },
+    {
+      "id": "gy521_yourcee",
+      "url": "https://tao.k7dj.com/goods-wrKRR38SgtDX8naKQyToBRHbtd-DokRR8I6wok7K8rs6.html",
+      "queried": "2026-11-07",
+      "kind": "aggregator_index_listing",
+      "shop": "yourcee旗舰店",
+      "sku": "GY-521 MPU6050模块",
+      "normal_listing_cny": 6.38,
+      "excluded_coupon_cny": 5.43,
+      "excluded_multi_buy_cny": 4.7
+    },
+    {
+      "id": "gy521_youxin",
+      "url": "https://tao.k7dj.com/goods-xW5zVYOcktqaog3r3qFQ6YuAt9-Mw0WW4F4eKxzA6kUX.html",
+      "queried": "2026-11-07",
+      "kind": "aggregator_index_listing",
+      "shop": "深圳市优信电子科技有限公司",
+      "sku": "GY-521 MPU6050模块",
+      "normal_listing_cny": 8.25,
+      "excluded_coupon_cny": 7.02,
+      "listed_campaign": "2026-10-20..2026-11-13",
+      "description": "选择8pin含INT板；价格不含运费确认，验货后接受"
+    },
+    {
+      "id": "gy521_zejie",
+      "url": "https://tao.k7dj.com/goods-xW5zVYrSktqaog3r3qFQWOhAt9-NeRBBoc2BrwXe0biw.html",
+      "queried": "2026-11-07",
+      "kind": "aggregator_index_listing",
+      "shop": "泽杰旗舰店",
+      "sku": "GY-521 MPU6050模块有代码原理图",
+      "normal_listing_cny": 11.62,
+      "excluded_coupon_cny": 9.82,
+      "excluded_multi_buy_cny": 9.4,
+      "listed_campaign": "2026-10-20..2026-11-13"
+    },
+    {
+      "id": "gy521_wgsd",
+      "url": "https://tao.hooos.com/goods_kgr3AZMtYta4qgomMWcG6QiPtJ-aAZjjVSYeaYMdaRcq.html",
+      "queried": "2026-11-07",
+      "kind": "aggregator_index_listing",
+      "shop": "wgsd旗舰店",
+      "sku": "GY-521 MPU6050模块",
+      "normal_listing_cny": 14.25,
+      "excluded_coupon_cny": 12.45,
+      "description": "优惠活动2026-10-07..12已结束，预算只用普通标价"
+    }
+  ]
+}

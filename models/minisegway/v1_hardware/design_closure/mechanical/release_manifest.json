@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "DESIGN_READY": false,
+  "procurement_released": false,
+  "full_robot_manufacturing_released": false,
+  "primary_blocker": "Direct wheel load exceeds Pololu37D practical advice; no qualified load-decoupling structure fits the evaluated design",
+  "artifacts": [
+    {
+      "artifact": "BOM_delta.csv",
+      "sha256": "e7e6e323b09f1846a93e6ef0012d2ec7c4bfd76e729416c592fab9fbdb7087e1",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "audit.md",
+      "sha256": "5beac48c8101a830c42c679ade5d99bb47b418abc4172781f052eeff0571299e",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "base_DRAFT.dxf",
+      "sha256": "7515be8e2b09ce0ee9ebe70cf175c6f5b2db906bc426068fd773974deb4c90fc",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "base_DRAFT.step",
+      "sha256": "6f264efc524c8cf09a0e94229b9fa48410a5929fb898a3621300fa525ca1641b",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "cad_validation.json",
+      "sha256": "ba53012c05f1b616ddd8fee2a58673bb72b9b59fed27573831c9cd4b4adac012",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "design_parameters.json",
+      "sha256": "131417fd811c1b635e04d9ec65da84ff995244f8117c099f0c56bf9703e40f86",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "electronics_DRAFT.dxf",
+      "sha256": "ec9904a1a04f96ec00a4ceefbe004f76bfd96bcc3742af80aead1ce872e43c4d",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "electronics_DRAFT.step",
+      "sha256": "b7a4d16ac90ff0ae9c04202b0feb2fbe903f4e4015a403dc4daa9b89d1c41b2b",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "generation_stdout.txt",
+      "sha256": "052e7485b561bef994ea870f01e5c54da4e37f85139dddd097d589fa0b67b28e",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "hole_table.csv",
+      "sha256": "79565cfdef0ae2ec9b31d8911d01a1a30c15d489470dd13a9e25d427e00ba0de",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "load_calculations.json",
+      "sha256": "17a951654afac13c907a04109f742caea3f34e97f6fa7a8b471bb226d29536e0",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "plate_assembly_DRAFT.step",
+      "sha256": "1c981011221948342451fef8721a9bb1b8019ed73d40e2d40f4a3afa2ea93cfc",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "plate_drawings_DRAFT.pdf",
+      "sha256": "0e03f435f734d87e32269d7329eb341e87ee0bc8b6bd9ce443fb81572bb04794",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "power_DRAFT.dxf",
+      "sha256": "23b4b9623efa3141a23dea46b9c135eb9eea68e6c29a467b7d3bffe503238f02",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "power_DRAFT.step",
+      "sha256": "811f7b88729f30a546db365992cfb467242a2298db302bc07feb59a7865792cf",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "sources.json",
+      "sha256": "d0b1adfb58b2aa416cc13c53b275a20af4089863da2f973d099494683cc3f9e0",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "tray_DRAFT.dxf",
+      "sha256": "f0bf02be796422e0dccb0aee53dfa0183a4a084e152926e00da0bec62c91bd21",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "tray_DRAFT.step",
+      "sha256": "ab41ac379d7cf5b358163195b311852f0c467c5970d98b1285e4c4ccc9f0a5a8",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    },
+    {
+      "artifact": "unknown_interfaces.csv",
+      "sha256": "d5bf1374ac332412d4e81ba3a53ea93a351ca1c319317002e934c51ce3ecd932",
+      "released": false,
+      "status": "HOLD",
+      "reason": "A exceeds published practical radial-load advice; B evaluated stack fails packaging; full mechanical interfaces and strength unresolved"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+usage: firmware_identity.py [-h] [--device DEVICE] [--manifest MANIFEST]
+
+Read-only firmware identity over UART; stop the bridge before opening.
+
+options:
+  -h, --help           show this help message and exit
+  --device DEVICE
+  --manifest MANIFEST  require exact identity match to this
+                       release_manifest.json

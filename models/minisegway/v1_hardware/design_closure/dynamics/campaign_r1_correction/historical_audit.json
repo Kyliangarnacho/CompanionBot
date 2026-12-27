@@ -1,0 +1,205 @@
+{
+  "files": [
+    {
+      "path": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/model_payload_0.xml",
+      "bytes": 1334,
+      "sha256": "51de4774dd2cf9206d7b9f1cb391408281c326e3bced0a82ae0508d28e949aef"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/model_payload_1.xml",
+      "bytes": 1453,
+      "sha256": "47b5e1d039a06abc760432ffcff3dd12b6712d9f9233c78cd68b69021aeaab6d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/parameters_input.json",
+      "bytes": 12325,
+      "sha256": "6a2a6fd96393fda72b6285f2b78aa88e0460d017442a2ae765680fa5878e3618"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/pitch_until_fall.png",
+      "bytes": 123922,
+      "sha256": "751f9bc2e1425b493b21773cee559459904e85d0cd74e0890edda0243cd9bace"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/summary.json",
+      "bytes": 2940,
+      "sha256": "5ae7ff7ccc20be11b14d363fcfef58be1056a135b4d2a1dc09da4a43237f31e6"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/trace_payload_0_pitch_0.npz",
+      "bytes": 53338,
+      "sha256": "7e9c1f65d184f6b3081e24af3cd26e87285f0d110fd5b2123c6cace11b75fd27"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/trace_payload_0_pitch_2.npz",
+      "bytes": 53009,
+      "sha256": "fecdf304e83a368eec8c2577e5a17c9ab9bc5026bcb0941d3c0e1e4796fdda3d"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/trace_payload_0_pitch_5.npz",
+      "bytes": 52854,
+      "sha256": "1413f0e647737b85e1c2ddf522b200851d57cfdd29075abac590b045209b9874"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/trace_payload_1_pitch_0.npz",
+      "bytes": 53314,
+      "sha256": "a204cb3028c96691ddd5c0023a096e2f6e0e1051e751234c320e6eb1c87ba409"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/trace_payload_1_pitch_2.npz",
+      "bytes": 52933,
+      "sha256": "cdda2e33c7a9c4be0fb0c49ba0a4b92a1dd0a28e28345610adf7f674286db928"
+    },
+    {
+      "path": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/trace_payload_1_pitch_5.npz",
+      "bytes": 52848,
+      "sha256": "1a9d45b7379d6253b7d2cb1062370aedea6eafd3dce292f512e906fedc8d7133"
+    }
+  ],
+  "cases": [
+    {
+      "file": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/trace_payload_0_pitch_0.npz",
+      "sha256": "7e9c1f65d184f6b3081e24af3cd26e87285f0d110fd5b2123c6cace11b75fd27",
+      "shape": [
+        1000,
+        8
+      ],
+      "columns": [
+        "time",
+        "p_est",
+        "v_est",
+        "theta_est",
+        "sum_requested_nm",
+        "wheel_ideal_nm",
+        "pitch_posthoc",
+        "p_posthoc"
+      ],
+      "finite": true,
+      "first_fall_s": 0.7300000000000005,
+      "first_estimated_pitch_rad": -0.004974595475806254,
+      "initial_true_pitch_rad": 5.842225706085338e-06,
+      "peak_request_before_fall_nm": 3.3830072712136996,
+      "max_estimate_truth_pitch_error_before_fall_rad": 0.00984302009013032
+    },
+    {
+      "file": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/trace_payload_0_pitch_2.npz",
+      "sha256": "fecdf304e83a368eec8c2577e5a17c9ab9bc5026bcb0941d3c0e1e4796fdda3d",
+      "shape": [
+        1000,
+        8
+      ],
+      "columns": [
+        "time",
+        "p_est",
+        "v_est",
+        "theta_est",
+        "sum_requested_nm",
+        "wheel_ideal_nm",
+        "pitch_posthoc",
+        "p_posthoc"
+      ],
+      "finite": true,
+      "first_fall_s": 0.6300000000000004,
+      "first_estimated_pitch_rad": 0.047289037958213154,
+      "initial_true_pitch_rad": 0.03489173632320992,
+      "peak_request_before_fall_nm": 10.03852827666249,
+      "max_estimate_truth_pitch_error_before_fall_rad": 0.014100014671321853
+    },
+    {
+      "file": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/trace_payload_0_pitch_5.npz",
+      "sha256": "1413f0e647737b85e1c2ddf522b200851d57cfdd29075abac590b045209b9874",
+      "shape": [
+        1000,
+        8
+      ],
+      "columns": [
+        "time",
+        "p_est",
+        "v_est",
+        "theta_est",
+        "sum_requested_nm",
+        "wheel_ideal_nm",
+        "pitch_posthoc",
+        "p_posthoc"
+      ],
+      "finite": true,
+      "first_fall_s": 0.5340000000000004,
+      "first_estimated_pitch_rad": 0.12945460292485178,
+      "initial_true_pitch_rad": 0.08721853892348075,
+      "peak_request_before_fall_nm": 31.58559743332184,
+      "max_estimate_truth_pitch_error_before_fall_rad": 0.04223606400137103
+    },
+    {
+      "file": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/trace_payload_1_pitch_0.npz",
+      "sha256": "a204cb3028c96691ddd5c0023a096e2f6e0e1051e751234c320e6eb1c87ba409",
+      "shape": [
+        1000,
+        8
+      ],
+      "columns": [
+        "time",
+        "p_est",
+        "v_est",
+        "theta_est",
+        "sum_requested_nm",
+        "wheel_ideal_nm",
+        "pitch_posthoc",
+        "p_posthoc"
+      ],
+      "finite": true,
+      "first_fall_s": 0.6400000000000005,
+      "first_estimated_pitch_rad": -0.004761659935390572,
+      "initial_true_pitch_rad": 4.721787817038001e-06,
+      "peak_request_before_fall_nm": 7.785520102375225,
+      "max_estimate_truth_pitch_error_before_fall_rad": 0.010734457575570733
+    },
+    {
+      "file": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/trace_payload_1_pitch_2.npz",
+      "sha256": "cdda2e33c7a9c4be0fb0c49ba0a4b92a1dd0a28e28345610adf7f674286db928",
+      "shape": [
+        1000,
+        8
+      ],
+      "columns": [
+        "time",
+        "p_est",
+        "v_est",
+        "theta_est",
+        "sum_requested_nm",
+        "wheel_ideal_nm",
+        "pitch_posthoc",
+        "p_posthoc"
+      ],
+      "finite": true,
+      "first_fall_s": 0.5260000000000004,
+      "first_estimated_pitch_rad": 0.05760868910370709,
+      "initial_true_pitch_rad": 0.03489168952947579,
+      "peak_request_before_fall_nm": 32.78409168422972,
+      "max_estimate_truth_pitch_error_before_fall_rad": 0.023200729633097744
+    },
+    {
+      "file": "models/minisegway/v1_hardware/results/dynamics_corrected_axes/trace_payload_1_pitch_5.npz",
+      "sha256": "1a9d45b7379d6253b7d2cb1062370aedea6eafd3dce292f512e906fedc8d7133",
+      "shape": [
+        1000,
+        8
+      ],
+      "columns": [
+        "time",
+        "p_est",
+        "v_est",
+        "theta_est",
+        "sum_requested_nm",
+        "wheel_ideal_nm",
+        "pitch_posthoc",
+        "p_posthoc"
+      ],
+      "finite": true,
+      "first_fall_s": 0.25200000000000017,
+      "first_estimated_pitch_rad": 0.15726968784137396,
+      "initial_true_pitch_rad": 0.08722047145123266,
+      "peak_request_before_fall_nm": 4.659881214705723,
+      "max_estimate_truth_pitch_error_before_fall_rad": 0.0700492163901413
+    }
+  ]
+}

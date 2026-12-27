@@ -1,4 +1,4 @@
-"""Formal app adapter to the existing full perception session, without ROS/UI ownership."""
+"""Formal RGB/YOLO/ByteTrack/Master adapter; legacy metric depth is disabled."""
 from . import session
 
 
@@ -18,7 +18,8 @@ def run_perception(args, shutdown, run_id, *, on_color, on_master=None, on_obser
         return session.main(argv, frame_observer=on_color, shutdown_event=shutdown,
                             on_key=on_key, write_report=False, log_progress=False,
                             perception_observer=on_master, robot_observation_observer=on_observation,
-                            perception_status=status, preview_status=preview_status)
+                            perception_status=status, preview_status=preview_status,
+                            legacy_metric_depth=False)
     except SystemExit as error:
         # argparse is a CLI concern, never a process-exiting exception in a worker Task.
         raise ValueError("perception_arguments_rejected:" + str(error.code)) from None

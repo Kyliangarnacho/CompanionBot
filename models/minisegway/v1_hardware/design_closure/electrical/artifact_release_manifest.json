@@ -1,0 +1,11 @@
+{
+  "overall": "HOLD",
+  "manufacturing_released": false,
+  "driver_candidate": "component-level hardware current regulation has published tolerance; board assembly and dynamic/thermal checks pending",
+  "power_protection": "HOLD: quantitative input window failure",
+  "regen": "HOLD: no3778pulseSOA/rotor/BMS bound",
+  "harness": "HOLD: plugface/route/socket terminal drawings",
+  "schematic": "editable connection-level KiCad legacy with cached symbols; not verified by KiCad import/ERC or complete PCB/layout",
+  "all_single_signal_breaks_safe": false,
+  "HARDWARE_VERIFIED": false
+}

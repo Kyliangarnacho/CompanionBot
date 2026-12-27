@@ -1,20 +1,21 @@
 {
-  "selection_date": "2026-10-21",
+  "selection_date": "2026-10-30",
   "sbc": {
     "reference": "Raspberry Pi 5 4GB",
     "os": "Ubuntu Server 24.04 LTS arm64",
     "ros": "ROS 2 Jazzy",
     "cooling": "Raspberry Pi Active Cooler",
     "storage": "64GB A2 microSD initially; USB/NVMe SSD optional after measured I/O need",
-    "bench_power": "27W USB-C supply; battery buck/PD power design remains unselected",
+    "bench_power": "Official27W USB-C supply for isolated bench; battery supply candidate and unresolved protections in canonical hardware source.",
     "agent": "existing cloud provider, no local LLM assumption",
     "perception": {
       "frozen_detector": "yolo26n.pt at imgsz=640",
       "frozen_reid": "OSNet x0.25 at 256x128; confirmation/reacquisition only",
-      "frozen_depth": "yolo26n-depth.pt at imgsz=768, independent latest-frame worker",
       "candidate_optimization": "NCNN detector export via existing Ultralytics adapter; requires board and equivalence measurements",
       "pi_measured": false,
-      "visual_motion_closed_loop_enabled": false
+      "visual_motion_closed_loop_enabled": false,
+      "legacy_depth_research": "yolo26n-depth.pt at imgsz=768, independent latest-frame worker",
+      "production_metric_depth": "Single RealSense D435 RGB-D, official driver; source-time and extrinsics qualification required; no Legacy fallback"
     }
   },
   "mcu": {
@@ -30,9 +31,21 @@
     "control_timer": "TIM6, 1MHz counter / 2000 counts",
     "watchdog": "IWDG, nominal 250ms, LSI tolerance unmeasured",
     "debug": "SWD, on-board ST-LINK",
-    "imu": null,
-    "encoders": null,
-    "motor_driver": null,
+    "imu": {
+      "canonical_section": "imu",
+      "source": "../models/minisegway/v1_hardware/hardware_parameters.json",
+      "device_verified": false
+    },
+    "encoders": {
+      "canonical_section": "motor",
+      "source": "../models/minisegway/v1_hardware/hardware_parameters.json",
+      "device_verified": false
+    },
+    "motor_driver": {
+      "canonical_section": "driver",
+      "source": "../models/minisegway/v1_hardware/hardware_parameters.json",
+      "device_verified": false
+    },
     "hardware_execution_ready": false
   },
   "portability": {
@@ -40,5 +53,8 @@
     "mcu": "board_io + HAL/MSP/clock/startup/linker; shared C algorithm and wire payload unchanged",
     "f4_and_g431_board_targets_implemented": false,
     "physical_sensor_axes_and_motor_sign_calibration_verified": false
-  }
+  },
+  "candidate_hardware_source": "../models/minisegway/v1_hardware/hardware_parameters.json",
+  "candidate_release_qualification": "../models/minisegway/v1_hardware/qualification.json",
+  "scope": "Platform reference. Candidate component/geometry details are canonical in candidate_hardware_source; no hardware verification."
 }

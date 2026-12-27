@@ -45,14 +45,14 @@
             <NotGenerated>0</NotGenerated>
             <InvalidFlash>1</InvalidFlash>
           </TargetStatus>
-          <OutputDirectory>..\..\..\..\models\minisegway\cross_language_embedded\results\mdk_output\</OutputDirectory>
+          <OutputDirectory>..\..\..\..\models\minisegway\v1_hardware\results\firmware\mdk_output\</OutputDirectory>
           <OutputName>companionbot_g474</OutputName>
           <CreateExecutable>1</CreateExecutable>
           <CreateLib>0</CreateLib>
           <CreateHexFile>1</CreateHexFile>
           <DebugInformation>1</DebugInformation>
           <BrowseInformation>1</BrowseInformation>
-          <ListingPath>..\..\..\..\models\minisegway\cross_language_embedded\results\mdk_output\</ListingPath>
+          <ListingPath>..\..\..\..\models\minisegway\v1_hardware\results\firmware\mdk_output\</ListingPath>
           <HexFormatSelection>1</HexFormatSelection>
           <Merge32K>0</Merge32K>
           <CreateBatchFile>0</CreateBatchFile>
@@ -331,9 +331,9 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls>-std=c99 -ffp-contract=off</MiscControls>
-              <Define>STM32G474xx,USE_HAL_DRIVER</Define>
+              <Define>STM32G474xx,USE_HAL_DRIVER,CB_HARDWARE_CALIBRATION_HEADER="hardware_calibration.h",CB_FW_CONFIG_SHA="5b48fda694457701ba1b735129562bc8634a39f2a74f39bda5c36e586fc19121"</Define>
               <Undefine />
-              <IncludePath>..\Core\Inc;..;..\..\..\app;..\..\..\generated;..\..\..\..\ros2_ws\src\companionbot_control\native\include;..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\STM32G4xx_HAL_Driver\Inc;..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\CMSIS\Include;..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\CMSIS\Device\ST\STM32G4xx\Include</IncludePath>
+              <IncludePath>..\Core\Inc;..;..\..\..\app;..\..\..\generated;..\..\..\..\ros2_ws\src\companionbot_control\native\include;..\..\..\..\.venv\embedded\upstream\lsm6dsox-pid;..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\STM32G4xx_HAL_Driver\Inc;..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\CMSIS\Include;..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\CMSIS\Device\ST\STM32G4xx\Include</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -383,6 +383,16 @@
               <FilePath>..\..\..\app\app.c</FilePath>
             </File>
             <File>
+              <FileName>identity.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\app\identity.c</FilePath>
+            </File>
+            <File>
+              <FileName>local_operator.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\app\local_operator.c</FilePath>
+            </File>
+            <File>
               <FileName>main.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\Core\Src\main.c</FilePath>
@@ -401,6 +411,21 @@
               <FileName>board_io.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\board_io.c</FilePath>
+            </File>
+            <File>
+              <FileName>board_math.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\board_math.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>ST IMU external</GroupName>
+          <Files>
+            <File>
+              <FileName>lsm6dsox_reg.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\.venv\embedded\upstream\lsm6dsox-pid\lsm6dsox_reg.c</FilePath>
             </File>
           </Files>
         </Group>
@@ -436,6 +461,16 @@
               <FileName>stm32g4xx_hal.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal.c</FilePath>
+            </File>
+            <File>
+              <FileName>stm32g4xx_hal_adc.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_adc.c</FilePath>
+            </File>
+            <File>
+              <FileName>stm32g4xx_hal_adc_ex.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_adc_ex.c</FilePath>
             </File>
             <File>
               <FileName>stm32g4xx_hal_cortex.c</FileName>
@@ -478,6 +513,16 @@
               <FilePath>..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_gpio.c</FilePath>
             </File>
             <File>
+              <FileName>stm32g4xx_hal_i2c.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_i2c.c</FilePath>
+            </File>
+            <File>
+              <FileName>stm32g4xx_hal_i2c_ex.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_i2c_ex.c</FilePath>
+            </File>
+            <File>
               <FileName>stm32g4xx_hal_iwdg.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_iwdg.c</FilePath>
@@ -501,6 +546,11 @@
               <FileName>stm32g4xx_hal_rcc_ex.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_rcc_ex.c</FilePath>
+            </File>
+            <File>
+              <FileName>stm32g4xx_hal_spi.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\.venv\embedded\upstream\STM32CubeG4\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_spi.c</FilePath>
             </File>
             <File>
               <FileName>stm32g4xx_hal_tim.c</FileName>

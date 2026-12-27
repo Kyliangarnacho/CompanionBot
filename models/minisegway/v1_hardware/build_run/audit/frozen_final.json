@@ -1,0 +1,8 @@
+{
+  "paths_checked": 561,
+  "changed": [
+    "ros2_ws/src/companionbot_control/native/include/companionbot/wire.h"
+  ],
+  "allowed_wire_enum_only": true,
+  "all_controller_dynamics_evidence_unchanged": true
+}

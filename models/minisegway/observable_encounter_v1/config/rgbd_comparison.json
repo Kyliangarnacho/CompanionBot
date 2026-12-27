@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "registered_host_unix_s": 1793163959.0979908,
+  "scope": "Offline independent surface comparison, followed by production real online cadence comparison; no motion authority",
+  "policies": {
+    "A": "unchanged production ROI .30 .70 .20 .65 and gates",
+    "B": "previous registered narrow ROI .35 .65 .20 .45 and unchanged gates",
+    "C": "one OpenCV floating-range floodFill foreground component, fixed before results"
+  },
+  "candidate_C": {
+    "roi": [
+      0.3,
+      0.7,
+      0.2,
+      0.65
+    ],
+    "stride": 2,
+    "connectivity": 4,
+    "neighbour_axial_depth_max_delta_m": 0.04,
+    "seed_normalized_in_roi": [
+      [
+        0.5,
+        0.3
+      ],
+      [
+        0.35,
+        0.3
+      ],
+      [
+        0.65,
+        0.3
+      ]
+    ],
+    "minimum_samples": 12,
+    "minimum_valid_fraction": 0.65,
+    "minimum_component_fraction_of_valid": 0.65,
+    "require_all_three_seed_same_component": true,
+    "anchor": "actual selected sample nearest component pixel centroid; never median projected at unsampled pixel",
+    "uncertainty": "observed component spread and pixel quantization; no calibrated probability covariance",
+    "overlap_fraction_min_box_area": 0.2
+  },
+  "qualification": {
+    "exact_source_independent_pixel_labels_required": true,
+    "accepted_sample_dominant_actor_fraction_min": 0.99,
+    "accepted_anchor_must_agree_with_same_visible_actor_skin_within_m": 0.01,
+    "no_background_or_multiple_person_anchor_acceptance": true,
+    "independent_z_rmse_max_m": 0.03,
+    "independent_abs_z_p95_max_m": 0.09,
+    "independent_3d_rmse_max_m": 0.03,
+    "online_per_visible_person_fresh_cycle_min": 0.95,
+    "source_and_host_deadline_s": 0.2,
+    "negative_acceptances_max": 0,
+    "actual_online_tf_epoch_id_and_costmap_required": true
+  },
+  "online_finite_trials": {
+    "scene": "first development sustained-visibility scene from fixed encounter manifest",
+    "duration_s": 30,
+    "profiles": [
+      "original640x480_8Hz",
+      "original640x480_15Hz"
+    ],
+    "allow_resolution_search": false,
+    "detector": "original yolo26n.pt / ByteTrack / CPU two threads",
+    "no_synthetic_frame_or_timestamp": true
+  },
+  "datasets": {
+    "archive": "models/minisegway/spatial_runtime_integrity/results/rgbd_dataset/archive",
+    "independent": "models/minisegway/spatial_runtime_integrity/results/rgbd_dataset/independent",
+    "dynamic": "fixed encounter dev/heldout outputs if independently labelled"
+  },
+  "finite_stop": [
+    "No parameter tuning after first comparison.",
+    "Any independent quality failure retains unchanged production A.",
+    "No native runtime C owner or C online promotion when offline quality fails.",
+    "Online cadence measures production A even if C fails, preserving honest actual ROS coverage.",
+    "No TTL extension or extrapolation; SOCIAL remains disabled."
+  ],
+  "opencv_version": "5.0.0"
+}

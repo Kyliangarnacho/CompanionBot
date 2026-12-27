@@ -40,7 +40,7 @@ async def main(args, *, frames=None, camera_runner=None, camera_ready=None,
         if not getattr(args, "navigation_bindings", None) or not getattr(args, "catalog_file", None):
             raise ValueError("nav2_mode_requires_explicit_venue_catalog_and_verified_map_bindings")
         from companionbot_behavior.runtime.nav2_backend import Nav2NavigationBackend, NavigationRobotBackend
-        navigation = Nav2NavigationBackend(args.navigation_bindings)
+        navigation = Nav2NavigationBackend(args.navigation_bindings, use_sim_time=getattr(args,"platform_profile","simulation")!="hardware")
         if navigation.binding.get("catalog_revision", catalog.revision) != catalog.revision:
             await navigation.close()
             raise ValueError("navigation_catalog_revision_mismatch")
@@ -52,7 +52,7 @@ async def main(args, *, frames=None, camera_runner=None, camera_ready=None,
         robot = FakeRobotBackend()
     if navigation_mode == "fake":
         navigation = FakeNavigationBackend(catalog.destination_ids())
-    execution_backend = "nav2_simulation" if navigation_mode == "nav2" else "fake"
+    execution_backend = navigation.execution_backend if navigation_mode == "nav2" else "fake"
     supervisor = BehaviorSupervisor(robot, navigation, max_state_age_s=config.robot_max_age_s)
     run_id = "interaction_" + uuid4().hex
     output_dir = getattr(args, "output_dir", None) or STAGE_DIR / "results"
@@ -61,7 +61,7 @@ async def main(args, *, frames=None, camera_runner=None, camera_ready=None,
     telemetry = output_dir / (run_id + ".jsonl")
     manifest_path = output_dir / (run_id + "_runtime.json")
     manifest = {"run_id": run_id, "state": "STARTING", "python": sys.executable,
-                "config": config.model_dump(mode="json"), "execution_backend": "nav2_simulation" if navigation_mode == "nav2" else "fake",
+                "config": config.model_dump(mode="json"), "execution_backend": execution_backend,
                 "hardware_execution_ready": False, "camera_enabled": camera_runner is not None,
                 "source": (str(getattr(args, "video", None) or getattr(args, "camera_device", None))
                            if camera_runner else None),
@@ -248,7 +248,7 @@ async def main(args, *, frames=None, camera_runner=None, camera_ready=None,
         task_text = (f"{current.intent.value if current.intent else '-'}:{current.status}"
                      if current else "NONE")
         line = (f"{status} | 生成={'是' if generating else '否'} | Master={master_text} "
-                f"ID={master.get('track_id')} | task={task_text} | 模拟执行 {execution_backend}")
+                f"ID={master.get('track_id')} | task={task_text} | 执行 {execution_backend}")
         if line != last_status:
             last_status = line
             print("\n[状态] " + line)
@@ -260,6 +260,8 @@ async def main(args, *, frames=None, camera_runner=None, camera_ready=None,
     failed = False
 
     def check_background():
+        if getattr(args, "platform_health_check", None):
+            args.platform_health_check()
         if monitor.done():
             monitor.result()
             raise RuntimeError("Behavior monitor ended unexpectedly")

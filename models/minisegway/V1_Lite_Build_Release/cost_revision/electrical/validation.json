@@ -1,0 +1,7 @@
+{
+  "pin_rows": 54,
+  "svg_XML_valid": true,
+  "hardware_verified": false,
+  "source_manual": "ST UM2505 Rev7 Table16; selected module schematic and manufacturer motor cable drawing",
+  "no_fake_current_or_actual_torque": true
+}

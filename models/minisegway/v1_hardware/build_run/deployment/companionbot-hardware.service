@@ -1,0 +1,16 @@
+[Unit]
+Description=CompanionBot hardware runtime (local physical arm required, explicit opt-in)
+After=network.target
+
+[Service]
+Type=simple
+User=kylian
+WorkingDirectory=/home/kylian/projects/CompanionBot
+ExecStart=/bin/bash -c 'source "/home/kylian/projects/CompanionBot/scripts/hardware_env.sh" && exec "/home/kylian/projects/CompanionBot/.venv/bin/python" "/home/kylian/projects/CompanionBot/scripts/demo_stage8_interaction.py" --platform-profile hardware --no-camera --headless --no-mic --no-tts --hardware-config "/home/kylian/projects/CompanionBot/hardware/pi5/profile.json"'
+Restart=no
+KillMode=control-group
+TimeoutStopSec=20
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

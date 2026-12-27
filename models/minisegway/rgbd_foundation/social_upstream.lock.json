@@ -1,0 +1,66 @@
+[
+  {
+    "repository": "https://github.com/robotics-upo/hunav_sim",
+    "ref": "v1.0-humble",
+    "commit": "d97ac2c96b5de1ef9cd8835f99718504a4a005ae",
+    "files": {
+      "LICENSE": "34c54f4ba4932d02fbb54c195e4f4516b16739014a0d15a9fb6073d6186afe86",
+      "README.md": "d9a6f53d729ede1f38c5786ad8d49b54c7770106f1bb4db03a876d3a17ab3f09",
+      "hunav_agent_manager/behavior_trees/BTCuriousNav.xml": "9fc0546a8877d40e59832058b613b5b3278610345b71815440bc82b93e779f70",
+      "hunav_agent_manager/behavior_trees/BTRegularNav.xml": "798a103e1fdd5d54875e8385a567f1279c044ffa918ee3d009d2f09464e080e1",
+      "hunav_agent_manager/behavior_trees/BTScaredNav.xml": "a956580d26b03e948fa2c2e462f532521cccaa379b1dc7fabe52e1c39e884824",
+      "hunav_agent_manager/behavior_trees/BTSurprisedNav.xml": "aee0abf6f0b03195350172be691add58ae37190605b4b1c58cb969696f38615d",
+      "hunav_agent_manager/behavior_trees/BTThreateningNav.xml": "4131d333d916d16a01725d4fdc2f44e3d42e7f0d7c82450da3fc43c09935096d",
+      "hunav_agent_manager/include/hunav_agent_manager/agent_manager.hpp": "099c23a7ba457a0c73d298f37d5279c786c755cd8ac625a1822515e87c196d13",
+      "hunav_agent_manager/include/hunav_agent_manager/bt_functions.hpp": "562eacd5dae6229da7840394aa0205def11780f475ab6f8844cc94f757a40605",
+      "hunav_agent_manager/include/hunav_agent_manager/bt_node.hpp": "dcecaebde9622f8346b5503acbb5d6dca4e443807c816be7f47b09ae8e590989",
+      "hunav_agent_manager/include/hunav_agent_manager/hunav_loader.hpp": "987c907e4d8ab4fc60279a0fa548ad08e3a81c773adf8aacff489c59be9a70a6",
+      "hunav_agent_manager/include/hunav_agent_manager/time_expired_condition.hpp": "18d54a31687f8286218e9db31dc7ef64bdb4fbe4ec0a1624d47fd2c8baec5288",
+      "hunav_agent_manager/package.xml": "34b6fbe1d136bc191389e13753071c3073f4f5798d97b9ac0c1377c359f70ba3",
+      "hunav_agent_manager/src/agent_manager.cpp": "b82d99e0f35f527ce8f658da4e8a66f62b203e0c38982f8b2acf9b0c10fbccc5",
+      "hunav_agent_manager/src/agent_manager_node.cpp": "1d1f291352cbb168fd3a02d48e0217920282987b3853181025ac01f35060bbe3",
+      "hunav_agent_manager/src/bt_functions.cpp": "2d1ed0eca0417698960935f78b536fbff25b9c414e0fa9c17bf4b8443487f4d2",
+      "hunav_agent_manager/src/bt_node.cpp": "1e0aa15b4433dd9f2ff164cfa24b69e26cc27b2b4d29f9054c263ac6f20a8347",
+      "hunav_agent_manager/src/hunav_loader.cpp": "ec28b21a256ac3426af4e28dfc61607dedc8c25e001c2ed222ad6930ce940d3c",
+      "hunav_agent_manager/src/test_agent_manager_node.cpp": "4ccf6806bd1a91370b2b51a8421e797468d199790f8cc619bf0e6e938c1e8806",
+      "hunav_agent_manager/src/time_expired_condition.cpp": "ba5cfecb45ae5c3033794cb68b6ffa59755bcb8c0ab3106670decef960b64439",
+      "hunav_msgs/msg/Agent.msg": "ecdaa0f4d4c1ff9411c64322d61cf7ef0796a4e9af520db88d6e1671772a965d",
+      "hunav_msgs/msg/AgentBehavior.msg": "27e8340b4e8056286260bd1f8075d4028ec1499b45703b41c94cf6a205334fff",
+      "hunav_msgs/msg/Agents.msg": "760556b710021a4e7348797492c47e294c6e217b32ce8920d7766706c35e7d4a",
+      "hunav_msgs/package.xml": "2ff2f28d5f41725da9c7e2fb542de99f6bc92cd7a1f0672695ae95c5add273ff",
+      "hunav_msgs/srv/ComputeAgent.srv": "fa2e320d3f4c91609e1cd8b1010b253c9530a0bc29b4d57f65985fbcbf82d173",
+      "hunav_msgs/srv/ComputeAgents.srv": "e55b7c1ec080f1623f28d553a80ddd6764a8ed617f0b339ac75cbc4a2ca2a735",
+      "hunav_msgs/srv/GetAgents.srv": "a6ae7accbfaa6bff55b680bcf67a4f681f4d7f2b465a9f3a5abc5683e8484c31",
+      "hunav_msgs/srv/MoveAgent.srv": "7ef87c49439b99d29345572b143d8153f87cd8c375ec94cb43fb94d950ada579",
+      "hunav_msgs/srv/ResetAgents.srv": "9059248b215803097ab4c4386d54b75069d64f3a40f3a900a25b099d2bdd5c44",
+      "hunav_msgs/srv/StartEvaluation.srv": "7623a25359c8a7439c75a8406e809d19257874d9d646a41f1645504ce5395544"
+    },
+    "cache": "/home/kylian/projects/CompanionBot/.venv/assets/rgbd_upstream/hunav_sim"
+  },
+  {
+    "repository": "https://github.com/robotics-upo/nav2_social_costmap_plugin",
+    "ref": "humble",
+    "commit": "398a7e5e9937189a5a4b19000bc30a025421e103",
+    "files": {
+      "LICENSE": "8b9f67e117e96b89af3126b4a4a6ce8e93874d05e80a9fb8442477fa697f3c24",
+      "README.md": "1c8bac030b76951f70502b927f8c0ec6b417414fa40e8dd7dda5f38ae8804058",
+      "include/nav2_social_costmap_plugin/social_layer.hpp": "bda201c4894f9d5d6761e9b873855ef1e128bf0fb2d9baa4b4241598a4b7b23f",
+      "social_layer.xml": "cde5be1b63c8e7266adc31c152b8f6c92ca8e5556c42a3fbbd40c389c089d7ce",
+      "src/social_layer.cpp": "062ec380439fef752c8f727982cfe8938bfa206adeb7eda6fc370e91ace16af8"
+    },
+    "cache": "/home/kylian/projects/CompanionBot/.venv/assets/rgbd_upstream/nav2_social_costmap_plugin"
+  },
+  {
+    "repository": "https://github.com/ros-navigation/navigation2",
+    "ref": "1.3.12",
+    "commit": "6be3614013ec586051b86c97b919b293281490fe",
+    "files": {
+      "LICENSE": "e71fcb65bd31cdbdcf50cf43ab87a0c600ea3ec407495c2e15d1e68bc9c3bfc1",
+      "nav2_collision_monitor/src/collision_monitor_node.cpp": "8d48109c7c6b5d10fc897f89cac86f7f3d3a59081afc80e9fa30cb77ac832505",
+      "nav2_collision_monitor/src/polygon_source.cpp": "782aee959f658447ea6452958fb65efb807a43ba0ac2f7a3dbbbe7fce8da2bf7",
+      "nav2_collision_monitor/src/source.cpp": "582f11a2e50885cc777825aeaa0bf9222af88de1b9ec1e8a8e4368559aa5382f",
+      "nav2_costmap_2d/plugins/costmap_filters/speed_filter.cpp": "1cffec0ff691f044d06fbfd1d7833938bcfba578b9fe5d357d96ddcf684b9e02"
+    },
+    "cache": "/home/kylian/projects/CompanionBot/.venv/assets/rgbd_upstream/navigation2"
+  }
+]

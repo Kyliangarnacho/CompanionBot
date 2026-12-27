@@ -401,7 +401,7 @@ def _write_csv(path: Path, rows: list[dict]) -> None:
 def main(argv: Sequence[str] | None = None, *, pitch_provider_override=None,
          frame_observer=None, shutdown_event=None, on_key=None, write_report=True,
          log_progress=True, perception_observer=None, preview_status=None, perception_status=None,
-         robot_observation_observer=None) -> int:
+         robot_observation_observer=None, legacy_metric_depth=True) -> int:
     parser = _parser()
     args = parser.parse_args(argv)
     if args.video is not None and not args.video.is_file():
@@ -466,8 +466,11 @@ def main(argv: Sequence[str] | None = None, *, pitch_provider_override=None,
         return 0
     depth_adapter = None
     if perception_status:
-        perception_status("MODELS_LOADING · Detector / Depth / ReID 权重加载中")
-    if args.mode in ("depth", "concurrent", "full"):
+        perception_status("MODELS_LOADING · Detector / ReID 权重加载中" +
+                          (" / Legacy Depth" if legacy_metric_depth else ""))
+    # Historical CLI diagnostics retain their algorithms. The formal app opts
+    # out: no monocular metric result or fallback enters its observation path.
+    if legacy_metric_depth and args.mode in ("depth", "concurrent", "full"):
         if args.depth_model == DEFAULT_DEPTH_MODEL:
             DEFAULT_DEPTH_MODEL.parent.mkdir(parents=True, exist_ok=True)
         depth_adapter = YoloDepthAdapter(YoloDepthConfig(
@@ -617,7 +620,8 @@ def main(argv: Sequence[str] | None = None, *, pitch_provider_override=None,
                     and (detector_channel is None or detector_pair is not None)):
                 inference_ready = True
                 if perception_status:
-                    perception_status("PERCEPTION_READY · Detector / ByteTrack / Depth 已产出结果，ReID 按 Master 生命周期运行")
+                    perception_status("PERCEPTION_READY · Detector / ByteTrack 已产出结果，ReID 按 Master 生命周期运行" +
+                                      ("；Legacy Depth 诊断已就绪" if depth_channel else "；米制度量 unavailable"))
             if detector_channel is not None:
                 for tracked_color, tracked_result, _ in detector_channel.completed_after(
                         last_detector_seq):

@@ -1,0 +1,178 @@
+[
+  {
+    "name": "battery",
+    "position_mm": [
+      35.0,
+      0,
+      81.0
+    ],
+    "envelope_mm": [
+      108.0,
+      64.0,
+      69.0
+    ],
+    "mass_kg": 0.7,
+    "mass_basis": "manufacturer",
+    "measured_mass_kg": null
+  },
+  {
+    "name": "dc_converter",
+    "position_mm": [
+      -75.0,
+      0,
+      65.5
+    ],
+    "envelope_mm": [
+      97.0,
+      159.0,
+      38.0
+    ],
+    "mass_kg": 0.5,
+    "mass_basis": "datasheet package mass budget",
+    "measured_mass_kg": null
+  },
+  {
+    "name": "pi5_and_cooler",
+    "position_mm": [
+      -55.0,
+      0,
+      151.0
+    ],
+    "envelope_mm": [
+      85.0,
+      56.0,
+      30.0
+    ],
+    "mass_kg": 0.075,
+    "mass_basis": "budget: actual weigh required",
+    "measured_mass_kg": null
+  },
+  {
+    "name": "nucleo_g474re",
+    "position_mm": [
+      55.0,
+      35.0,
+      150.0
+    ],
+    "envelope_mm": [
+      82.5,
+      70.0,
+      23.0
+    ],
+    "mass_kg": 0.05,
+    "mass_basis": "budget board envelope; build_run clearance correction shifts board centrex55mm for camera-platform clearance; actual edge clamps pending",
+    "measured_mass_kg": null
+  },
+  {
+    "name": "lsm6dsox_breakout",
+    "position_mm": [
+      0,
+      0,
+      30.0
+    ],
+    "envelope_mm": [
+      25.6,
+      17.8,
+      4.6
+    ],
+    "mass_kg": 0.0017,
+    "mass_basis": "manufacturer envelope; build_run r1 clearance correction: envelope centrez30mm gives2.2mm motor-top clearance; rigid carrier datum/calibration unverified",
+    "measured_mass_kg": null
+  },
+  {
+    "name": "d435_and_mount",
+    "position_mm": [
+      130.0,
+      0,
+      175.0
+    ],
+    "envelope_mm": [
+      25.0,
+      90.0,
+      25.0
+    ],
+    "mass_kg": 0.1,
+    "mass_basis": "camera envelope manufacturer; mount mass budget",
+    "measured_mass_kg": null
+  },
+  {
+    "name": "rplidar_a1",
+    "position_mm": [
+      0,
+      0,
+      355.0
+    ],
+    "envelope_mm": [
+      98.5,
+      98.5,
+      60.0
+    ],
+    "mass_kg": 0.17,
+    "mass_basis": "Adafruit4010 full98.5mm width60mm height conservative square envelope",
+    "measured_mass_kg": null
+  },
+  {
+    "name": "drivers_and_shunt",
+    "position_mm": [
+      -75.0,
+      65.0,
+      150.0
+    ],
+    "envelope_mm": [
+      75.0,
+      35.0,
+      20.0
+    ],
+    "mass_kg": 0.05,
+    "mass_basis": "budget",
+    "measured_mass_kg": null
+  },
+  {
+    "name": "contactors_estop_fuses",
+    "position_mm": [
+      25.0,
+      -65.0,
+      155.0
+    ],
+    "envelope_mm": [
+      75.0,
+      45.0,
+      40.0
+    ],
+    "mass_kg": 0.22,
+    "mass_basis": "budget: selected components drawings pending",
+    "measured_mass_kg": null
+  },
+  {
+    "name": "lidar_mast_vertical",
+    "position_mm": [
+      -110.0,
+      0,
+      278.25
+    ],
+    "envelope_mm": [
+      20.0,
+      20.0,
+      93.5
+    ],
+    "mass_kg": 0.02,
+    "mass_basis": "20x20x1mm aluminium square tube93.5mm long ~19.2g;mounting bracket separate mass allowance in arm",
+    "measured_mass_kg": null
+  },
+  {
+    "name": "lidar_mast_arm",
+    "position_mm": [
+      -55.0,
+      0,
+      324.0
+    ],
+    "envelope_mm": [
+      130.0,
+      60.0,
+      2.0
+    ],
+    "mass_kg": 0.06,
+    "mass_basis": "130x60x2mm aluminium arm42.1g plus17.9g bracket/fastener budget;LiDAR bolt interface HOLD",
+    "measured_mass_kg": null
+  }
+]

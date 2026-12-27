@@ -1,0 +1,71 @@
+part,feature,x_mm,y_mm,diameter_mm,length_mm,width_mm,basis
+base,column0,-132,-87,4.5,,,own M4 rod grid
+base,column1,-132,87,4.5,,,own M4 rod grid
+base,column2,132,-87,4.5,,,own M4 rod grid
+base,column3,132,87,4.5,,,own M4 rod grid
+base,motor_front_-1_-16,-16,-68,4.5,,,goBILDA1400 official STEP M4 bottom threads32mm pitch;8mm axial width
+base,motor_front_-1_16,16,-68,4.5,,,goBILDA1400 official STEP M4 bottom threads32mm pitch;8mm axial width
+base,motor_rear_-1_-16,-16,-57,4.5,,,goBILDA1400 official STEP M4 bottom threads32mm pitch;8mm axial width
+base,motor_rear_-1_16,16,-57,4.5,,,goBILDA1400 official STEP M4 bottom threads32mm pitch;8mm axial width
+base,bearing_-1_-16,-16,-126,4.5,,,goBILDA1400 official STEP M4 bottom threads32mm pitch;8mm axial width
+base,bearing_-1_16,16,-126,4.5,,,goBILDA1400 official STEP M4 bottom threads32mm pitch;8mm axial width
+base,motor_front_1_-16,-16,68,4.5,,,goBILDA1400 official STEP M4 bottom threads32mm pitch;8mm axial width
+base,motor_front_1_16,16,68,4.5,,,goBILDA1400 official STEP M4 bottom threads32mm pitch;8mm axial width
+base,motor_rear_1_-16,-16,57,4.5,,,goBILDA1400 official STEP M4 bottom threads32mm pitch;8mm axial width
+base,motor_rear_1_16,16,57,4.5,,,goBILDA1400 official STEP M4 bottom threads32mm pitch;8mm axial width
+base,bearing_1_-16,-16,126,4.5,,,goBILDA1400 official STEP M4 bottom threads32mm pitch;8mm axial width
+base,bearing_1_16,16,126,4.5,,,goBILDA1400 official STEP M4 bottom threads32mm pitch;8mm axial width
+base,IMU1,-8,0,,14,3.2,own adaptable carrier; verify screw/edge clearance on supplied item
+base,IMU2,8,0,,14,3.2,own adaptable carrier; verify screw/edge clearance on supplied item
+power,column0,-132,-87,4.5,,,own M4 rod grid
+power,column1,-132,87,4.5,,,own M4 rod grid
+power,column2,132,-87,4.5,,,own M4 rod grid
+power,column3,132,87,4.5,,,own M4 rod grid
+power,battery0,0,-40,,20,4.5,own adaptable carrier; verify screw/edge clearance on supplied item
+power,battery1,0,40,,20,4.5,own adaptable carrier; verify screw/edge clearance on supplied item
+power,battery2,65,-40,,20,4.5,own adaptable carrier; verify screw/edge clearance on supplied item
+power,battery3,65,40,,20,4.5,own adaptable carrier; verify screw/edge clearance on supplied item
+power,converter0,-110,-70,,35,4.5,own adaptable carrier; verify screw/edge clearance on supplied item
+power,converter1,-110,70,,35,4.5,own adaptable carrier; verify screw/edge clearance on supplied item
+power,converter2,-40,-70,,35,4.5,own adaptable carrier; verify screw/edge clearance on supplied item
+power,converter3,-40,70,,35,4.5,own adaptable carrier; verify screw/edge clearance on supplied item
+electronics,column0,-132,-87,4.5,,,own M4 rod grid
+electronics,column1,-132,87,4.5,,,own M4 rod grid
+electronics,column2,132,-87,4.5,,,own M4 rod grid
+electronics,column3,132,87,4.5,,,own M4 rod grid
+electronics,Pi0,-94,-24.5,3.2,,,Pi5 official approximate reference drawing; M2.5 with washers and slots/carrier fit check
+electronics,Pi1,-94,24.5,3.2,,,Pi5 official approximate reference drawing; M2.5 with washers and slots/carrier fit check
+electronics,Pi2,-36,-24.5,3.2,,,Pi5 official approximate reference drawing; M2.5 with washers and slots/carrier fit check
+electronics,Pi3,-36,24.5,3.2,,,Pi5 official approximate reference drawing; M2.5 with washers and slots/carrier fit check
+electronics,camera0,105,-35,3.2,,,own camera platform standoffs
+electronics,camera1,105,35,3.2,,,own camera platform standoffs
+electronics,camera2,135,-35,3.2,,,own camera platform standoffs
+electronics,camera3,135,35,3.2,,,own camera platform standoffs
+electronics,nucleo0,15,0,,18,3.2,own adaptable carrier; verify screw/edge clearance on supplied item
+electronics,nucleo1,15,68,,18,3.2,own adaptable carrier; verify screw/edge clearance on supplied item
+electronics,nucleo2,90,0,,18,3.2,own adaptable carrier; verify screw/edge clearance on supplied item
+electronics,nucleo3,90,68,,18,3.2,own adaptable carrier; verify screw/edge clearance on supplied item
+electronics,driver0,-100,65,,20,3.2,own adaptable carrier; verify screw/edge clearance on supplied item
+electronics,driver1,-65,65,,20,3.2,own adaptable carrier; verify screw/edge clearance on supplied item
+electronics,driver2,-30,65,,20,3.2,own adaptable carrier; verify screw/edge clearance on supplied item
+tray,column0,-132,-87,4.5,,,own M4 rod grid
+tray,column1,-132,87,4.5,,,own M4 rod grid
+tray,column2,132,-87,4.5,,,own M4 rod grid
+tray,column3,132,87,4.5,,,own M4 rod grid
+tray,payload0,-50,-65,,20,4.5,own adaptable carrier; verify screw/edge clearance on supplied item
+tray,payload1,-50,65,,20,4.5,own adaptable carrier; verify screw/edge clearance on supplied item
+tray,payload2,50,-65,,20,4.5,own adaptable carrier; verify screw/edge clearance on supplied item
+tray,payload3,50,65,,20,4.5,own adaptable carrier; verify screw/edge clearance on supplied item
+motor_shim_left_front,M4a,-16,0,4.5,,,goBILDA1400 32mm pitch
+motor_shim_left_front,M4b,16,0,4.5,,,goBILDA1400 32mm pitch
+motor_shim_left_rear,M4a,-16,0,4.5,,,goBILDA1400 32mm pitch
+motor_shim_left_rear,M4b,16,0,4.5,,,goBILDA1400 32mm pitch
+motor_shim_right_front,M4a,-16,0,4.5,,,goBILDA1400 32mm pitch
+motor_shim_right_front,M4b,16,0,4.5,,,goBILDA1400 32mm pitch
+motor_shim_right_rear,M4a,-16,0,4.5,,,goBILDA1400 32mm pitch
+motor_shim_right_rear,M4b,16,0,4.5,,,goBILDA1400 32mm pitch
+camera_platform,quarter20,10,0,6.8,,,D435 central1/4-20 tripod thread; use6.35mm screw through3mm plate+1mm washer =>2.35mm engagement
+camera_platform,leg0,-15,-35,3.2,,,own M3 standoff
+camera_platform,leg1,-15,35,3.2,,,own M3 standoff
+camera_platform,leg2,15,-35,3.2,,,own M3 standoff
+camera_platform,leg3,15,35,3.2,,,own M3 standoff

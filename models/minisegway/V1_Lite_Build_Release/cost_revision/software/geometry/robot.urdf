@@ -1,0 +1,144 @@
+<robot name="companionbot_v1_design_template">
+  <link name="base_link">
+    <visual name="bottom_plate">
+      <origin xyz="0 0 -0.02" />
+      <geometry>
+        <box size="0.17 0.12 0.004" />
+      </geometry>
+    </visual>
+    <visual name="top_plate">
+      <origin xyz="0 0 0.094" />
+      <geometry>
+        <box size="0.17 0.12 0.004" />
+      </geometry>
+    </visual>
+    <visual name="motor_-1">
+      <origin xyz="0 -0.044 0" />
+      <geometry>
+        <box size="0.025 0.052 0.025" />
+      </geometry>
+    </visual>
+    <visual name="motor_bracket_-1">
+      <origin xyz="0 -0.061 -0.007" />
+      <geometry>
+        <box size="0.032 0.022 0.034" />
+      </geometry>
+    </visual>
+    <visual name="motor_1">
+      <origin xyz="0 0.044 0" />
+      <geometry>
+        <box size="0.025 0.052 0.025" />
+      </geometry>
+    </visual>
+    <visual name="motor_bracket_1">
+      <origin xyz="0 0.061 -0.007" />
+      <geometry>
+        <box size="0.032 0.022 0.034" />
+      </geometry>
+    </visual>
+    <visual name="pi5">
+      <origin xyz="-0.042 0 0.109" />
+      <geometry>
+        <box size="0.085 0.056 0.02" />
+      </geometry>
+    </visual>
+    <visual name="active_cooler">
+      <origin xyz="-0.042 0 0.124" />
+      <geometry>
+        <box size="0.065 0.045 0.018" />
+      </geometry>
+    </visual>
+    <visual name="nucleo_g474re">
+      <origin xyz="0.043 0 0.109" />
+      <geometry>
+        <box size="0.083 0.07 0.02" />
+      </geometry>
+    </visual>
+    <visual name="battery_2s">
+      <origin xyz="0.048 0 -0.008" />
+      <geometry>
+        <box size="0.066 0.04 0.02" />
+      </geometry>
+    </visual>
+    <visual name="dcdc_5v">
+      <origin xyz="-0.055 0 -0.009" />
+      <geometry>
+        <box size="0.032 0.026 0.018" />
+      </geometry>
+    </visual>
+    <visual name="drv8833">
+      <origin xyz="-0.055 0.03 -0.012" />
+      <geometry>
+        <box size="0.0181 0.0155 0.01" />
+      </geometry>
+    </visual>
+    <visual name="imu_gy521">
+      <origin xyz="-0.025 -0.024 -0.01" />
+      <geometry>
+        <box size="0.02 0.016 0.005" />
+      </geometry>
+    </visual>
+    <visual name="four_columns">
+      <origin xyz="0 0 0.037" />
+      <geometry>
+        <box size="0.158 0.108 0.11" />
+      </geometry>
+    </visual>
+    <visual name="fasteners_clips">
+      <origin xyz="0 0 0.05" />
+      <geometry>
+        <box size="0.16 0.11 0.12" />
+      </geometry>
+    </visual>
+    <visual name="harness_connectors">
+      <origin xyz="0 0 0.035" />
+      <geometry>
+        <box size="0.15 0.1 0.1" />
+      </geometry>
+    </visual>
+    <visual name="switch_fuses_cap">
+      <origin xyz="-0.055 -0.042 -0.005" />
+      <geometry>
+        <box size="0.04 0.025 0.025" />
+      </geometry>
+    </visual>
+    <visual name="microSD">
+      <origin xyz="-0.078 0 0.109" />
+      <geometry>
+        <box size="0.015 0.011 0.002" />
+      </geometry>
+    </visual>
+    <visual name="battery_straps_tip_guards">
+      <origin xyz="0 0 0.02" />
+      <geometry>
+        <box size="0.16 0.11 0.1" />
+      </geometry>
+    </visual>
+    <visual name="imu_rigid_standoffs">
+      <origin xyz="-0.025 -0.024 -0.014" />
+      <geometry>
+        <box size="0.025 0.02 0.008" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="imu_link" />
+  <joint name="imu_mount" type="fixed">
+    <parent link="base_link" />
+    <child link="imu_link" />
+    <origin xyz="-0.025 -0.024 -0.01" />
+  </joint>
+  <link name="left_wheel_link" />
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="left_wheel_link" />
+    <origin xyz="0 0.09 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="right_wheel_link" />
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="right_wheel_link" />
+    <origin xyz="0 -0.09 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+</robot>

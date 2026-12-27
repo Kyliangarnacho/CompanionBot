@@ -58,7 +58,15 @@ def load_visual_camera(path=None):
                 or not isinstance(config["offscreen_samples"],int) or not 1<=config["offscreen_samples"]<=8))):
         raise ValueError("invalid_simulation_render_profile")
     expected_focal=config["height"]/2/np.tan(np.deg2rad(fovy)/2)
-    expected=np.array([[expected_focal,0,config["width"]/2],[0,expected_focal,config["height"]/2],[0,0,1]])
+    # Existing legacy profiles retain their historical corner-based K. New
+    # RGB-D profiles explicitly use ROS integer pixel centers, matching GL's
+    # half-pixel raster centers without changing the camera projection.
+    convention=config.get('pixel_center_convention','legacy_image_corner')
+    if convention not in ('legacy_image_corner','ros_integer_pixel_centers'):
+        raise ValueError('unknown_camera_pixel_center_convention')
+    offset=.5 if convention=='ros_integer_pixel_centers' else 0.
+    expected=np.array([[expected_focal,0,config["width"]/2-offset],
+                       [0,expected_focal,config["height"]/2-offset],[0,0,1]])
     if (config["schema_version"]!=1 or matrix.shape!=(3,3) or translation.shape!=(3,)
             or not np.isfinite(matrix).all() or not np.isfinite(translation).all()
             or not np.allclose(matrix.T@matrix,np.eye(3),atol=1e-10)
@@ -136,16 +144,16 @@ class VisualCompanionActor:
     skinning uses the cached original animation at 60 Hz; no per-vertex Python
     skinning or inference-time rendering correction occurs.
     """
-    def __init__(self,model,*,asset_dir=None):
+    def __init__(self,model,*,asset_dir=None,body_prefix="companion_actor_"):
         cache,self.manifest=load_character_assets(asset_dir)
         with np.load(cache/"walking_animation.npz") as animation:
             self.times=animation["time_s"].copy()
             self.positions=animation["positions_native_m"].copy()
             self.rotations=Rotation.from_quat(animation["quaternions_xyzw"].reshape(-1,4)).as_matrix().reshape(len(self.times),-1,3,3)
             self.duration=float(animation["duration_s"])
-        self.mocap_ids=np.array([model.body("companion_actor_bone_"+str(index)).mocapid[0]
+        self.mocap_ids=np.array([model.body(body_prefix+"bone_"+str(index)).mocapid[0]
             for index in range(self.manifest["bones"])],dtype=int)
-        self.collision_id=int(model.body("companion_actor_collision").mocapid[0])
+        self.collision_id=int(model.body(body_prefix+"collision").mocapid[0])
         self.geometry=load_spatial_geometry()
         if (self.mocap_ids<0).any() or self.collision_id<0:
             raise ValueError("character_bones_must_be_native_mocap_bodies")

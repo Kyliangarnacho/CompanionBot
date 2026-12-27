@@ -1,0 +1,10 @@
+{
+  "url": "https://github.com/STMicroelectronics/lsm6dsox-pid",
+  "commit": "2e86793125f7f46b6195fce93a2b3cb76a51e564",
+  "license": "BSD-3-Clause (LICENSE)",
+  "files": {
+    "lsm6dsox_reg.c": "3741ab285c6e597c9033654ffca91146676b5d667615d5d5bef10f4b8d19b438",
+    "lsm6dsox_reg.h": "dc7c9cd41869eae77c96ff18752dc90d38e64c47417bbf42ca70e8c233ccca98",
+    "LICENSE": "b54f36a43cf9b8f6292c8f0f3b4c267ebd59859587e0152c94305bc81dda68bc"
+  }
+}

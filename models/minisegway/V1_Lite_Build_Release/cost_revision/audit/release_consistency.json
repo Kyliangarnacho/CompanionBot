@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-11",
+  "scope": "finite final cost/spec/interface/document consistency; no new physical test or simulation",
+  "passed": true,
+  "checks": {
+    "required_files_exist": true,
+    "A_budget_totals": true,
+    "A_maximum_buy_le2000": true,
+    "A_no_unknown_money_or_all_HOLD": true,
+    "A_unit_times_quantity": true,
+    "B_budget_totals": true,
+    "B_maximum_buy_le2000": true,
+    "B_no_unknown_money_or_all_HOLD": true,
+    "B_unit_times_quantity": true,
+    "BOM_Lite_is_A": true,
+    "readiness_qualification_not_physical": true,
+    "canonical_geometry_matches_CAD_budget": true,
+    "canonical_components_match_CAD_budget": true,
+    "A_firmware_SHA": true,
+    "A_header_canonical_SHA": true,
+    "A_default_DISARMED": true,
+    "A_selected_driver_IMU": true,
+    "A_configuration_source": true,
+    "B_firmware_SHA": true,
+    "B_header_canonical_SHA": true,
+    "B_default_DISARMED": true,
+    "B_selected_driver_IMU": true,
+    "B_configuration_source": true,
+    "firmware_source_hashes_current": true,
+    "cad_manifest.json_SHA": true,
+    "single_nominal_failure_preserved": true,
+    "nominal_source_hashes_current": true,
+    "frozen_core_baseline_and_default_unchanged": true,
+    "profile_matches_exact_configuration": true,
+    "profile_default_safe_no_fake_spatial": true,
+    "geometry_profile_identity": true,
+    "actual_missing_device_gate": true,
+    "current_document_local_links": true,
+    "current_SVG_XML": true
+  },
+  "details": {
+    "budget_A": [
+      "1441",
+      "1712",
+      "2078",
+      "1970"
+    ],
+    "budget_B": [
+      "580",
+      "739",
+      "983",
+      "925"
+    ],
+    "bad_links": [],
+    "local_links_checked": 42
+  }
+}

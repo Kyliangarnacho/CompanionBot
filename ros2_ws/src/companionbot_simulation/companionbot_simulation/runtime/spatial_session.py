@@ -23,7 +23,8 @@ class SpatialSession:
     def __init__(self, output_dir, *, scenario="mixed", duration_s=14., epoch=None,
                  on_frame=None, stop=None, realtime_factor=0., posthoc=None, imu_dropout_at_s=-1.,
                  geometry_config=None, lidar_config=None, world="indoor", world_assets=None,
-                 route_file=None, motion_adapter=None, viewer=False, visual_config=None):
+                 route_file=None, motion_adapter=None, viewer=False, visual_config=None,
+                 rgbd_config=None, on_rgbd=None, timing_trace=None):
         if (scenario not in ("balance", "forward", "turn", "mixed", "pitch", "mapping", "navigation")
                 or world not in ("indoor", "bookstore")
                 or not math.isfinite(duration_s) or not .2 <= duration_s <= (1800 if world == "bookstore" else 300)
@@ -38,7 +39,13 @@ class SpatialSession:
         self.world, self.world_assets = world, world_assets
         self.route_file, self.motion_adapter = route_file, motion_adapter
         self.visual_config, self.visual = visual_config, None
+        self.rgbd_config, self.rgbd, self.on_rgbd = rgbd_config, None, on_rgbd
+        self.rgbd_physics_timing = None
+        if rgbd_config and (world != 'bookstore' or visual_config):
+            raise ValueError('rgbd_requires_bookstore_and_single_visual_source')
         self.current_source_time_s = 0.
+        self.timing_trace = timing_trace
+        self.physics_tick = 0
         if visual_config and (scenario != 'navigation' or world != 'bookstore'
                 or getattr(motion_adapter, 'follow_controller', None) is None):
             raise ValueError('visual_companion_requires_bookstore_and_native_follow_owner')
@@ -60,6 +67,15 @@ class SpatialSession:
         self.pacing_slip_s = 0.
 
     def setup(self, sim):
+        if self.rgbd is not None:
+            self._rgbd_last_physics_step = round(self.duration_s/sim.physics_dt)
+            self.rgbd_physics_timing = {
+                "clock_domain": "host_perf_counter", "source_epoch": self.epoch,
+                "requested_physics_steps": self._rgbd_last_physics_step,
+                "physics_dt_s": sim.physics_dt, "first": None, "last": None,
+                "window": "after first and final physics callback including existing host pacing; excludes model setup and shutdown",
+                "sampling": "two boundary perf_counter reads only; no per-tick host clock sampling"}
+            self.rgbd.setup(sim)
         if self.visual is not None:
             self.visual.setup(sim)
         if self.viewer_requested:
@@ -94,6 +110,11 @@ class SpatialSession:
 
     def physics_step(self, sim):
         self.current_source_time_s = float(sim.data.time)
+        self.physics_tick = sim.step_index
+        if self.timing_trace is not None and sim.step_index % 20 == 0:
+            self.timing_trace.record("physics_output", self.sequence, round(sim.data.time*1e9), sim.step_index)
+        if self.rgbd is not None:
+            self.rgbd.physics_step(sim)
         if self.visual is not None:
             self.visual.physics_step(sim)
         if self.viewer is not None and sim.step_index % 50 == 0:
@@ -116,6 +137,9 @@ class SpatialSession:
             if now - due > .02/self.factor:
                 self.started += now - due
                 self.pacing_slip_s += now - due
+                if self.timing_trace is not None:
+                    self.timing_trace.record("pacing_slip", self.sequence, round(sim.data.time*1e9),
+                        sim.step_index, round((now-due)*1e9))
                 due = now
             delay = due - now
             if delay > 0:
@@ -123,6 +147,27 @@ class SpatialSession:
                     time.sleep(delay)
                 else:
                     self.stop.wait(delay)
+        if self.rgbd_physics_timing is not None:
+            if sim.step_index == 1:
+                self.rgbd_physics_timing["first"] = {
+                    "physics_step": sim.step_index, "source_time_s": float(sim.data.time),
+                    "host_time_s": time.perf_counter()}
+            elif sim.step_index == self._rgbd_last_physics_step:
+                self.rgbd_physics_timing["last"] = {
+                    "physics_step": sim.step_index, "source_time_s": float(sim.data.time),
+                    "host_time_s": time.perf_counter()}
+
+    def write_rgbd_physics_timing(self):
+        if self.rgbd_physics_timing is None:
+            return
+        result = dict(self.rgbd_physics_timing)
+        first, last = result["first"], result["last"]
+        result["complete_boundary_coverage"] = first is not None and last is not None
+        if result["complete_boundary_coverage"]:
+            result["source_elapsed_s"] = last["source_time_s"]-first["source_time_s"]
+            result["host_elapsed_s"] = last["host_time_s"]-first["host_time_s"]
+            result["real_time_factor"] = result["source_elapsed_s"]/result["host_elapsed_s"]
+        (self.output_dir/'rgbd_physics_timing.json').write_text(json.dumps(result, indent=2)+'\n')
 
     def output(self, context):
         if not hasattr(self, "last_attitude"):
@@ -172,8 +217,12 @@ class SpatialSession:
                 valid, readout.imu_stale, True)
         if self.visual is not None:
             self.visual.observe(context, sensors_valid=valid, control_sequence=self.sequence)
+        if self.rgbd is not None:
+            self.rgbd.observe(context, sensors_valid=valid, control_sequence=self.sequence)
         if sample is None:
             return {}
+        if self.timing_trace is not None:
+            self.timing_trace.record("snapshot_created", self.sequence, round(sample.time_s*1e9), self.physics_tick)
         frame = {"state": sample, "accel_ros": tuple(map(float, accel_ros)),
                  "gyro_ros": tuple(map(float, gyro_ros)), "scan": self.scan,
                  "received_at_s": time.perf_counter()}
@@ -209,6 +258,13 @@ class SpatialSession:
                 epoch=self.epoch,adapter=self.motion_adapter,source_now=lambda:self.current_source_time_s)
             self._cleanup.callback(self.visual.close)
             model = self.visual.prepare_model(model,self.output_dir/'visual_model.xml')
+        if self.rgbd_config:
+            from companionbot_simulation.runtime.rgbd import RGBDSession
+            self.rgbd = RGBDSession(self.rgbd_config, self.output_dir/'rgbd',
+                epoch=self.epoch, on_frame=self.on_rgbd)
+            self._cleanup.callback(self.rgbd.close)
+            self._cleanup.callback(self.write_rgbd_physics_timing)
+            model = self.rgbd.prepare_model(model, self.output_dir/'rgbd_model.xml')
         scenario = copy.deepcopy(baseline.MIXED_SCENARIO)
         scenario["name"], scenario["duration_s"] = "spatial_" + self.scenario, self.duration_s
         if self.scenario in ("balance", "pitch", "turn", "navigation"):
@@ -226,6 +282,7 @@ class SpatialSession:
             "viewer_requested": self.viewer_requested,
             "route_file": str(self.route_file) if self.route_file else None,
             "visual_config": str(self.visual_config) if self.visual_config else None,
+            "rgbd_config": str(self.rgbd_config) if self.rgbd_config else None,
             "allocation_policy": "finite_mapping_cyclic_gc_deferred" if self.scenario in ("mapping", "navigation") else "unchanged",
             "Q_actuator": False, "hardware_execution_ready": False}, indent=2) + "\n")
         yaw = common[0]["yaw"]

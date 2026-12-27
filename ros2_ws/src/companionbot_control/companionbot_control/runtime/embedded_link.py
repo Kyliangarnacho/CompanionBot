@@ -101,3 +101,23 @@ def decode_status(frame):
         "allocated_wheels_nm": values[16:18], "actual_wheels_nm": values[18:20],
         "rejection_reason_counts": dict(zip(("ok", "invalid", "epoch_or_session", "stale",
             "capacity", "sequence", "underrun", "state"), struct.unpack_from("<8I", frame.payload, 112)))}
+
+
+def decode_sensor_status(frame):
+    """Versioned read-only DTO. Electrical current/duty are never actual Nm."""
+    if frame.kind != 129 or len(frame.payload) != 128:
+        raise ValueError("expected v1 hardware sensor extension (wire v2 type 129)")
+    schema, flags, horizon, sample, available = struct.unpack_from("<IIQQQ", frame.payload)
+    if schema != 1:
+        raise ValueError("unsupported hardware sensor schema")
+    values = struct.unpack_from("<19fI4f", frame.payload, 32)
+    return {"schema_version": schema, "session_id": frame.session_id, "sequence": frame.sequence_id,
+            "control_tick": frame.control_tick, "flags": flags, "control_horizon_us": horizon,
+            "imu_drdy_us": sample, "imu_available_us": available,
+            "accel_ros_m_s2": values[0:3], "gyro_ros_rad_s": values[3:6],
+            "wheel_relative_angle_rad": values[6:8], "wheel_relative_rate_rad_s": values[8:10],
+            "roll_rad": values[10], "roll_rate_rad_s": values[11], "navigation_yaw_rad": values[12],
+            "navigation_yaw_rate_rad_s": values[13], "bus_voltage_v": values[14],
+            "motor_current_a": values[15:17], "duty": values[17:19], "board_faults": values[19],
+            "path_distance_m": values[20], "velocity_m_s": values[21], "pitch_rad": values[22],
+            "pitch_rate_rad_s": values[23], "actual_torque_available": False}

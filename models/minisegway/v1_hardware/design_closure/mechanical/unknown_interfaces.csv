@@ -1,0 +1,18 @@
+interface_id,scope,status,release_requirement
+MOTOR_DATUM,4753 gearbox face/boss/free-shaft-root datum and 7mm eccentric orientation,not released; old y95 ambiguity,Use official0J1735 and explicit assembled datum; no guessed bracket hole translation
+MOTOR_BRACKET,"1995 mounting bottom/face, screw engagement and axial hub seating",not released,"3xM3 pitch14.8 known, bracket thickness6.5, gear engagement<=3mm; full stack release absent"
+WHEEL_LOAD,"4753 output bearing,1435 disc/tire and1999 reversing hub torque",A_REJECT,Manufacturer practical radial/axial advice1-1.5kgf; wheel1g>2.28kgf; no wheel/tire fatigue rating
+B_SUPPORT,"Independent shaft,2x626,MOM15 coupling",evaluated_stack_REJECT,Existing220mm track cannot fit the evaluated serial stack; no third candidate
+STACK_JOINT,Four plate corner M4 columns and joints,design positions only,"Select threaded standoff/column exact SKU, bending and drop load before release"
+IMU_CARRIER,4438 rigid41.5mm stand and breakout mounting,not released,Preserve source orientation; actual board/hole and SPI strain relief required
+CONVERTER_MOUNT,"SD50A5 mounting screws, terminal cover/cable bends",not released,"OEM side mount interfaces, earth/insulation and thermal clearance required"
+BATTERY_RESTRAINT,"BLF1206A pouch support cradle,strap and abrasion protection",draft strap slots only,No screw through pouch; strap certified loads and removal sequence required
+PI_DATUM,Pi5 58x49 reference mounting footprint,reference_HOLD,OEM PDF forbids using approximate dimensions as production data; verify actual revision/cable/cooler
+NUCLEO_CARRIER,MB1367G474RE carrier and USB/morpho keepouts,not released,Actual revision mounting/clamping plus solder/underside clearances
+DRIVER_CARRIER,Driver and regenerative clamp mounting,not released,Electrical candidate selection and heat/terminal cover require final outline
+RELAY_ESTOP,"Relay sockets,master and reset/E-stop panel",not released,Exact socket terminal maps/panel thickness/contact spacing and actuation clearances
+D435_BRACKET,"Camera1/4-20/M3 thread datum,tripod screw penetration and USBstrain",not released,Manufacturer version dimensional/CAD and permitted thread depth required; no guessed hole
+LIDAR_MAST,"A1M8 support mounting,mast joint,scan and payload occlusion",not released,Actual model bottom-hole datum and optical scan height required
+PAYLOAD_RESTRAINT,"0.25kg,120x120x80 secured payload",draft strap slots only,Exact strap and tipping retention/CG offset must be qualified
+GUARD_CATCH,Fall protection and rigid catch frame,not released,Base corner reaches floor at~9deg; sensors/hand safety not provided by controller
+HARNESS,"Cable clamps,grommets,USB bend radii and routing",not released,Wire/connector selection owned by electrical closure; physical interference remains open

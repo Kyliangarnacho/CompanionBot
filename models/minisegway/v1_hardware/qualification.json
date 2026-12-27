@@ -1,0 +1,69 @@
+{
+  "schema_version": 3,
+  "project": "CompanionBot V1 Build & Run Integration",
+  "candidate": "v1-build-run-r1",
+  "DESIGN_READY": false,
+  "SOFTWARE_READY": false,
+  "HARDWARE_VERIFIED": false,
+  "procurement_release": "HOLD",
+  "motion_release": "HOLD",
+  "engineering_goal_complete": false,
+  "readiness_definition": {
+    "DESIGN_READY": "Complete manufacturing/mounting and power/protection interfaces released",
+    "SOFTWARE_READY": "Deployable target-qualified runtime; host software integration alone is insufficient",
+    "HARDWARE_VERIFIED": "Real assembly, flash/readback, sensor/timing, power/safety and protected motion measurements"
+  },
+  "implemented": {
+    "independent_load_bearing_axle_dimensioned": true,
+    "manufactured_parts_step_dxf": 9,
+    "assembly_main_component_envelope_solids": 54,
+    "track_m": 0.3126,
+    "driver": "Pololu4035 DRV8874 modified REF3318",
+    "G474_board_io_driver_migrated": true,
+    "bounded_local_maintenance_implemented": true,
+    "same_motion_authority_producer_uart_integrated": true,
+    "real_feedback_spatial_adapter_implemented": true,
+    "ARM_firmware_release_packaged": true,
+    "hardware_profile_defaults_disarmed": true
+  },
+  "design_blockers": [
+    "PI_5V_WINDOW: prior SD-50A-5/TPS259470L protection window rejected; no released replacement protection circuit.",
+    "REGEN_SOA: Pololu3778 pulse SOA and full-battery BMS energy absorption not guaranteed.",
+    "USB_FAN_BUDGET: 1.8A budget exceeds 1.6A shared USB/fan assumption; no qualified powered-hub solution.",
+    "DRV_PROTECTION: modified4035 static current threshold calculated; dynamic peak/thermal/current scaling unverified.",
+    "MECH_LOAD_LIFE/FRAME: independent axle geometry exists; bearing-unit/wheel load life, shaft clamp slip, frame/fastener/cable checks incomplete.",
+    "MOUNT_AND_LOOM: LiDAR mast/bottom holes, D435 thread depth, Nucleo edge clamps, safety panel and some connector mating faces unresolved."
+  ],
+  "software_blockers": [
+    "Pi5 native ARM64 dependencies/official drivers/build/deployment not executed.",
+    "Qualified physical source-time, measured geometry/extrinsics and scan-to-navigation timing remain unavailable.",
+    "Complete formal Agent through real-device hardware graph not physically verified; PTY enters the original NavigationControl service boundary.",
+    "Physical FOLLOW observation qualification remains unavailable; no entity FOLLOW release."
+  ],
+  "hardware_blockers": [
+    "No real devices, flash/readback, power-on, sensor, motor or assembly measurements.",
+    "No measured ADC/IPROPI/current/torque/polarity, emergency-stop/regen/thermal or MCU clock/WCET evidence.",
+    "No protected physical balance or load test."
+  ],
+  "checks": {
+    "host_C99_UART_integration": "build_run/pi/e2e_fixture_corrected/summary.json",
+    "missing_devices_disarmed": "build_run/pi/no_devices/hardware_preflight.json",
+    "firmware": "build_run/firmware/validation_summary.json",
+    "hardware_artifacts": "build_run/hardware_artifact_check.json",
+    "initial_regression": "build_run/regression/summary.json",
+    "pi_final": "build_run/pi/validation_summary.json",
+    "unit_regression": "build_run/audit/production_regression.xml"
+  },
+  "remaining_interfaces": {
+    "mechanical": "build_run/mechanical/remaining_interfaces.json",
+    "electrical": "build_run/electrical/release_status.json"
+  },
+  "retained_history": {
+    "prior_qualification_exact_copy": "build_run/audit/prior_documents/qualification.json",
+    "hardware_ready_original": "design_closure/audit/prior_documents/qualification.json",
+    "dynamics": "design_closure/dynamics/",
+    "no_new_controller_synthesis_or_dynamics_runs": true,
+    "all_prior_failures_retained": true
+  },
+  "prohibited_actions_performed": false
+}

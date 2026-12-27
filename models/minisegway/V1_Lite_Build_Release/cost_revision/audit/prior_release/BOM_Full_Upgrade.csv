@@ -1,0 +1,5 @@
+﻿id,name_model,quantity,platform_shop,product_url,sku_options,price_stock_status,compatibility_and_check,query_date,unit_price_cny_observed,shipping_cny,upgrade_delta_cny,included_in_lite_budget,HARDWARE_VERIFIED
+F01,RealSense D435,1,RS中国,https://www.rsonline.cn/web/p/depth-cameras/1720981,82635AWGDVKPRQ;D435非D435i,待人工确认,USB3数据线/序列号/firmware/实际深度;非Lite首批,2026-11-06,,,,false,false
+F02,SLAMTEC RPLIDAR A1M8套件,1,微雪官网,https://www.waveshare.net/shop/RPLIDAR-A1.htm,需含USB适配器及电机线;具体修订待核,待人工确认,115200协议/scan/USB枚举;旧498/582/900不是当前报价,2026-11-06,,,,false,false
+F03,Full传感器支架与USB3线束,1,未锁定国内店铺,,按D435/A1实物安装和线长,待人工确认,避开轮体/雷达视场;设备姿态时间戳及外参不自动合格,2026-11-06,,,,false,false
+F04,Full额外5V及USB负载供电增量,1,未锁定国内店铺,,按新增传感器实际功耗及电源额定,待人工确认,Lite余量不能假定满足D435+LiDAR;需完整成本差额而非只买传感器,2026-11-06,,,,false,false

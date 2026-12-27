@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "project": "Social Perception and Human-Aware Navigation V1",
+  "scope": "Simulation and host software only; engineering acceptance targets, not hardware or universal human-comfort certification",
+  "status": "preregistered_design_not_motion_qualified",
+  "formal_social_motion_qualified": false,
+  "qualification_reasons": [
+    "Gate 0 must pass on the fixed final software/configuration before formal SOCIAL motion",
+    "Prior valid-observation freshness coverage and direction uncertainty are insufficient",
+    "No verified social-unavailable to existing Supervisor/MotionAuthority wait integration yet",
+    "Dynamic-scene geometry preflight and independent physical evaluation not executed"
+  ],
+  "freeze_policy": {
+    "thresholds_defined_before_formal_paired_trials": true,
+    "result_values": null,
+    "retain_all_success_failure_and_aborted_trials": true,
+    "threshold_change_requires_explicit_new_experiment_and_preserved_old_results": true,
+    "existing_native_slam_nav2_mcu_limits": "unchanged; existing verifiers remain canonical, including known failed strict SAFETY time parity",
+    "no_lowering_physical_obstacle_or_safety_clearance": true
+  },
+  "gate0": {
+    "required_independent_clean_starts": 10,
+    "minimum_combined_duration_each_s": 30.0,
+    "fixed_software_and_configuration_hashes": true,
+    "normal_initialization_runtime_and_shutdown_required": true,
+    "unexplained_time_reversal_or_gap_count_max": 0,
+    "tf_authority_conflicts_max": 0,
+    "unexpected_motion_grants_max": 0,
+    "original_spatial_adjacent_header_limit_ns": 120000000,
+    "epsilons_or_deadline_relaxation_forbidden": true
+  },
+  "layer_software_and_shadow": {
+    "source_and_wall_age_limit_s": 0.2,
+    "age_origin": "original RGB-D acquisition; never rearmed at callback or costmap update",
+    "wrong_epoch_clock_sequence_tf_position_anchor_rejection_required": true,
+    "full_array_replaces_old_people": true,
+    "stale_restart_empty_invalid_and_rolling_window_clear_required": true,
+    "old_social_cost_after_first_following_costmap_update_max": 0,
+    "lethal_inscribed_and_unknown_cells_lowered_max": 0,
+    "social_cost_max": 252,
+    "shadow_master_grid_differences_max": 0,
+    "motion_output_publishers_max": 0,
+    "default_allow_directional": false,
+    "direction_qualification": {
+      "speed_must_exceed_sigma_max_factor": 3.0,
+      "minimum_new_contiguous_valid_observations": 4,
+      "any_missing_or_invalid_id_resets_direction_qualification": true,
+      "real_recording_direction_validation_required_before_enable": true,
+      "engineering_covariance_is_not_calibrated_probability": true
+    },
+    "maximum_layer_compute_p95_ms": 2.0,
+    "maximum_layer_compute_p99_ms": 5.0,
+    "compute_budget_basis": "2% and 5% of the unchanged 100ms local costmap period; separately report all maxima and overruns",
+    "maximum_added_process_rss_mib": 64.0,
+    "maximum_added_cpu_one_core_percentage_points": 10.0,
+    "resource_comparison": "same full perception/diagnostics configuration, layer inactive versus shadow/active; summed RSS explicitly marked as potentially double-counting shared pages"
+  },
+  "observation_motion_qualification": {
+    "source_age_hard_max_s": 0.2,
+    "comparable_wall_age_hard_max_s": 0.2,
+    "minimum_fresh_costmap_cycle_fraction_per_visible_person": 0.95,
+    "freshness_fraction_basis": "after explicit startup readiness, at actual costmap update times, over independently post-hoc visibility-qualified intervals; no zero-person frames counted as observed-person coverage",
+    "report_valid_position_hz_not_nominal_camera_hz": true,
+    "report_per_id_gap_p50_p95_p99_and_max": true,
+    "report_age_p50_p95_p99_rejections_and_startup_unavailability": true,
+    "proven_relative_speed_envelope_and_braking_trace_required": true,
+    "certified_maximum_relative_speed_m_s": null,
+    "social_unavailable_requires_existing_authority_wait_for_social_required_tasks": true,
+    "unavailable_is_not_successful_social_navigation": true
+  },
+  "paired_trials": {
+    "modes": ["BASELINE", "SOCIAL"],
+    "physical_repetitions_per_scenario_and_seed": 3,
+    "fixed_seeds": [42],
+    "paired_world_map_start_actor_script_sensor_control_hashes_required": true,
+    "baseline_has_same_perception_workload_but_social_merge_disabled": true,
+    "same_nav2_smac2d_rpp_and_motion_limits": true,
+    "outcome_includes_all_failures_cancellations_waits_and_timeouts": true,
+    "social_motion_trials_enabled": false
+  },
+  "physical_safety": {
+    "person_collision_events_max": 0,
+    "static_obstacle_contact_events_max": 0,
+    "unexpected_mcu_safety_takeovers_max": 0,
+    "old_authority_or_reference_reactivation_events_max": 0,
+    "all_original_control_reference_deadline_and_mcu_gates_must_pass": true,
+    "completion_position_after_3s_max_m": 0.15,
+    "completion_yaw_after_3s_max_rad": 0.2,
+    "distance_definition": "independent post-hoc robot collision geometry to person collision geometry; visual posed-skin distance separately identified",
+    "missing_actual_actuator_feedback": "unavailable, never successful zero output"
+  },
+  "social_value": {
+    "personal_space_surface_clearance_target_m": 0.6,
+    "target_interpretation": "V1 engineering preference for physical surface clearance, about three seconds of nominal 0.20m/s travel; not a reconstructed body-centre radius or universal human preference",
+    "personal_space_entry_debounce_s": 0.1,
+    "invasion_time_definition": "integral of independent physical surface clearance below 0.6m over the complete encounter including waits and failures",
+    "minimum_total_invasion_time_reduction_fraction": 0.2,
+    "minimum_distinct_scenarios_with_reduction": 2,
+    "nonzero_baseline_invasion_required_for_reduction_ratio": true,
+    "no_scenario_selection_after_observing_outcomes": true,
+    "mission_completion_rate_social_must_be_at_least_baseline": true,
+    "all_expected_missions_or_safety_fault_outcomes_must_be_reported": true,
+    "maximum_completed_pair_time_ratio_social_to_baseline": 1.5,
+    "maximum_completed_pair_path_length_ratio_social_to_baseline": 1.5,
+    "tradeoff_basis": "permit up to 50% time/path overhead for courtesy; exceeding the bound is retained as an explicit tradeoff failure, not hidden by aggregate success",
+    "report_minimum_p05_p50_p95_person_clearance_m": true,
+    "report_early_slowdown_wait_start_and_duration": true,
+    "report_velocity_angular_velocity_acceleration_changes_and_oscillation": true,
+    "unnecessary_emergency_stops_max": 0,
+    "hesitation_definition": "three or more non-goal stop/resume cycles within 5s, with threshold speed 0.02m/s and minimum episode length 0.3s",
+    "additional_hesitation_events_social_over_baseline_max_per_trial": 1,
+    "minimum_physics_rtf_social_to_baseline_ratio": 0.95,
+    "all_existing_runtime_performance_limits_still_apply": true
+  },
+  "no_person_equivalence": {
+    "merged_master_costmap_cell_differences_max": 0,
+    "same_nav2_parameters_except_social_selection": true,
+    "same_task_outcome_and_original_physical_tolerances_required": true,
+    "maximum_task_time_relative_difference": 0.05,
+    "maximum_path_length_relative_difference": 0.05,
+    "maximum_peak_summed_rss_relative_difference": 0.05,
+    "basis": "cell-level exact equality is the primary software claim; finite host scheduling may change physical time/resource samples, which must remain within a separately declared 5% budget"
+  },
+  "not_certified": [
+    "D435 hardware accuracy synchronization and device-clock mapping",
+    "Pi5 sustained resource and thermal capacity",
+    "STM32 physical IO motor output and real braking",
+    "Human body centre permanent identity or intent",
+    "Sudden person entry inside the physical stopping envelope",
+    "GUI human validation",
+    "Unmodified historical strict SAFETY-time parity"
+  ]
+}

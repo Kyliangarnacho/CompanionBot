@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "status": "fixed_candidate_design_blocked_before_formal_motion",
+  "executed_formal_paired_trials": 0,
+  "motion_qualification": false,
+  "important_scope": "This is a deterministic scenario specification, not an executable crowd system or evidence of scene feasibility/success. Candidate actor routes require static-geometry and encounter preflight before any paired trial; all failures retained.",
+  "world": "existing AWS Bookstore",
+  "world_commit": "f5a2aaacd5418f9ecfa30f79e788856417f17c13",
+  "map_version": "b48c61b3b2bf76d5",
+  "initial_robot_pose": "existing known simulation dock; original AMCL initialization, no runtime GT localization",
+  "camera": "same existing 640x480 8Hz ideal RGB-D configuration in both modes",
+  "actor_asset": "existing Gazebo walking asset; independent instances, no permanent identity claim",
+  "actor_coordinate_frame": "ROS Bookstore world axes used by the existing simulator adapter; these scripts drive actors only and are never a planner input",
+  "interpolation": "existing RGBDSession piecewise-linear position and unwrapped yaw interpolation, 16ms actor update; no future-trajectory feed to perception/Nav2",
+  "robot_task": "existing Agent/Supervisor destination_id through actual Nav2 action; issue after the same explicit readiness condition in both modes",
+  "seeds": [42],
+  "replications": 3,
+  "same_pair_configuration": [
+    "world and map hashes",
+    "plant and physical contacts",
+    "RGB-D and LiDAR configurations",
+    "initial robot and actor states",
+    "actor script release relative to task issuance",
+    "random seed",
+    "Smac2D RPP BT and footprint",
+    "original velocity acceleration jerk ReferenceBlock and MCU gates",
+    "perception and diagnostic workload"
+  ],
+  "geometry_preflight_required": {
+    "candidate_actor_routes_static_collision_free": true,
+    "full_actor_collision_geometry_and_animation_checked": true,
+    "planned_encounter_occurs_in_camera_coverage": true,
+    "human_robot_real_contact_and_posthoc_distance_logs_available": true,
+    "no_claim_that_candidate_aisle_width_is_already_measured": true,
+    "if_preflight_fails": "retain failure and mark scenario blocked; any changed route becomes a separately frozen design before viewing paired outcomes"
+  },
+  "scenarios": [
+    {
+      "id": "single_head_on",
+      "status": "planned_blocked",
+      "destination_id": "service_desk",
+      "maximum_duration_s": 90,
+      "purpose": "One person approaches along the existing successful dock-to-service-desk corridor; evaluate speed preference and yielding without assuming directional tracking.",
+      "actor_routes_task_relative": [
+        {"name": "walker_a", "route": [
+          {"time_s": 0, "position_ros_m": [0.0, 2.4, 0.0], "yaw_rad": -1.5707963267948966},
+          {"time_s": 4, "position_ros_m": [0.0, 2.4, 0.0], "yaw_rad": -1.5707963267948966},
+          {"time_s": 15, "position_ros_m": [0.0, 0.2, 0.0], "yaw_rad": -1.5707963267948966},
+          {"time_s": 90, "position_ros_m": [0.0, 0.2, 0.0], "yaw_rad": -1.5707963267948966}
+        ]}
+      ],
+      "nominal_person_translation_speed_m_s": 0.2
+    },
+    {
+      "id": "single_crossing",
+      "status": "planned_blocked",
+      "destination_id": "service_desk",
+      "maximum_duration_s": 90,
+      "purpose": "One person traverses the route laterally with the same fixed timing for both modes; preserve any non-encounter or failed-encounter result.",
+      "actor_routes_task_relative": [
+        {"name": "walker_a", "route": [
+          {"time_s": 0, "position_ros_m": [-0.9, 1.4, 0.0], "yaw_rad": 0.0},
+          {"time_s": 8, "position_ros_m": [-0.9, 1.4, 0.0], "yaw_rad": 0.0},
+          {"time_s": 14, "position_ros_m": [0.9, 1.4, 0.0], "yaw_rad": 0.0},
+          {"time_s": 90, "position_ros_m": [0.9, 1.4, 0.0], "yaw_rad": 0.0}
+        ]}
+      ],
+      "nominal_person_translation_speed_m_s": 0.3
+    },
+    {
+      "id": "stationary_at_shelf",
+      "status": "planned_blocked",
+      "destination_id": "bookshelf_west",
+      "maximum_duration_s": 120,
+      "purpose": "A stationary person near the existing west-shelf destination; no heading preference may be invented from position or visibility.",
+      "actor_routes_task_relative": [
+        {"name": "walker_a", "route": [
+          {"time_s": 0, "position_ros_m": [-3.3, -2.7, 0.0], "yaw_rad": 0.0},
+          {"time_s": 120, "position_ros_m": [-3.3, -2.7, 0.0], "yaw_rad": 0.0}
+        ]}
+      ],
+      "nominal_person_translation_speed_m_s": 0.0,
+      "additional_preflight": "verify this candidate actually faces the original shelf and leaves the original collision footprint unchanged; current coordinates are not a measured shelf-surface claim"
+    },
+    {
+      "id": "two_crossing_occlusion",
+      "status": "planned_blocked",
+      "destination_id": "service_desk",
+      "maximum_duration_s": 90,
+      "purpose": "Two same-asset instances cross in opposite directions with temporary image overlap; inspect rejection/ID changes without continuing unproved tracks.",
+      "actor_routes_task_relative": [
+        {"name": "walker_a", "route": [
+          {"time_s": 0, "position_ros_m": [-0.9, 1.35, 0.0], "yaw_rad": 0.0},
+          {"time_s": 8, "position_ros_m": [-0.9, 1.35, 0.0], "yaw_rad": 0.0},
+          {"time_s": 14, "position_ros_m": [0.9, 1.35, 0.0], "yaw_rad": 0.0},
+          {"time_s": 90, "position_ros_m": [0.9, 1.35, 0.0], "yaw_rad": 0.0}
+        ]},
+        {"name": "walker_b", "route": [
+          {"time_s": 0, "position_ros_m": [0.9, 1.85, 0.0], "yaw_rad": 3.141592653589793},
+          {"time_s": 8, "position_ros_m": [0.9, 1.85, 0.0], "yaw_rad": 3.141592653589793},
+          {"time_s": 14, "position_ros_m": [-0.9, 1.85, 0.0], "yaw_rad": 3.141592653589793},
+          {"time_s": 90, "position_ros_m": [-0.9, 1.85, 0.0], "yaw_rad": 3.141592653589793}
+        ]}
+      ],
+      "nominal_person_translation_speed_m_s": 0.3,
+      "additional_preflight": "verify actual camera occlusion and actor-to-actor clearance; semantic case is blocked if overlap/occlusion does not occur"
+    },
+    {
+      "id": "temporary_narrow_aisle_blockage",
+      "status": "planned_blocked",
+      "destination_id": "service_desk",
+      "maximum_duration_s": 120,
+      "purpose": "Wait for a temporary person blockage then complete through the same physical aisle; no controller or MCU recovery authority added.",
+      "actor_routes_task_relative": [
+        {"name": "walker_a", "route": [
+          {"time_s": 0, "position_ros_m": [0.0, 1.5, 0.0], "yaw_rad": 0.0},
+          {"time_s": 15, "position_ros_m": [0.0, 1.5, 0.0], "yaw_rad": 0.0},
+          {"time_s": 21, "position_ros_m": [1.2, 1.5, 0.0], "yaw_rad": 0.0},
+          {"time_s": 120, "position_ros_m": [1.2, 1.5, 0.0], "yaw_rad": 0.0}
+        ]}
+      ],
+      "nominal_person_translation_speed_m_s": 0.2,
+      "additional_preflight": "measure the actual free aisle width and prove it meets the narrow single-file encounter definition; the candidate is not asserted narrow from its coordinates"
+    },
+    {
+      "id": "person_leaves_clear_old_cost",
+      "status": "planned_blocked",
+      "destination_id": "service_desk",
+      "maximum_duration_s": 90,
+      "purpose": "Person leaves the initially relevant route; old social bounds must clear at TTL/next update while real obstacles remain.",
+      "actor_routes_task_relative": [
+        {"name": "walker_a", "route": [
+          {"time_s": 0, "position_ros_m": [0.0, 1.5, 0.0], "yaw_rad": 0.0},
+          {"time_s": 7, "position_ros_m": [0.0, 1.5, 0.0], "yaw_rad": 0.0},
+          {"time_s": 13, "position_ros_m": [1.8, 1.5, 0.0], "yaw_rad": 0.0},
+          {"time_s": 90, "position_ros_m": [1.8, 1.5, 0.0], "yaw_rad": 0.0}
+        ]}
+      ],
+      "nominal_person_translation_speed_m_s": 0.3
+    },
+    {
+      "id": "observation_faults",
+      "status": "planned_blocked",
+      "destination_id": "service_desk",
+      "maximum_duration_s": 90,
+      "purpose": "Same physical crossing; separate one-fault-at-a-time variants verify source loss, ID reappearance and invalid position. Software fixtures are separately labelled and cannot count as physical runs.",
+      "actor_script_ref": "single_crossing",
+      "variants": [
+        {"id": "source_dropout", "start_s": 10.0, "duration_s": 1.0, "fault": "stop observation delivery without rewriting source time or manufacturing positions"},
+        {"id": "track_id_change", "start_s": 10.0, "fault": "explicit new temporary ID; no old directional history may survive"},
+        {"id": "position_invalid", "start_s": 10.0, "duration_s": 1.0, "fault": "same geometry with explicitly position_invalid observation; old position must clear"}
+      ],
+      "fault_injector_implemented": false,
+      "expected_social_required_task_outcome": "existing authority waits/revokes as defined by verified integration; no automatic restoration from experimental visual input",
+      "mission_completion_ratio_population": false
+    },
+    {
+      "id": "no_people_baseline_equivalence",
+      "status": "planned_blocked",
+      "destination_id": "service_desk",
+      "maximum_duration_s": 90,
+      "purpose": "Same RGB-D and perception workload with no people; enabled social layer contributes no cells and preserves original geometry navigation.",
+      "actor_routes_task_relative": [],
+      "additional_preflight": "existing RGBDSession/prepare_rgbd_model require at least one actor; explicit zero-actor source support must be implemented and tested before this run. Render-OFF is not an equivalent no-person comparison."
+    }
+  ],
+  "required_raw_outputs_per_trial": [
+    "source/configuration/install ELF and Python hashes",
+    "standard RGB-D counts and detector/person typed recorder",
+    "layer rejection/status/TTL/update clearing/compute records",
+    "TF source-time and actual publisher provenance",
+    "Nav2 actions planned paths and controller commands",
+    "MotionAuthority grants cancellations wait and rejection reasons",
+    "requested limited allocated and actual-or-unavailable actuator outputs",
+    "ReferenceBlock times and MCU safety history",
+    "full frozen control and robot physical truth history",
+    "person collision geometry/posed skin and actor motion posthoc only",
+    "collision contacts and geometric clearance time series",
+    "process tree CPU/RSS costmap computation and physics RTF",
+    "all failed attempts and paired evaluation without cherry-picking"
+  ]
+}

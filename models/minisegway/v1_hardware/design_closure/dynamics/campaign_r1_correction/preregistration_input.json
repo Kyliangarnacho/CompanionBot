@@ -1,0 +1,137 @@
+{
+  "version": "v1-balance-closure-r1",
+  "registration_before_synthesis_and_campaign": true,
+  "controller_synthesis_limit": 1,
+  "parameter_correction_limit": 1,
+  "parameter_corrections_used": 1,
+  "Q_R": "unchanged models/minisegway/lqr_baseline_config.json",
+  "physics_dt_s": 0.001,
+  "control_dt_s": 0.002,
+  "duration_s": 8,
+  "initial_pitch_deg": [
+    0,
+    -2,
+    2,
+    -5,
+    5
+  ],
+  "rated_payload_kg": [
+    0,
+    0.25
+  ],
+  "stress_payload_kg": [
+    1
+  ],
+  "profiles": [
+    {
+      "id": "nominal"
+    },
+    {
+      "id": "low_supply",
+      "bus_v": 11.8
+    },
+    {
+      "id": "hot_low_efficiency",
+      "R_scale": 1.3,
+      "efficiency": 0.55,
+      "Ke_scale": 1.1
+    },
+    {
+      "id": "cold_high_torque",
+      "R_scale": 0.85,
+      "efficiency": 0.8,
+      "Ke_scale": 0.9
+    },
+    {
+      "id": "mass_inertia_high",
+      "mass_scale": 1.15,
+      "inertia_scale": 1.3,
+      "height_scale": 1.1
+    },
+    {
+      "id": "rotor_inertia_high",
+      "armature": 0.003
+    },
+    {
+      "id": "low_friction",
+      "friction": 0.4
+    },
+    {
+      "id": "delayed_noisy",
+      "delay_ticks": 2,
+      "accel_sigma": 0.03,
+      "gyro_sigma": 0.003,
+      "gyro_bias": 0.002,
+      "inductance_h": 0.003
+    },
+    {
+      "id": "payload_front",
+      "payload_x_m": 0.03
+    },
+    {
+      "id": "payload_rear",
+      "payload_x_m": -0.03
+    },
+    {
+      "id": "drv8874_min_trip",
+      "hard_trip_a": 1.1
+    },
+    {
+      "id": "combined_adverse",
+      "bus_v": 11.8,
+      "R_scale": 1.3,
+      "efficiency": 0.55,
+      "Ke_scale": 1.1,
+      "mass_scale": 1.15,
+      "inertia_scale": 1.3,
+      "height_scale": 1.1,
+      "armature": 0.003,
+      "friction": 0.4,
+      "delay_ticks": 2,
+      "accel_sigma": 0.03,
+      "gyro_sigma": 0.003,
+      "gyro_bias": 0.002,
+      "inductance_h": 0.003,
+      "hard_trip_a": 1.1
+    }
+  ],
+  "stress_profiles": [
+    "nominal",
+    "combined_adverse"
+  ],
+  "seed": 20261101,
+  "criteria": {
+    "fall_pitch_error_deg": 45,
+    "firmware_tilt_error_rad": 0.5,
+    "final_dwell_s": 0.5,
+    "settling_pitch_error_deg": 0.5,
+    "settling_pitch_rate_deg_s": 2,
+    "final_speed_m_s": 0.03,
+    "max_speed_m_s": 0.6,
+    "sustained_saturation_s": 0.1,
+    "continuous_motor_current_a": 1.375,
+    "gearbox_continuous_output_nm": 0.980665
+  },
+  "nominal_electrical": {
+    "bus_v": 12.8,
+    "R_scale": 1,
+    "efficiency": 0.7037660270028459,
+    "Ke_scale": 1,
+    "inductance_h": 0.001,
+    "hard_trip_a": 30,
+    "voltage_model_current_target_a": 1.375,
+    "motor_average_voltage_cap_v": 12
+  },
+  "parameter_range_qualification": "Engineering sensitivity bounds, NOT measured supplier tolerances. Nominal output Kt already includes gearbox efficiency; never multiply it by nominal efficiency again.",
+  "notes": [
+    "No gain search. One ZOH/DARE synthesis uses nominal unloaded budget mass/COM/full inertia and original Q/R.",
+    "Exact C99 estimator/feedback/yaw/allocator and board voltage model. Controller never reads truth or payload data.",
+    "Motor L=.5..3mH and reflected rotor armature=0...003kgm2 are unmeasured sensitivity assumptions.",
+    "Original historical release/reset convention retained; no fake upright IMU or warm-start truth.",
+    "Actual R/Ke/efficiency affect physical current/torque; software current target is not actual current limit.",
+    "DRV8874 hard_trip_a=1.1 is a CONDITIONAL idealized regulator bound, excluding unspecified PWM ripple/blanking overshoot. G2 default30A remains unqualified.",
+    "Stop run after 45deg truth error or nonfinite; record firmware .5rad gate violation separately.",
+    "Neither mass budget nor hypothetical electrical model can qualify hardware."
+  ],
+  "command_no_load_current_a": 0.0
+}

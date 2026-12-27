@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "query_date": "2026-11-11",
+  "scope": "Finite domestic price supplementation; no login, order, account access or GUI",
+  "price_policy": "Do not replace unobserved exact-SKU prices with observed generic-board prices. Planning allowances are labelled estimates. Historical 2026-11-07 observations retain their original date.",
+  "budget_lines": [
+    {
+      "id": "drv8833",
+      "part": "Baud-Dance DRV8833PWPR 12-pin dual carrier with R1/R2=0.150ohm, exposed SLEEP/FAULT",
+      "quantity": 1,
+      "low_cny": 8,
+      "typical_cny": 12,
+      "conservative_cny": 20,
+      "purchase_ceiling_cny": 20,
+      "price_type": "planning_estimate_and_purchase_ceiling_NOT_observed_exact_module_listing",
+      "observed_exact_sku_price_cny": null,
+      "source_ids": [
+        "drv_official_link",
+        "drv_generic_class_1",
+        "drv_generic_class_2"
+      ],
+      "derivation": "Generic DRV8833 carriers are indexed at1.85/2.38CNY.8/12/20 are allowances for a documented carrier, headers and retail markup; not verified prices for the selected Baud-Dance revision.",
+      "search_keywords": [
+        "波特律动 DRV8833 模块 12针 SLEEP FAULT R150",
+        "DRV8833PWPR 模块 150毫欧 限流 休眠 故障"
+      ],
+      "required_before_payment": [
+        "Confirm photo and pinout match official12-pin schematic",
+        "R1/R2 must beR150,not0ohm direct shorts",
+        "SLEEP andFAULT physically exposed",
+        "No substitution of low-currentPW package assumptions with a differentchip/package module"
+      ],
+      "over_ceiling": "Ask the official seller for same carrier only, excluding STM32 learning kit; accept an independently sold electrically identical12-pin/R150 carrier only after pinout/photo confirmation. Do not replace it with a generic board lacking sleep/fault or call that a same-driver fallback.",
+      "remaining_confirmation": "Exact same-revision price/stock at checkout; no executable unconditional20CNY quote obtained"
+    },
+    {
+      "id": "battery",
+      "part": "Factory-assembled2S1P7.4V2500–3000mAh Li-ion pack, common charge/discharge protected port, >=5A continuous preferably10A-ratedBMS, <=120g supplied mass",
+      "quantity": 1,
+      "low_cny": 90,
+      "typical_cny": 110,
+      "conservative_cny": 140,
+      "purchase_ceiling_cny": 140,
+      "price_type": "planning_estimate_anchored_to_same_voltage_capacity_protected_pack_NOT_verified10A_variant_quote",
+      "observed_exact_sku_price_cny": null,
+      "source_ids": [
+        "battery_spec_listing",
+        "battery_price_anchor",
+        "battery_low_spec_reject"
+      ],
+      "derivation": "JD2026-10-18 buying guide quotes90CNY for JinmashiV18650-SM7.4V3000mAh with protection. It does not establish10A,common-port or<=120g.110/140 add headroom for a suitable current rating/connector; no claim that this is a multi-seller same-spec transaction range.",
+      "search_keywords": [
+        "华燕品冠 HUAYPG 10A动力型 7.4V 2600mAh 带保护板 2S1P",
+        "7.4V 3000mAh 2S1P 成品电池 10A 保护板 充放电同口"
+      ],
+      "buying_specification": "Seller supplies assembled protected pack,2cells only,8.4V charge,>=5Acontinuous with >=10Aovercurrent threshold preferred; ask datasheet for charge current,common-port return-charge behavior,dimension and <=120g mass. Verify the root power budget if accepting5A instead of10A.",
+      "required_before_payment": [
+        "2S,not3S andnot2P-only3.7V",
+        "Explicit continuous current rating,not just10Atrip current",
+        "BMS overcharge/overdischarge/short-circuit protection and common port",
+        "Connector current rating >=actual branch current; specifyXT30/XT60 or suitable locking wire tails",
+        "2500/3000mAh belongs to whole2S pack and does not sum series capacities",
+        "Do not use advertised3000/6000 as proof of mass/energy"
+      ],
+      "over_ceiling": "Choose same2S1P protected2500/2600mAh option from another assembled-pack supplier; preservecurrent/charge/discharge requirements and recheckactual total,not a bare-cell self-build or non-protectedRCpack.",
+      "remaining_confirmation": "Price and high-current/common-port supplied specification; category indexing proves such domestic specification is listed,not a verified exact complete order"
+    },
+    {
+      "id": "charger",
+      "part": "8.4V 1A CC/CV 双串锂电充电器，中规输入，匹配接头",
+      "quantity": 1,
+      "low_cny": 16,
+      "typical_cny": 20,
+      "conservative_cny": 25,
+      "purchase_ceiling_cny": 25,
+      "price_type": "seller/index_listing_anchor_plus_budget_allowance",
+      "source_ids": [
+        "charger_yb",
+        "charger_manufacturer"
+      ],
+      "search_keywords": [
+        "8.4V1A 2串锂电池充电器 中规 DC5521",
+        "平康 8.4V 1A 5521 1.5米"
+      ],
+      "required_before_payment": [
+        "选择8.4V而非12.6V或仅USB充电线",
+        "2S锂电CC/CV，中规插头；输出接头及正负极与电池一致",
+        "充电电流不超过电池厂家允许值"
+      ],
+      "over_ceiling": "改购同8.4V1A成品，或电池商家配套且不超过25元；不得用高电压适配器替代。"
+    },
+    {
+      "id": "active_cooler",
+      "part": "Raspberry Pi 官方 Active Cooler SC1148完整套件",
+      "quantity": 1,
+      "low_cny": 40,
+      "typical_cny": 42,
+      "conservative_cny": 45,
+      "purchase_ceiling_cny": 45,
+      "price_type": "historical_domestic_asking_price40_and_current_exact_part_CNY41.35_plus_budget_headroom",
+      "source_ids": [
+        "cooler_taobao",
+        "cooler_exact"
+      ],
+      "required_before_payment": [
+        "完整SC1148风扇、散热片、固定销和导热贴；不是只售外壳",
+        "使用Pi5专用风扇口；FIT0980与SC1148不能混用质量数据",
+        "机械预算需要时确认供货净重"
+      ],
+      "over_ceiling": "同SC1148其他国内卖家，或已验货的含散热Pi5套装；不重复计费。"
+    },
+    {
+      "id": "sd_reader",
+      "part": "64GB A2 microSD及USB-A读卡器",
+      "quantity": 1,
+      "low_cny": 73,
+      "typical_cny": 85,
+      "conservative_cny": 105,
+      "purchase_ceiling_cny": 105,
+      "price_type": "2026-11-07same_capacity_speed_listing_anchors_plus_reader_and_headroom",
+      "source_ids": [
+        "sd_64g",
+        "reader"
+      ],
+      "required_before_payment": [
+        "64GB且标A2；不把混容量最低价当64GB价格",
+        "单件普通在售价；不采用多件凑单价",
+        "到货全盘读写和Ubuntu24.04启动检查"
+      ],
+      "over_ceiling": "同64GB A2其他正规存储品牌；套装赠卡仅验容量后抵扣，不假定已有。"
+    },
+    {
+      "id": "tools",
+      "part": "万用表、表笔/电池、烙铁、支架、焊锡、基本螺丝刀/内六角和绝缘工具",
+      "quantity": 1,
+      "low_cny": 60,
+      "typical_cny": 90,
+      "conservative_cny": 130,
+      "purchase_ceiling_cny": 130,
+      "price_type": "same_function_toolkit_listing_anchors_and_completion_allowance;notallkitscontainexactitems",
+      "source_ids": [
+        "toolkit",
+        "toolkit_alt",
+        "meter18"
+      ],
+      "required_before_payment": [
+        "万用表为成品且含表笔/电池，不是DIY散件",
+        "烙铁、支架、焊锡和所需螺丝刀/内六角齐全",
+        "缺少工具单独补价，不把无表低SKU当全套"
+      ],
+      "over_ceiling": "单买18元档成品万用表与基本烙铁套件，合计不超过130；用户确认已有后才可扣费。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "drv_official_link",
+      "url": "https://item.taobao.com/item.htm?id=697575142917",
+      "source_date": "2026-11-07",
+      "rechecked": "2026-11-11",
+      "kind": "official_document_outbound_sale_link_unreadable_dynamic_checkout",
+      "result": "直接页不可访问，未读到精确价格或库存；该链接由驱动选型agent从官方资料保留。"
+    },
+    {
+      "id": "drv_generic_class_1",
+      "url": "https://tao.hooos.com/goods_ZJ3BvrQI6tPJ22YyPaHBw5TVt6-nMYPPWFQK34xxYjF5.html",
+      "source_date": "2026-11-07",
+      "kind": "shopping_index_asking_price",
+      "price_cny": 1.85,
+      "use": "只证明普通DRV8833模块价格类别，不证明所选模块的价格或接口。"
+    },
+    {
+      "id": "drv_generic_class_2",
+      "url": "https://tao.k7dj.com/goods-jW9bQJZC0tJ7ejdKP5UBKOhJte-8ZkvvmFYZ4WxoOau6.html",
+      "source_date": "2026-11-07",
+      "kind": "shopping_index_asking_price",
+      "price_cny": 2.38,
+      "use": "只证明普通DRV8833模块价格类别，不证明所选模块的价格或接口。"
+    },
+    {
+      "id": "battery_spec_listing",
+      "url": "https://www.jd.com/jiage/13181e8a28824ab60478.html",
+      "queried": "2026-11-11",
+      "kind": "shopping_index_product_specification",
+      "description": "京东搜索索引包含HUAYPG 10A动力型7.4V2600/3000mAh带保护板选项，当前JS页无可靠单项价格。双包选项不能按一个包收费。"
+    },
+    {
+      "id": "battery_price_anchor",
+      "url": "https://dir.jd.com/guide/jd-geo-guide-kong-long-shuang-ying-3-7v-18650-18500-14500-14430-chong-dian-li-dian-chi-v1",
+      "source_date": "2026-10-18",
+      "queried": "2026-11-11",
+      "kind": "retailer_buying_guide_reference_price_NOT_checkout",
+      "model": "劲玛仕V18650-SM7.4V3000mAh带保护板",
+      "price_cny": 90,
+      "limitations": "没有证明10A持续电流、充放电同口或≤120g，不能直接替代A方案电池。"
+    },
+    {
+      "id": "battery_low_spec_reject",
+      "url": "https://www.dfrobot.com.cn/goods-434.html",
+      "source_date": "2026-11-07",
+      "kind": "seller_specification_observation",
+      "model": "FIT0137",
+      "price_cny": 148,
+      "description": "2500mAhwith1Ccontinuousmeans2.5A; donotuseasAhigh-currentpackonlybecauseitadvertises5Cmax."
+    },
+    {
+      "id": "charger_yb",
+      "url": "https://www.yb-mall.com/catalog/2825.html",
+      "source_date": "2026-11-07",
+      "rechecked": "2026-11-11",
+      "kind": "seller_listing_observed_before_resume",
+      "model": "平康8.4V1A5521中规1.5m",
+      "price_cny": 16,
+      "description": "此前索引1件起含税16元，11月11日重开失败；下单确认8.4V1A选项。"
+    },
+    {
+      "id": "charger_manufacturer",
+      "url": "https://dsspower.gys.cn/",
+      "source_date": "2026-11-07",
+      "kind": "manufacturer_listing_index",
+      "price_cny": 14,
+      "description": "8.4V1A类别报价锚点；需核单件零售与接头，不取批量起订价。"
+    },
+    {
+      "id": "cooler_taobao",
+      "url": "https://tao.hooos.com/goods_3Yb5aRsAtYveOOgkdF0RZu9tJ-A7AqqefKq02575aCZ.html",
+      "source_date": "2026-11-07",
+      "rechecked": "2026-11-11",
+      "kind": "shopping_index_asking_price",
+      "shop": "创乐博旗舰店",
+      "price_cny": 40,
+      "description": "此前索引普通价40元，不用36元活动价；11月11日重开cache miss。"
+    },
+    {
+      "id": "cooler_exact",
+      "url": "https://www.digikey.cn/zh/products/detail/raspberry-pi/SC1148/21658255",
+      "queried": "2026-11-11",
+      "kind": "seller_exact_part_CNY_listing",
+      "model": "2648-SC1148-ND",
+      "price_cny_tax_included": 41.35,
+      "stock_observed": 32692,
+      "shipping": "人民币订单满300元免运费；单件低于门槛运费另计。可国内人民币下单，不证明境内仓。"
+    },
+    {
+      "id": "sd_64g",
+      "url": "https://dir.jd.com/",
+      "source_date": "2026-11-07",
+      "kind": "prior_retainer_index_observation",
+      "description": "此前agent观察朗科超至尊PRO64GB A2U3V30=59.9元、2026-10-11移速64GB A2V60=69.9元。未保留具体商品URL，故只作历史索引锚点并提供搜索词，不冒充精确结算页。",
+      "search_keywords": [
+        "朗科 超至尊PRO 64GB A2 U3 V30 59.9",
+        "移速 64GB A2 V60 69.9"
+      ]
+    },
+    {
+      "id": "reader",
+      "url": "https://tao.k7dj.com/goods-oRxBdeBfrtK9jzxDNpFDDDcntN-2RmPPyFyznXx83Ig.html",
+      "source_date": "2026-11-07",
+      "kind": "shopping_index_asking_price",
+      "model": "品胜USB3彩弧读卡器USB-A单口",
+      "price_cny": 12.9
+    },
+    {
+      "id": "toolkit",
+      "url": "https://tao.hooos.com/goods_565412380476.html",
+      "queried": "2026-11-11",
+      "kind": "shopping_index_asking_price",
+      "shop": "华夏巨匠工具/精菱",
+      "price_cny_listed_offer": 63,
+      "normal_struck_price_cny": 126,
+      "description": "标题含万用表与焊接工具；63为公开优惠标价，不是成交记录或完整SKU内容保证。"
+    },
+    {
+      "id": "toolkit_alt",
+      "url": "https://shop.11665.com/list0/50020485/50020487/50020517/50006223/n_18300831579.html",
+      "source_date": "2026-11-07",
+      "kind": "shopping_index_asking_price",
+      "shop": "卡泰电子",
+      "price_cny": 54,
+      "description": "此前基本工具套装索引锚点，11月11日未重新确认内容或价格。"
+    },
+    {
+      "id": "meter18",
+      "url": "https://www.yydzw.com/pro_58778892.html",
+      "queried": "2026-11-11",
+      "kind": "seller_listing_index",
+      "model": "DT830Bassembledmeter",
+      "price_cny": 18,
+      "description": "应用电子店成品18元/只索引，不是散件；需确认含表笔和电池。"
+    }
+  ],
+  "limits": [
+    "未取得近期可验证成交记录，也未读到所选波特DRV8833模块的确切结算价格。",
+    "电池10A规格存在与同容量90元价是两件事实；90/110/140明确为预算预留，不是高流电池的已核报价。",
+    "可依据单项封顶计算有条件A方案，不得将本文写成库存和成交价已锁定。",
+    "这些是下单规格/金额确认条件，不提出新研究阶段；没有购买器件。"
+  ]
+}

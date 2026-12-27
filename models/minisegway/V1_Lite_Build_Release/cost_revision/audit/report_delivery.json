@@ -1,0 +1,18 @@
+{
+  "updated_at_utc": "2026-11-12T02:31:21.770664+00:00",
+  "source_root": "/home/kylian/projects/CompanionBot/models/minisegway/V1_Lite_Build_Release",
+  "destination_root": "/mnt/c/Users/29603/Desktop/CompanionBot/stage report/V1_Lite_Build_Release",
+  "repository_canonical": true,
+  "independent_copy": true,
+  "old_known_copies_only_overwritten": true,
+  "user_modified_files_overwritten": false,
+  "files_verified": 1182,
+  "files_copied_or_updated": 781,
+  "all_source_copy_SHA256_match": true,
+  "source_inventory_sha256": "a3b6d969aabcca89aed03905c426a0d19b7b1dcfa58b203a144badabd18c8dbf",
+  "total_bytes": 18629381,
+  "selected_plan": "A",
+  "checkout_confirmation_required": true,
+  "HARDWARE_VERIFIED": false,
+  "note": "Prior reports remain in cost_revision/audit/prior_release; original evidence retained. No purchase/flashing/GUI/commit/push."
+}

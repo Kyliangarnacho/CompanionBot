@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "release": "V1_Lite_Build_Release",
+  "revision": "final-cost-selection-2026-11-11",
+  "RECOMMENDED_PLAN": "A",
+  "PURCHASE_READY": true,
+  "purchase_readiness_scope": "Costed selected specifications and built adapters, with mandatory seller SKU/checkout confirmation. Not reserved stock, locked price, or authority to buy mismatched parts.",
+  "HARDWARE_VERIFIED": false,
+  "SOFTWARE_HARDWARE_MATCH_READY": true,
+  "ACTUAL_ORDER_LOCKED": false,
+  "SUPPLIER_CONFIRMATIONS_COMPLETE": false,
+  "default_motion_enabled": false,
+  "A_budget_cny": {
+    "low": 1441,
+    "typical": 1712,
+    "conservative": 2078,
+    "maximum_buy": 1970
+  },
+  "B_budget_cny": {
+    "low": 580,
+    "typical": 739,
+    "conservative": 983,
+    "maximum_buy": 925
+  },
+  "hard_actual_payment_cap_cny": 2000,
+  "recommended_A_maximum_basket_cny": 1970,
+  "price_basis": "Observed/index/secondary/estimated prices are separately labelled inBOM_A.csv; exact driver and high-current battery quotes not obtained.",
+  "mandatory_before_payment": [
+    "Motor supplier confirms low-current201rpm21.3ratio/D4/encoder version as oneSKU",
+    "Driver seller confirms12pin/R150/SLEEP/FAULT and <=20CNY",
+    "Battery seller confirms continuous>=6A/common-port/BMS/dimensions/mass and <=140CNY",
+    "Actual all-in shopping basket including tools,shipping,fabrication<=2000; otherwise exact-spec alternatives thenB"
+  ],
+  "physical_commissioning_still_required": [
+    "flash verify/identity",
+    "polarity/scale/bias/source timing",
+    "SLEEP/FAULT/reset/communication-loss behavior",
+    "power/regen/temperature/WCET",
+    "protected static balance and limited movement"
+  ],
+  "nominal_check": {
+    "single_design": true,
+    "single_condition_8s": true,
+    "finite": true,
+    "fell": false,
+    "original_settling_passed": false,
+    "physical_qualification": false,
+    "evidence": "cost_revision/results/nominal_final/summary.json"
+  },
+  "evidence": {
+    "BOM_A": "BOM_A.csv",
+    "BOM_B": "BOM_B.csv",
+    "firmware": "cost_revision/results/firmware_validation.json",
+    "mechanical": "cost_revision/mechanical/cad_validation.json",
+    "electrical": "cost_revision/electrical/validation.json",
+    "price_market": "cost_revision/market_compute_sensors.json",
+    "price_estimates": "cost_revision/market_power_driver_supplement.json"
+  },
+  "no_new_pre_purchase_research_stage": true,
+  "not_performed": [
+    "purchase",
+    "physicalflash",
+    "energization",
+    "GUIcontrol",
+    "commit",
+    "push"
+  ]
+}

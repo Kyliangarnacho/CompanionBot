@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "camera_config": "models/minisegway/rgbd_foundation/config/rgbd_camera.json",
+  "character_asset_dir": ".venv/assets/visual_companion_gazebo/derived",
+  "hardware_execution_ready": false,
+  "scope": "Observable Encounter V1 fixed simulation scene; GT is post-hoc-only; no motion authorization",
+  "actors": [
+    {
+      "name": "walker_a",
+      "route": [
+        {
+          "time_s": 0,
+          "position_ros_m": [
+            2.0,
+            -0.48,
+            0.0
+          ],
+          "yaw_rad": 1.5707963267948966
+        },
+        {
+          "time_s": 12,
+          "position_ros_m": [
+            2.0,
+            -0.48,
+            0.0
+          ],
+          "yaw_rad": 1.5707963267948966
+        },
+        {
+          "time_s": 28,
+          "position_ros_m": [
+            2.0,
+            0.02,
+            0.0
+          ],
+          "yaw_rad": 1.5707963267948966
+        },
+        {
+          "time_s": 40,
+          "position_ros_m": [
+            2.0,
+            0.02,
+            0.0
+          ],
+          "yaw_rad": 1.5707963267948966
+        }
+      ]
+    },
+    {
+      "name": "walker_b",
+      "route": [
+        {
+          "time_s": 0,
+          "position_ros_m": [
+            3.4,
+            0.02,
+            0.0
+          ],
+          "yaw_rad": -1.5707963267948966
+        },
+        {
+          "time_s": 12,
+          "position_ros_m": [
+            3.4,
+            0.02,
+            0.0
+          ],
+          "yaw_rad": -1.5707963267948966
+        },
+        {
+          "time_s": 28,
+          "position_ros_m": [
+            3.4,
+            -0.48,
+            0.0
+          ],
+          "yaw_rad": -1.5707963267948966
+        },
+        {
+          "time_s": 40,
+          "position_ros_m": [
+            3.4,
+            -0.48,
+            0.0
+          ],
+          "yaw_rad": -1.5707963267948966
+        }
+      ]
+    }
+  ],
+  "record_posthoc_truth": true,
+  "render_enabled": true,
+  "posthoc_surface_stride": 15,
+  "sensor_evidence_stride": 15
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "platform": "raspberry-pi-5-ubuntu-24.04-jazzy",
+  "mcu_device": "/dev/companionbot/mcu",
+  "mcu_usb_serial": "",
+  "mcu_baud": 921600,
+  "geometry_id": "",
+  "publish_device_spatial": false,
+  "imu_source_uncertainty_s": -1.0,
+  "motion_enabled": false,
+  "calibration_file": "",
+  "geometry_config": "",
+  "robot_description_file": "",
+  "navigation_geometry_config": "",
+  "navigation_bindings": "",
+  "catalog_file": "",
+  "task_navigation_enabled": false,
+  "hardware_variant": "v1_lite",
+  "hardware_configuration_id": "v1-lite-fit0186-dri0041-unresolved",
+  "hardware_match_file": "models/minisegway/V1_Lite_Build_Release/software/hardware_match.json"
+}

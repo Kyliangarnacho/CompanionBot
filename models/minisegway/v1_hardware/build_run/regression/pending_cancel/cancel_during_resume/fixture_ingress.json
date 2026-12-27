@@ -1,0 +1,458 @@
+[
+  {
+    "time_s": 1.0000000000000007,
+    "command": "ACQUIRE",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 1.0000000000000007,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 1.2199999999999764,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 1.4399999999999522,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 1.659999999999928,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 1.8799999999999037,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 2.0999999999998797,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 2.3199999999998555,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 2.5399999999998313,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 2.759999999999807,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 2.979999999999783,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 3.1999999999997586,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 3.4199999999997344,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 3.63999999999971,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 3.859999999999686,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 4.0599999999996905,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 4.259999999999757,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 4.459999999999824,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 4.659999999999891,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 4.859999999999958,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 5.0600000000000245,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 5.260000000000091,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 5.460000000000158,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 5.660000000000225,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 5.860000000000292,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 1
+  },
+  {
+    "time_s": 6.000000000000338,
+    "command": "STOP",
+    "task_id": "first",
+    "accepted": true,
+    "reason": "navigation_authority_stopped",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 6.060000000000358,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_stop",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 6.260000000000425,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_stop",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 6.460000000000492,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_stop",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 6.660000000000559,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_stop",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 6.860000000000626,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_stop",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 7.060000000000692,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_stop",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 7.260000000000759,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_stop",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 7.460000000000826,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_stop",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 7.660000000000893,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_stop",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 7.8600000000009596,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_stop",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 8.060000000000972,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 8.28000000000085,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 8.500000000000728,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 8.720000000000606,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 8.940000000000484,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 9.160000000000363,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 9.38000000000024,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 9.600000000000119,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 9.819999999999997,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 10.039999999999875,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 10.259999999999753,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 10.479999999999631,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 10.699999999999509,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 10.919999999999387,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 11.139999999999265,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 11.359999999999143,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 11.579999999999021,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 11.7999999999989,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 12.019999999998777,
+    "command": "RENEW",
+    "task_id": "first",
+    "accepted": false,
+    "reason": "navigation_owner_mismatch",
+    "authority_epoch": 2
+  },
+  {
+    "time_s": 12.019999999998777,
+    "command": "ACQUIRE",
+    "task_id": "explicit_second",
+    "accepted": true,
+    "reason": "navigation_authorized",
+    "authority_epoch": 3
+  },
+  {
+    "time_s": 12.119999999998722,
+    "command": "STOP",
+    "task_id": "explicit_second",
+    "accepted": true,
+    "reason": "navigation_authority_stopped",
+    "authority_epoch": 4
+  }
+]

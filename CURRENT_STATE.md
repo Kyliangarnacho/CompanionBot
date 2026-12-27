@@ -4,7 +4,70 @@
 
 [架构总览](docs/ARCHITECTURE.md)按运行模式区分仿真带路、只读观测、Lite A/B 与 Full。[开发清单](docs/DEVELOPMENT_PLAN.md)优先排查 Lite 故障捕获、只读初检和会话身份，再做有限请求回归。既有 8 s 名义仿真末段 250 个样本中，估计俯仰角速度有 194 个超过原限值，根因待查。实体未验、默认禁能，视觉 FOLLOW 与 SOCIAL 运动仍未放行。以下按各次工程保留当时的结论。
 
-## 当前工程进行中：Native Runtime 与视觉陪伴（2026-10-26）
+## 当前工程：V1_Lite_Build_Release 成本定版（2026-11-11）
+
+- **推荐A，按规格/封顶条件采购；HARDWARE_VERIFIED=false。** A低/典型/保守1441/1712/2078元，逐项最高建议价合计1970；B580/739/983、封顶925。均含运费、加工、工具。Pi是近期挂牌观察衍生区间，驱动/高流电池仍为有锚点估算；低流电机SKU、R150/SLEEP/FAULT驱动、持续≥6A共口电池须卖家确认后付款，不宣称库存/成交已锁定。
+- 最终轻车为JGA25-371低流201rpm、GY-521、DRV8833、2S、65×26mm轮/180mm轮距，两170×120板，预算0.888306kg/实物≤1kg，无载物；最简DXF/STEP/STL与54线表在`cost_revision`。旧重机械/拒绝驱动/失败记录保留为历史。
+- 已构建实际匹配A UART与B独立按钮固件，默认三资格false，原C99/Safety和500Hz保持。Lite不伪造Full空间时间资格；真实body反馈可用于有限运动，空间pub默认关闭。B显式独立源不作网络fallback，松键/到期原STOP、硬故障不自动恢复。
+- 一次LiteK与一个2°/8s名义工况无倒但原settling FAIL，未扩矩阵/再调参；host接口、安全/本地源、profile与构建检查通过，未Pi原生、实物烧录/上电/平衡。最终实测范围见[固件验证](models/minisegway/V1_Lite_Build_Release/cost_revision/results/firmware_validation.json)。
+- [统一入口](models/minisegway/V1_Lite_Build_Release/README.md)、[BOM_A](models/minisegway/V1_Lite_Build_Release/BOM_A.csv)/[BOM_B](models/minisegway/V1_Lite_Build_Release/BOM_B.csv)、[购买顺序](models/minisegway/V1_Lite_Build_Release/Purchase_Guide.md)、[首次启动](models/minisegway/V1_Lite_Build_Release/Build_and_First_Boot.md)、[一页报告](models/minisegway/V1_Lite_Build_Release/final_report.md)。沿用同名桌面交付目录，副本SHA以`cost_revision/audit/report_delivery.json`为准。未购买、实物烧录、GUI、commit或push。
+
+## 历史：V1 Build & Run Integration（整机HOLD）
+
+- **DESIGN_READY=false / SOFTWARE_READY=false / HARDWARE_VERIFIED=false，采购/加工/带电运动仍HOLD**。独立承重轮轴已尺寸化：6mm成品轴、标准双轴承座/夹座、Oldham与90mm轮；明确制造轮距312.6mm、底板280×290mm，9件STEP/DXF和整机主要部件包络已交付。部分安装接口/负载寿命、线束以及5V保护窗口、再生SOA、USB预算、DRV改板动态热保护未闭合，不能称完整制造放行。
+- 已实际迁移DRV8874 HAL与冻结硬件K/I0配置，500Hz/原C99算法/640B块保持。独立默认未使能G474 ELF/BIN/HEX、SHA/许可证包、烧录dry-run/身份核对、只读标定和受限维护脉冲工具已落盘；无真实烧录或输出。
+- 正式hardware组合共享原MotionAuthority/TwoPathProducer，经C++ bridge/UART与真实反馈时钟映射接原SpatialState。固定PTY+原C99通过合法任务、yaw、STOP/CANCEL、过期/断流、不恢复旧命令与重启保护；夹具从原NavigationControl边界进入，不含实体或Agent本体。默认正式入口缺设备返回2并DISARMED，无仿真fallback。
+- 主要软件检查与ARM构建通过；原82s SLAM/地图及取消通过。AMCL晚订阅对照证明volatile漏掉首次retained pose；原reader匹配上游QoS后，一次正式Agent/Nav2两次带路、原控制/目标验收通过，旧25s/pose0失败保留。Pi5 ARM64原生部署、真实传感/时钟/外参、限流/供电/温升与支架平衡未测；FOLLOW资格仍拒绝。
+- 原动力学、K/Q/R、成功/失败记录保持，本轮无新综合或矩阵研究。唯一[final_report](models/minisegway/v1_hardware/final_report.md) / [learning_log](models/minisegway/v1_hardware/learning_log.md)、[资格](models/minisegway/v1_hardware/qualification.json)、[制造与运行文件](models/minisegway/v1_hardware/build_run/)、[调试命令](models/minisegway/v1_hardware/commissioning.md)。桌面沿用V1_Hardware_Ready_Platform，实际副本SHA见build_run/audit/report_delivery.json。未采购、真实烧录、GUI、commit或push。
+
+## 历史：Human-Aware Navigation — Observable Encounter V1
+
+- **SOCIAL运动保持NO-GO，工程按有限边界收口**。12个固定dev/held-out Bookstore场景×40s已实际生成960帧RGB-D与逐人native skin可见标签；每条路线2501个16ms状态均无capsule穿透，最小净距约4.93cm。真实无人已支持0actor，2Hz分母不冒充200ms连续性或移动机器人安全。
+- 原12轮10.626s后的94个exact-source帧、188逐人样本仍可见且有对应检测：184项被原深度边界门禁拒绝，另4项来自2份host过期数组。514份archived skin逐顶点exact；排除这些采样点“正常离场”解释，不填补整段。旧DeskA穿透路线与全部负结果保留。
+- A生产/B旧窄ROI/C唯一OpenCV深度连通候选已在旧标签及新960帧/700bbox/2100策略中比较；C旧独立3项及新held-out1项表面纯度失败，**正式C++几何保留A，不表示A合格**。不再调参或扩候选，不恢复旧深度路线。
+- 正常socket下同场景8/15Hz各30s真实SHADOW均正常结束。8Hz 241→241 render、74有效位置帧；15Hz451→337 render、114覆盖、89有效位置帧，CPU/年龄/队列退化，拒绝提升。真实可见期间有效更新max gap16.000/16.068s；capture与Costmap source horizon已独立评价，首次ready时间缺失，canonical readiness后95%数值为unavailable，未认证。
+- 安装Nav2 1.3.12的真实ComputePathToPose与Smac证明：190ms fresh更新后，201ms仍读取缓存社会代价并成功规划；2/20Hz相位均不能保证200ms。global-only只留诊断，local社会cost会污染RPP物理Inflation语义。正式BT/授权不改，社会失效撤权链未实现/验收，动态三模式SOCIAL物理消融未启动。
+- 九包build、673 pytest、colcon801 tests/0 errors/failures/skipped、原Native五套199300tick、空间10项/MCU撤权、82s SLAM、正式Agent/Nav2两次服务台及pending-resume取消通过；12s真实无人完整源功能通过（原有人SHADOW夹具false保留）。1003冻结成果/47关键输入SHA保持；旧严格SAFETY parity和新增CPU预算FAIL不改写。无D435/Pi5/STM32实体或GUI验收，无commit/push。
+- 唯一[final_report](models/minisegway/observable_encounter_v1/final_report.md)／[learning_log](models/minisegway/observable_encounter_v1/learning_log.md)、[资格](models/minisegway/observable_encounter_v1/qualification.json)、[场景](models/minisegway/observable_encounter_v1/SCENARIOS.md)、[Nav2接口](models/minisegway/observable_encounter_v1/NAV2_CONSUMPTION.md)。原件在本工程`results/`；桌面独立副本`stage report/Observable_Encounter_V1/`以`results/report_delivery.json`核验为准。
+
+## 历史：Spatial Runtime Integrity & RGB-D Observation Qualification（2026-10-27）
+
+- **SOCIAL运动资格false，下一阶段动态Social Navigation为NO-GO**。历史A（160ms源间隔/缺7个writer身份）与B（accepted46后clock推进timeout）的实际根因仍分别未决。新增默认关闭、有界producer→DDS身份→reader/executor时序证据；固定三case夹具复现B的一种clock/executor机制，但不追溯认定历史根因，不改120ms、QoS或watchdog。
+- 同版本同负载10×60s＋2×180s原RGB-D/Nav2 SHADOW全部正常结束：960s source、480000 control tick、48000 snapshot→47999 publish/reader/exact join。唯一缺帧定位为producer latest槽覆盖，40ms仍满足原合同；零writer身份缺口。最大host发布间隔约955ms，不能认证Linux硬实时、未来gap或Pi5周期，也不覆盖历史A/B失败。
+- RGB-D独立评价：93份历史raw中90份可exact评价，51份skin重建逐顶点exact；新增12个固定dev/held-out场景×两相位=24帧，共416次策略ROI评价。stride-2采样表面证实曲面误拒和背景/多人混入；真实ID1消失→ID3重现有有限同actor表面见证，运行中epoch/稠密身份仍未认证。唯一旧窄ROI held-out从0/17→7/17，只留离线证据，生产几何保持。
+- 60s原组合仅42个有效位置帧（0.70Hz）；180s仅41/42帧，末端169.374s没有新有效位置更新，持续可见性分母未证，不能当精确漏检/过期时长。local/global实际update与200ms TTL、global2Hz缓存/planner实际读取资格仍不成立；不续旧点、不外推，社会失效→唯一authority期限链未实现，条件物理消融未启动。
+- 9包build、最终665 pytest、colcon801 tests/0 errors/failures/skipped、原空间五场景/7000行被动exact、真实DDS/TF/120ms边界、RGB-D27＋5、Native五套199300tick、MCU、82s SLAM/820 source-time TF、60s正式Nav2两次服务台和pending-resume取消通过。初轮旧fixture缺关闭态trace字段的失败保留，仅修fixture后复验；1003冻结成果与47关键输入SHA保持。旧严格SAFETY时间parity及整图CPU预算FAIL不改写。
+- 唯一[final_report](models/minisegway/spatial_runtime_integrity/final_report.md)／[learning_log](models/minisegway/spatial_runtime_integrity/learning_log.md)，[资格判定](models/minisegway/spatial_runtime_integrity/qualification.json)。原始证据`models/minisegway/spatial_runtime_integrity/results/`；桌面独立副本`stage report/Spatial_Runtime_Integrity_RGBD_Qualification/`以`results/report_delivery.json`核验为准。无实体D435/Pi5/STM32或GUI验收，未commit/push，保留开工已有改动。
+
+## 历史：Social Navigation — Perception Reliability & Closed-Loop Validation（2026-10-27）
+
+- **正式SOCIAL Navigation仍FAIL，动态三模式物理消融未启动**。8Hz→1.4Hz主损耗已逐帧归因：旧240render/pub→225detector→220可用数组→42有效位置帧；430个人物候选中370深度边界拒绝、6重叠、54有效。独立同源skin/pixel证实同时有曲面深度坡度误拒绝和背景/遮挡混入；离线缩小ROI未取得质量/覆盖资格，未改生产几何。
+- 原C++人物node改为检测到达即非阻塞drain，callback→发布P95由10.045ms降至0.559/0.612ms；新诊断raw导出移到退出后。两轮30s仍仅42/39有效帧（1.4/1.3Hz），global fresh为0/69、5/72，不能认证逐可见人物95%覆盖、未来gap或运动速度/实体净距范围。200ms、默认对称核和原方向门禁保持。
+- 安装Nav2 1.3.12原生软件夹具证明Smac路径受软代价影响（6.000→6.420m），SHADOW exact、TTL/静态254/目标四元数及候选BT断言通过；这是软件anchor结果。正式BT不变；global2Hz缓存/current不保证planner读取时≤200ms，RPP local社会cost反解有语义污染。真实RGB-D纯规划负结果与三个fixture失败均保留，无合格Action路径或物理礼让结论。
+- 旧空间DDS fixture用当前PID真实clock诊断证明就绪后单发state，修后10/10及完整回归10/10通过，生产reader/QoS不改。但本轮CPU第三对BASELINE出现真实620→780ms的160ms gap，批次停止；正式Agent/Nav2回归另在readiness前触发source timeout。**完整系统回归未过**，不以旧Gate0、fixture通过或重跑取绿覆盖。新CPU只完成两对（+6.075/−4.544pp），无三对预算认证；旧10.05165pp超10点FAIL保留。
+- 最终九包build、654 pytest、colcon801 tests/0 errors/failures/skipped、三套social native、RGB-D DDS27＋5、原五套199300tick与MCU、82s SLAM/820 source-time TF、20s pending-resume取消通过。保护1003冻结成果及47关键输入SHA保持；原严格SAFETY时间parity FAIL不变。社会失效→唯一authority deadline链未实现/验收，正式资格false，无新控制/硬件或隐式恢复。
+- 唯一 [final_report](models/minisegway/social_navigation_reliability/final_report.md) / [learning_log](models/minisegway/social_navigation_reliability/learning_log.md)，[Nav2审查](models/minisegway/social_navigation_reliability/NAV2_DECISION_ANALYSIS.md)、[资格/制动/八场景审查](models/minisegway/social_navigation_reliability/qualification_audit.md)。原始证据`models/minisegway/social_navigation_reliability/results/`；桌面独立副本`stage report/Social_Navigation_Perception_Reliability/`以`results/report_delivery.json`核验为准。无实体D435/Pi5/STM32或GUI验收，未commit/push，保留开工已有改动。
+
+## 历史：Social Perception & Human-Aware Navigation V1（2026-10-27）
+
+- 新增第九包 `companionbot_social_navigation`，唯一Jazzy C++ Layer消费typed `visible_torso_surface`；不推人体中心，默认无方向，双age≤200ms、epoch/水位/TF/协方差与old/new bounds清除。BASELINE/SHADOW/SOCIAL复用原Nav2，SOCIAL资格当前false，FOLLOW和原权限/MCU/控制律保持。
+- Gate0真实reader证明恰120000000ns的double误拒绝，改原始Header整数比较，超1ns/逆转仍拒绝；固定profile 10×30s全部通过，15000/15000 reader样本、零拒绝/TF冲突/意外motion。旧shm2失败tuple仍未知；范围仅原RGB-D＋空间组合，非所有DDS或SOCIAL运动稳定认证。
+- 最终30s真实AMCL/Nav2＋RGB-D SHADOW及同负载BASELINE均正常完成，无motion租约/命令；15000完整控制history exact。local仅31/319、global10/65更新有fresh surface（含启动/退出，非visibility-qualified逐人覆盖），断流后grid全清；layer P99约0.289/0.376ms。整图CPU增量10.052pp>预设10pp，预算未过；summed RSS约2.5GiB，非Pi5性能。
+- 九包build、完整647 pytest、colcon800 tests/0 errors/failures/skipped、social native/DDS/rolling清除、原Native五套199300 tick、MCU revoke、82s SLAM、60s正式Agent/Nav2两次服务台及pending-resume取消通过。原空间DDS10-case工具两轮均仅前5通过，第6项首帧callbacks=0 startup timeout，后4未执行，保留未通过；旧严格SAFETY时间parity继续FAIL。
+- **正式SOCIAL运动验收未通过**：可信观测持续性、方向/完整人体几何及失效→既有权限等待链未获资格；八类公平场景/指标已预设但动态BASELINE/SOCIAL物理消融未执行，不宣称绕行/礼让/个人空间改善。冻结path-invalid-only BT也不会因≤252软代价自动重规划。无新硬件、RL/MPPI、新Tracker/Controller、GUI或工程三。
+- 唯一[final_report](models/minisegway/social_navigation/final_report.md)/[learning_log](models/minisegway/social_navigation/learning_log.md)，[合同](docs/SOCIAL_NAVIGATION.md)/[上游决策](models/minisegway/social_navigation/UPSTREAM_DECISIONS.md)。原始证据`models/minisegway/social_navigation/results/`，1003冻结文件及47关键输入SHA保持；桌面独立副本`stage report/Social_Perception_Human_Aware_Navigation_V1/`以`results/report_delivery.json`为准。未commit/push，保留已有改动。
+
+## 历史：Native Baseline 与 RGB-D Foundation（2026-10-26）
+
+- 唯一正式app、八包、C++ MotionAuthority/TwoPathProducer/NavigationRuntime、共享C99 HARD_STOP/resume与原SLAM/AMCL/Nav2路线保持。旧单目/自制双目/尺度研究原地封存Legacy，正式metric消费取消，RGB-D无fallback、无运动消费者；FOLLOW继续拒绝。
+- 八包实际构建、根643 pytest、colcon798 tests/0 errors/0 failures/0 skipped通过（不相加计coverage）；原82s SLAM、60s正式Agent/Nav2两次服务台、20s pending-resume回归通过，零障碍接触/意外接管。原whole-physics负4.3%一次复现不稳定，停止优化；严格两个时间字段3.428e−12>原2e−12仍FAIL。
+- 原Bookstore/私有MjData异步渲染实际输出RGB+Depth+CameraInfo+采集metadata，经原YOLO/ByteTrack、C++同帧深度/K/采集TF/pitch与source/host年龄gate到typed多人观测，C++ recorder/markers真实读取。未来单台D435/Jazzy为唯一硬件参考，无实体或Pi5实测。
+- 初始640×480/15Hz未达吞吐/年龄，保留失败后显式改8Hz。两轮12s完整影子运行各43/52有效位置、8/12有效双人帧、30/34历史速度样本；可用观测wall-age P95约145/147ms。独立稀疏surface GT评价和实际RGB/Depth图保留，不认证实体测距精度。
+- 初始大图Depth接收26/95；显式官方FastDDS SHM profile改善为95/95及93/96接收。完整control history与同场景OFF exact；RTF约0.956/0.970 vs OFF0.991，CPU约263/247%单核计、summed RSS约2GiB，均含AI/仿真/诊断，不是Pi5性能或整机提速。
+- **组合startup尚未稳定认证**：一次1.046s重复运行触发原spatial_state sequence/time gate安全退出，未修改120ms或自动恢复；fresh-domain成功不覆盖失败。27项producer DDS检查（26项＋最后clock单项）、5项consumer DDS通过不能替代该稳定性缺口。长期运行、真实D435时钟/同步/材料/外参、GUI人工验收和FOLLOW均未完成。未开发Social Costmap/RL/MPPI/新controller。
+- 唯一[final_report](models/minisegway/rgbd_foundation/final_report.md) / [learning_log](models/minisegway/rgbd_foundation/learning_log.md)；合同[RGBD_PERCEPTION](docs/RGBD_PERCEPTION.md)，原始证据`models/minisegway/rgbd_foundation/results/session_20261026/`。桌面独立副本`stage report/Native_Baseline_RGBD_Foundation/`以会话`report_delivery.json`的SHA与实际交付状态为准。无commit/push或GUI操作。
+
+## 历史：Native Runtime 与视觉陪伴（2026-10-26，原生收口与视觉封存见上）
 
 - MCU C99 已修有效 HARD_STOP 撤销旧 resume/reference 的本地安全屏障；原生/对照/故障注入及 ARM 交叉构建证据见本工程 `mcu_safety/summary.json`。控制律、1ms physics/2ms control、wire 与物理 arm 权限保持。
 - 已实际构建安装 C++ MotionAuthority、rclcpp ingress、完整 TwoPath scheduler/lifecycle/ReferenceBlock、FollowController 和空间节点；正式导航仿真已消费原生链。90000 tick、61500 samples 与 wire/state 对照已有通过证据；根全量634 pytest、八包实际构建安装和colcon汇总797 tests/0 errors/0 failures/0 skipped通过（含外层，不相加计coverage）。新版native链8项20s物理故障全部通过，含pending-resume取消，旧权限未恢复。

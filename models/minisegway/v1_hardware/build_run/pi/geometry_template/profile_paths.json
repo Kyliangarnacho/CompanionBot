@@ -1,0 +1,12 @@
+{
+  "geometry_config": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/geometry_template/geometry.json",
+  "geometry_id": "5a3f5366d44eb1eb2019d5df8ace1275353baed6e0e5588df10f4a38b3cb5b00",
+  "navigation_geometry_config": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/geometry_template/navigation_geometry.json",
+  "robot_description_file": "/home/kylian/projects/CompanionBot/models/minisegway/v1_hardware/build_run/pi/geometry_template/robot.urdf",
+  "physical_geometry_calibration_accepted": false,
+  "unresolved": [
+    "LiDAR mount rotation/translation confirmation",
+    "D435 optical mount extrinsic confirmation",
+    "physical mass/IMU/encoder signs/radius measurement"
+  ]
+}

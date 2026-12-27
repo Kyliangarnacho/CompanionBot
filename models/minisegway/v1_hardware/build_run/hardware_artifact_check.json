@@ -1,0 +1,33 @@
+{
+  "scope": "Final artifact, source identity and previously executed software result checks; no physical qualification",
+  "checks": {
+    "mechanical_sha256_manifest_matches": true,
+    "electrical_sha256_manifest_matches": true,
+    "track_canonical_design_step_and_pi_agree": true,
+    "all_9_own_parts_valid": true,
+    "fixed_installation_pairs_zero": true,
+    "electrical_net_roundtrip": true,
+    "bom_all_HOLD": true,
+    "firmware_header_matches_canonical": true,
+    "firmware_selected_header_matches_build": true,
+    "geometry_current_source": true,
+    "default_firmware_output_inhibited": true,
+    "pty_C99_passed": true,
+    "formal_Agent_Nav2_passed": true,
+    "missing_devices_DISARMED": true,
+    "qualification_remains_HOLD": true
+  },
+  "passed": true,
+  "canonical_sha256": "3ae225bbf1ad1ce0381262f5f61654c471221a3931070d831449d181fa440023",
+  "firmware_identity": "CompanionBot-v1-build-run-r1;wire=2;sensor=1;maintenance=1;driver=4035-ref3318;calibration-sha256=5b48fda694457701ba1b735129562bc8634a39f2a74f39bda5c36e586fc19121",
+  "procurement_release": "HOLD",
+  "HARDWARE_VERIFIED": false,
+  "log_manifest_settlement": {
+    "file": "mechanical/generation_clearance_revision.log",
+    "cause": "shell capture finalized after generator computed its manifest entry",
+    "old_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "final_sha256": "07ef0bcb3424db52bf545de5f64c8b2878a7554cc7093d097ab8a932535ca539",
+    "CAD_files_unchanged": true,
+    "retained_initial_failure": "audit/final_artifact_check_before_log_settlement.json"
+  }
+}

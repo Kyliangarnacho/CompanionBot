@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Opt-in RGB-D experiment transport profile for Fast DDS 2.14.6.
+     Applies to participants in the selected process only. No writer/reader
+     QoS, reliability, history, deadline or ROS source-time policy is changed.
+     Source: upstream v2.14.6 resources/xsd/fastRTPS_profiles.xsd and
+     src/cpp/rtps/transport/shared_mem/SharedMemTransport.cpp.
+     Use FASTRTPS_DEFAULT_PROFILES_FILE; leave RMW_FASTRTPS_USE_QOS_FROM_XML
+     unset. rmw_fastrtps LOCALHOST mode appends its own default transports;
+     the bounded comparison retains its existing SUBNET discovery setting. -->
+<dds xmlns="http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles">
+  <profiles>
+    <transport_descriptors>
+      <transport_descriptor>
+        <transport_id>rgbd_shm_16m</transport_id>
+        <type>SHM</type>
+        <maxMessageSize>2097152</maxMessageSize>
+        <segment_size>16777216</segment_size>
+      </transport_descriptor>
+      <!-- Keep the existing UDPv4 discovery / remote transport capability. -->
+      <transport_descriptor>
+        <transport_id>rgbd_udp_default</transport_id>
+        <type>UDPv4</type>
+      </transport_descriptor>
+    </transport_descriptors>
+    <participant profile_name="rgbd_participant_transport" is_default_profile="true">
+      <rtps>
+        <userTransports>
+          <transport_id>rgbd_shm_16m</transport_id>
+          <transport_id>rgbd_udp_default</transport_id>
+        </userTransports>
+        <useBuiltinTransports>false</useBuiltinTransports>
+      </rtps>
+    </participant>
+  </profiles>
+</dds>

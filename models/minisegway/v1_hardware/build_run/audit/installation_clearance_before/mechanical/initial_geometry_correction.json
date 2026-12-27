@@ -1,0 +1,6 @@
+{
+  "reason": "First generated envelope assembly retained provisional317.4mm track. Actual supplier wheel/hub CAD showed2.5mm face-to-tirecenter and0.1mm raised lettering;1mm washer spacing selected. Final312.6mm. Previous provisional validation saved without claiming physical test failure.",
+  "old_validation": "assembly_validation_initial_provisional_track.json",
+  "final_validation": "assembly_validation.json",
+  "final_canonical_matches": true
+}

@@ -8,6 +8,8 @@ find_package(sensor_msgs REQUIRED)
 find_package(geometry_msgs REQUIRED)
 rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/SourceStamp.msg" "msg/ColorFrame.msg" "msg/MasterStatus.msg"
+  "msg/RgbdFrameMetadata.msg" "msg/PersonDetection.msg" "msg/PersonDetectionArray.msg"
+  "msg/PersonObservation.msg" "msg/PersonObservationArray.msg"
   "msg/RelativeObservation.msg" "msg/RobotSnapshot.msg" "msg/BehaviorFeedback.msg"
   "msg/ControlTelemetry.msg" "msg/PiMcuPacket.msg" "msg/McuFrame.msg" "msg/BalanceState.msg" "srv/UserInput.srv"
   "srv/NavigationControl.srv"

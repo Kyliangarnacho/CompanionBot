@@ -1,0 +1,8 @@
+id,action,part,qualification,source
+M02,candidate_replace,2xPololu4035 DRV8874,HOLD modifiedcarrier1.1988Atrip; no procurement authorization,https://www.pololu.com/product/4035
+I06,candidate_add,2xTI REF3318AIDBZR,HOLD assembly/fault/inrush review,https://www.ti.com/product/REF33
+I07,candidate_add,2each3.40k/10k/2.49k0.1% resistors;1uF100nF localbypass,exact resistorordercodes/BOM quote pending;not family substitutes,own circuit;TIREF33/DRV8874
+P14,reviewed_not_released,TPS259470LRPWR+divider/protectionpassives,REJECT_AS_RELEASED: guaranteed ripple/OV/inrush window unclosed; keepBOM HOLD,https://www.ti.com/product/TPS25947
+P04,retain_HOLD,2xPololu3778,no guaranteed pulseSOA; cannot be sole approvedbraking absorber,https://www.pololu.com/product/3778
+W01,clarify_bare_parts_vs_assembled_kit,5matedpairs=10xred1327+10xblack1327G6+20x1331 contacts;1309G2or1309G8tool,HOLD actualbatteryconnector key/route;1330G4assembledblack mustnotdoublecountcontact,AndersonDS-PP1545/CAT-PPMP
+W02,specify_subparts,430250600x2/430200600x2;430250800x1/430200800x1;430251000x2/430201000x2;430300007/430310007x29eachplusspares;638190000tool,HOLD plugface and actualwireOD/route;socket strip/pull specification read,Molex430250000-SD;ATS638190000-G

@@ -1,0 +1,704 @@
+<?xml version='1.0' encoding='utf-8'?>
+<export version="D">
+  <components>
+    <comp ref="BAT1">
+      <value>Bioenno BLF1206A</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="F1">
+      <value>15A ATO0287015 fuse&lt;100mm fromBAT+</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="S1">
+      <value>BlueSea6006 main disconnect</value>
+      <description>HOLD_TERMINAL_DRAWING</description>
+    </comp>
+    <comp ref="F2">
+      <value>7.5A converter input</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="PS1">
+      <value>MeanWell SD50A5</value>
+      <description>HOLD_PROTECTION_INPUT_TRANSIENT</description>
+    </comp>
+    <comp ref="F3">
+      <value>5A Pi branch</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="U3">
+      <value>TPS259470LRPWR</value>
+      <description>HOLD_POWER_WINDOW</description>
+    </comp>
+    <comp ref="R31">
+      <value>30.9k0.1%</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="R32">
+      <value>10k0.1%</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="R33">
+      <value>32.7k0.1%</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="R34">
+      <value>10k0.1%</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="R35">
+      <value>665ohm0.1% ILIMapprox5A</value>
+      <description>HOLD_CURRENT_WINDOW</description>
+    </comp>
+    <comp ref="C31">
+      <value>10nF50V dVdt</value>
+      <description>HOLD_STARTUP_SOA</description>
+    </comp>
+    <comp ref="C32">
+      <value>1uF25Vceramic input</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="C33">
+      <value>470uF10V output</value>
+      <description>HOLD_STARTUP_SOA</description>
+    </comp>
+    <comp ref="C34">
+      <value>1uF25Vceramic output</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="PI1">
+      <value>RaspberryPi5 4GB GPIO feed candidate</value>
+      <description>HOLD_POWER_AND_USB_PATH</description>
+    </comp>
+    <comp ref="F4">
+      <value>2A sensors branch</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="USB1">
+      <value>D435 supplied USB3 cable; Pi USB3 downstream</value>
+      <description>HOLD_USB_PEAK_BUDGET</description>
+    </comp>
+    <comp ref="USB2">
+      <value>A1 factory USB adapter; Pi USB2 downstream</value>
+      <description>HOLD_USB_PEAK_BUDGET</description>
+    </comp>
+    <comp ref="USB3">
+      <value>STLINK VCP USB no parallel Nucleo5V</value>
+      <description>HOLD_USB_PEAK_BUDGET</description>
+    </comp>
+    <comp ref="F5">
+      <value>7.5A motor branch</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="K1">
+      <value>PanasonicCB1a12V NO main relay</value>
+      <description>HOLD_SOCKET_AND_DC_INTERRUPT</description>
+    </comp>
+    <comp ref="F6">
+      <value>1A coils</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="ES1">
+      <value>XB5AS8444 NC1</value>
+      <description>HOLD_TERMINAL_DRAWING</description>
+    </comp>
+    <comp ref="ES2">
+      <value>XB5AS8444 NC2</value>
+      <description>HOLD_TERMINAL_DRAWING</description>
+    </comp>
+    <comp ref="S2">
+      <value>XB5AA31 manual reset NO</value>
+      <description>HOLD_TERMINAL_DRAWING</description>
+    </comp>
+    <comp ref="K2">
+      <value>OmronMY2N-GS-R DC12/PYF08AE</value>
+      <description>HOLD_SOCKET_TERMINAL_DRAWING</description>
+    </comp>
+    <comp ref="D1">
+      <value>1N4007 cathode+coil</value>
+      <description>HOLD_DROPOUT_DELAY</description>
+    </comp>
+    <comp ref="D2">
+      <value>1N4007 cathode+coil</value>
+      <description>HOLD_DROPOUT_DELAY</description>
+    </comp>
+    <comp ref="R1">
+      <value>10k interlock local pulldown</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="U2">
+      <value>SN74LVC2G08DCTR</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="C2">
+      <value>100nF U2 bypass</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="MCU1">
+      <value>NUCLEOG474RE unchanged authority</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="U1">
+      <value>SN74LVC14AD encoder level translation</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="C1">
+      <value>100nF U1 bypass</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="IMU1">
+      <value>Adafruit4438 LSM6DSOX SPI</value>
+      <description>HOLD_MOUNT_AXES_LATENCY</description>
+    </comp>
+    <comp ref="R51">
+      <value>100k1%</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="R52">
+      <value>20k1%</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="R53">
+      <value>1k ADCseries</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="C51">
+      <value>100nF ADCfilter</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="UL">
+      <value>Pololu4035 DRV8874 modified</value>
+      <description>HOLD_MODIFIED_BOARD_ASSEMBLY</description>
+    </comp>
+    <comp ref="ML">
+      <value>Pololu4753 50:1 DC motor</value>
+      <description>HOLD_MECHANICAL_AND_MOTOR_IDENTIFICATION</description>
+    </comp>
+    <comp ref="URL">
+      <value>REF3318AIDBZR</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RTL">
+      <value>3.40k0.1%</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RBL">
+      <value>10.0k0.1% local to driver</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RSL">
+      <value>2.49k0.1% replaces carrierR3</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RPL">
+      <value>1k local SLEEP pulldown</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="REL">
+      <value>10k local EN pulldown</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RDL">
+      <value>10k local PH pulldown</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RQL">
+      <value>10k REQ pulldown atU2</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RFL">
+      <value>10k nFAULT pullup atMCU</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="CRL">
+      <value>1uF REF output</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="CIL">
+      <value>100nF REF input</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="CBL">
+      <value>2200uF35V FR capacitor</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="CCL">
+      <value>100nF50V local bypass</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="SHL">
+      <value>Pololu3778 at16V NOT RELEASED</value>
+      <description>HOLD_NO_PULSE_SOA</description>
+    </comp>
+    <comp ref="UR">
+      <value>Pololu4035 DRV8874 modified</value>
+      <description>HOLD_MODIFIED_BOARD_ASSEMBLY</description>
+    </comp>
+    <comp ref="MR">
+      <value>Pololu4753 50:1 DC motor</value>
+      <description>HOLD_MECHANICAL_AND_MOTOR_IDENTIFICATION</description>
+    </comp>
+    <comp ref="URR">
+      <value>REF3318AIDBZR</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RTR">
+      <value>3.40k0.1%</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RBR">
+      <value>10.0k0.1% local to driver</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RSR">
+      <value>2.49k0.1% replaces carrierR3</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RPR">
+      <value>1k local SLEEP pulldown</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RER">
+      <value>10k local EN pulldown</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RDR">
+      <value>10k local PH pulldown</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RQR">
+      <value>10k REQ pulldown atU2</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="RFR">
+      <value>10k nFAULT pullup atMCU</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="CRR">
+      <value>1uF REF output</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="CIR">
+      <value>100nF REF input</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="CBR">
+      <value>2200uF35V FR capacitor</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="CCR">
+      <value>100nF50V local bypass</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+    <comp ref="SHR">
+      <value>Pololu3778 at16V NOT RELEASED</value>
+      <description>HOLD_NO_PULSE_SOA</description>
+    </comp>
+    <comp ref="JM1">
+      <value>removable keyed maintenance jumper; fit only with wheels suspended and motor supply disconnected</value>
+      <description>MAINTENANCE_ONLY_NOT_AGENT_CONTROL</description>
+    </comp>
+    <comp ref="RM1">
+      <value>10k receiver-local PC9 pulldown</value>
+      <description>DESIGN_REVIEW</description>
+    </comp>
+  </components>
+  <nets>
+    <net code="1" name="BAT+">
+      <node ref="BAT1" pin="+" />
+      <node ref="F1" pin="1" />
+    </net>
+    <net code="2" name="BUS_ADC">
+      <node ref="MCU1" pin="CN7-35/PC2" />
+      <node ref="R53" pin="2" />
+      <node ref="C51" pin="1" />
+    </net>
+    <net code="3" name="BUS_DIVIDER">
+      <node ref="R51" pin="2" />
+      <node ref="R52" pin="1" />
+      <node ref="R53" pin="1" />
+    </net>
+    <net code="4" name="CHASSIS">
+      <node ref="PS1" pin="FG" />
+    </net>
+    <net code="5" name="CONVERTER+">
+      <node ref="F2" pin="2" />
+      <node ref="PS1" pin="+VIN" />
+    </net>
+    <net code="6" name="CS_L">
+      <node ref="MCU1" pin="CN7-38/PC0" />
+      <node ref="UL" pin="CS" />
+      <node ref="RSL" pin="1" />
+    </net>
+    <net code="7" name="CS_R">
+      <node ref="MCU1" pin="CN7-36/PC1" />
+      <node ref="UR" pin="CS" />
+      <node ref="RSR" pin="1" />
+    </net>
+    <net code="8" name="DIR_L">
+      <node ref="MCU1" pin="CN7-34/PB0" />
+      <node ref="UL" pin="PH/IN2" />
+      <node ref="RDL" pin="1" />
+    </net>
+    <net code="9" name="DIR_R">
+      <node ref="MCU1" pin="CN10-24/PB1" />
+      <node ref="UR" pin="PH/IN2" />
+      <node ref="RDR" pin="1" />
+    </net>
+    <net code="10" name="DISTRIBUTION+">
+      <node ref="S1" pin="OUT" />
+      <node ref="F2" pin="1" />
+      <node ref="F5" pin="1" />
+      <node ref="F6" pin="1" />
+    </net>
+    <net code="11" name="ENC_L_A3">
+      <node ref="MCU1" pin="CN7-28/PA0" />
+      <node ref="U1" pin="2" />
+    </net>
+    <net code="12" name="ENC_L_A5">
+      <node ref="U1" pin="1" />
+      <node ref="ML" pin="ENC_A" />
+    </net>
+    <net code="13" name="ENC_L_B3">
+      <node ref="MCU1" pin="CN7-30/PA1" />
+      <node ref="U1" pin="4" />
+    </net>
+    <net code="14" name="ENC_L_B5">
+      <node ref="U1" pin="3" />
+      <node ref="ML" pin="ENC_B" />
+    </net>
+    <net code="15" name="ENC_R_A3">
+      <node ref="MCU1" pin="CN10-13/PA6" />
+      <node ref="U1" pin="6" />
+    </net>
+    <net code="16" name="ENC_R_A5">
+      <node ref="U1" pin="5" />
+      <node ref="MR" pin="ENC_A" />
+    </net>
+    <net code="17" name="ENC_R_B3">
+      <node ref="MCU1" pin="CN10-15/PA7" />
+      <node ref="U1" pin="8" />
+    </net>
+    <net code="18" name="ENC_R_B5">
+      <node ref="U1" pin="9" />
+      <node ref="MR" pin="ENC_B" />
+    </net>
+    <net code="19" name="ESTOP12_IN">
+      <node ref="F6" pin="2" />
+      <node ref="ES1" pin="NC1_IN" />
+    </net>
+    <net code="20" name="FLT_L">
+      <node ref="MCU1" pin="CN10-4/PC6" />
+      <node ref="UL" pin="FAULT" />
+      <node ref="RFL" pin="1" />
+    </net>
+    <net code="21" name="FLT_R">
+      <node ref="MCU1" pin="CN10-19/PC7" />
+      <node ref="UR" pin="FAULT" />
+      <node ref="RFR" pin="1" />
+    </net>
+    <net code="22" name="FUSED_BAT">
+      <node ref="F1" pin="2" />
+      <node ref="S1" pin="IN" />
+    </net>
+    <net code="23" name="IMODE_L_NC">
+      <node ref="UL" pin="IMODE" />
+    </net>
+    <net code="24" name="IMODE_R_NC">
+      <node ref="UR" pin="IMODE" />
+    </net>
+    <net code="25" name="IMU_DRDY">
+      <node ref="MCU1" pin="CN10-34/PC4" />
+      <node ref="IMU1" pin="INT1" />
+    </net>
+    <net code="26" name="INTERLOCK">
+      <node ref="ES2" pin="NC2_OUT" />
+      <node ref="R1" pin="1" />
+      <node ref="U2" pin="2" />
+      <node ref="U2" pin="6" />
+      <node ref="MCU1" pin="CN10-2/PC8" />
+    </net>
+    <net code="27" name="K1_COIL+">
+      <node ref="K1" pin="COIL+" />
+      <node ref="K2" pin="NO2_OUT" />
+      <node ref="D1" pin="K" />
+    </net>
+    <net code="28" name="K1_SUPPLY">
+      <node ref="F5" pin="2" />
+      <node ref="K1" pin="CONTACT_IN" />
+    </net>
+    <net code="29" name="K2_COIL+">
+      <node ref="S2" pin="NO_OUT" />
+      <node ref="K2" pin="COIL+" />
+      <node ref="K2" pin="NO1_OUT" />
+      <node ref="D2" pin="K" />
+    </net>
+    <net code="30" name="MAINTENANCE_BOOT">
+      <node ref="MCU1" pin="CN10-1/PC9" />
+      <node ref="JM1" pin="2" />
+      <node ref="RM1" pin="1" />
+    </net>
+    <net code="31" name="MCU3V3">
+      <node ref="ES2" pin="NC2_IN" />
+      <node ref="U2" pin="8" />
+      <node ref="C2" pin="1" />
+      <node ref="MCU1" pin="3V3" />
+      <node ref="U1" pin="14" />
+      <node ref="C1" pin="1" />
+      <node ref="IMU1" pin="VIN" />
+      <node ref="URL" pin="1" />
+      <node ref="RFL" pin="2" />
+      <node ref="CIL" pin="1" />
+      <node ref="URR" pin="1" />
+      <node ref="RFR" pin="2" />
+      <node ref="CIR" pin="1" />
+      <node ref="JM1" pin="1" />
+    </net>
+    <net code="32" name="MOTOR+">
+      <node ref="K1" pin="CONTACT_OUT" />
+      <node ref="R51" pin="1" />
+      <node ref="UL" pin="VIN" />
+      <node ref="UR" pin="VIN" />
+    </net>
+    <net code="33" name="MOTOR_L_A">
+      <node ref="UL" pin="OUT1" />
+      <node ref="ML" pin="M+" />
+    </net>
+    <net code="34" name="MOTOR_L_B">
+      <node ref="UL" pin="OUT2" />
+      <node ref="ML" pin="M-" />
+    </net>
+    <net code="35" name="MOTOR_R_A">
+      <node ref="UR" pin="OUT1" />
+      <node ref="MR" pin="M+" />
+    </net>
+    <net code="36" name="MOTOR_R_B">
+      <node ref="UR" pin="OUT2" />
+      <node ref="MR" pin="M-" />
+    </net>
+    <net code="37" name="PI5V">
+      <node ref="U3" pin="6" />
+      <node ref="C33" pin="1" />
+      <node ref="C34" pin="1" />
+      <node ref="PI1" pin="2" />
+      <node ref="PI1" pin="4" />
+    </net>
+    <net code="38" name="PI_AUX_NC">
+      <node ref="U3" pin="3" />
+    </net>
+    <net code="39" name="PI_DVDT">
+      <node ref="U3" pin="7" />
+      <node ref="C31" pin="1" />
+    </net>
+    <net code="40" name="PI_EFUSE_FLT">
+      <node ref="U3" pin="4" />
+    </net>
+    <net code="41" name="PI_EFUSE_IN">
+      <node ref="F3" pin="2" />
+      <node ref="U3" pin="5" />
+      <node ref="R31" pin="1" />
+      <node ref="R33" pin="1" />
+      <node ref="C32" pin="1" />
+    </net>
+    <net code="42" name="PI_ILM">
+      <node ref="U3" pin="9" />
+      <node ref="R35" pin="1" />
+    </net>
+    <net code="43" name="PI_OV">
+      <node ref="U3" pin="2" />
+      <node ref="R33" pin="2" />
+      <node ref="R34" pin="1" />
+    </net>
+    <net code="44" name="PI_TIMER_NC">
+      <node ref="U3" pin="10" />
+    </net>
+    <net code="45" name="PI_USB2_A1">
+      <node ref="PI1" pin="USB2_A1" />
+      <node ref="USB2" pin="DATA" />
+    </net>
+    <net code="46" name="PI_USB2_MCU">
+      <node ref="PI1" pin="USB2_MCU" />
+      <node ref="USB3" pin="DATA" />
+    </net>
+    <net code="47" name="PI_USB3_DATA">
+      <node ref="PI1" pin="USB3_DATA" />
+      <node ref="USB1" pin="DATA" />
+    </net>
+    <net code="48" name="PI_USB_VBUS">
+      <node ref="PI1" pin="USB_VBUS" />
+      <node ref="USB1" pin="VBUS" />
+      <node ref="USB2" pin="VBUS" />
+      <node ref="USB3" pin="VBUS" />
+    </net>
+    <net code="49" name="PI_UV">
+      <node ref="U3" pin="1" />
+      <node ref="R31" pin="2" />
+      <node ref="R32" pin="1" />
+    </net>
+    <net code="50" name="PWM_L">
+      <node ref="MCU1" pin="CN10-23/PA8" />
+      <node ref="UL" pin="EN/IN1" />
+      <node ref="REL" pin="1" />
+    </net>
+    <net code="51" name="PWM_R">
+      <node ref="MCU1" pin="CN10-21/PA9" />
+      <node ref="UR" pin="EN/IN1" />
+      <node ref="RER" pin="1" />
+    </net>
+    <net code="52" name="RAW5V">
+      <node ref="PS1" pin="+VOUT" />
+      <node ref="F3" pin="1" />
+      <node ref="F4" pin="1" />
+    </net>
+    <net code="53" name="REF1V8_L">
+      <node ref="URL" pin="2" />
+      <node ref="RTL" pin="1" />
+      <node ref="CRL" pin="1" />
+    </net>
+    <net code="54" name="REF1V8_R">
+      <node ref="URR" pin="2" />
+      <node ref="RTR" pin="1" />
+      <node ref="CRR" pin="1" />
+    </net>
+    <net code="55" name="REQ_L">
+      <node ref="U2" pin="1" />
+      <node ref="MCU1" pin="CN10-25/PB10" />
+      <node ref="RQL" pin="1" />
+    </net>
+    <net code="56" name="REQ_R">
+      <node ref="U2" pin="5" />
+      <node ref="MCU1" pin="CN10-18/PB11" />
+      <node ref="RQR" pin="1" />
+    </net>
+    <net code="57" name="RESET12">
+      <node ref="ES1" pin="NC1_OUT" />
+      <node ref="S2" pin="NO_IN" />
+      <node ref="K2" pin="NO1_IN" />
+      <node ref="K2" pin="NO2_IN" />
+    </net>
+    <net code="58" name="SENSOR5V">
+      <node ref="F4" pin="2" />
+      <node ref="ML" pin="ENC_VCC" />
+      <node ref="MR" pin="ENC_VCC" />
+    </net>
+    <net code="59" name="SLEEP_L">
+      <node ref="U2" pin="7" />
+      <node ref="UL" pin="SLEEP" />
+      <node ref="RPL" pin="1" />
+    </net>
+    <net code="60" name="SLEEP_R">
+      <node ref="U2" pin="3" />
+      <node ref="UR" pin="SLEEP" />
+      <node ref="RPR" pin="1" />
+    </net>
+    <net code="61" name="SPI_CS">
+      <node ref="MCU1" pin="CN10-16/PB12" />
+      <node ref="IMU1" pin="CS" />
+    </net>
+    <net code="62" name="SPI_MISO">
+      <node ref="MCU1" pin="CN10-28/PB14" />
+      <node ref="IMU1" pin="SDO" />
+    </net>
+    <net code="63" name="SPI_MOSI">
+      <node ref="MCU1" pin="CN10-26/PB15" />
+      <node ref="IMU1" pin="SDI" />
+    </net>
+    <net code="64" name="SPI_SCK">
+      <node ref="MCU1" pin="CN10-30/PB13" />
+      <node ref="IMU1" pin="SCK" />
+    </net>
+    <net code="65" name="STAR_GND">
+      <node ref="BAT1" pin="-" />
+      <node ref="PS1" pin="-VIN" />
+      <node ref="PS1" pin="-VOUT" />
+      <node ref="U3" pin="8" />
+      <node ref="R32" pin="2" />
+      <node ref="R34" pin="2" />
+      <node ref="R35" pin="2" />
+      <node ref="C31" pin="2" />
+      <node ref="C32" pin="2" />
+      <node ref="C33" pin="2" />
+      <node ref="C34" pin="2" />
+      <node ref="PI1" pin="6" />
+      <node ref="PI1" pin="9" />
+      <node ref="PI1" pin="14" />
+      <node ref="PI1" pin="20" />
+      <node ref="USB1" pin="GND" />
+      <node ref="USB2" pin="GND" />
+      <node ref="USB3" pin="GND" />
+      <node ref="K1" pin="COIL-" />
+      <node ref="K2" pin="COIL-" />
+      <node ref="D1" pin="A" />
+      <node ref="D2" pin="A" />
+      <node ref="R1" pin="2" />
+      <node ref="U2" pin="4" />
+      <node ref="C2" pin="2" />
+      <node ref="MCU1" pin="GND" />
+      <node ref="U1" pin="7" />
+      <node ref="U1" pin="11" />
+      <node ref="U1" pin="13" />
+      <node ref="C1" pin="2" />
+      <node ref="IMU1" pin="GND" />
+      <node ref="R52" pin="2" />
+      <node ref="C51" pin="2" />
+      <node ref="UL" pin="GND" />
+      <node ref="UL" pin="PMODE" />
+      <node ref="ML" pin="ENC_GND" />
+      <node ref="URL" pin="3" />
+      <node ref="RBL" pin="2" />
+      <node ref="RSL" pin="2" />
+      <node ref="RPL" pin="2" />
+      <node ref="REL" pin="2" />
+      <node ref="RDL" pin="2" />
+      <node ref="RQL" pin="2" />
+      <node ref="CRL" pin="2" />
+      <node ref="CIL" pin="2" />
+      <node ref="CBL" pin="-" />
+      <node ref="CCL" pin="2" />
+      <node ref="SHL" pin="-" />
+      <node ref="UR" pin="GND" />
+      <node ref="UR" pin="PMODE" />
+      <node ref="MR" pin="ENC_GND" />
+      <node ref="URR" pin="3" />
+      <node ref="RBR" pin="2" />
+      <node ref="RSR" pin="2" />
+      <node ref="RPR" pin="2" />
+      <node ref="RER" pin="2" />
+      <node ref="RDR" pin="2" />
+      <node ref="RQR" pin="2" />
+      <node ref="CRR" pin="2" />
+      <node ref="CIR" pin="2" />
+      <node ref="CBR" pin="-" />
+      <node ref="CCR" pin="2" />
+      <node ref="SHR" pin="-" />
+      <node ref="RM1" pin="2" />
+    </net>
+    <net code="66" name="U1_5Y_NC">
+      <node ref="U1" pin="10" />
+    </net>
+    <net code="67" name="U1_6Y_NC">
+      <node ref="U1" pin="12" />
+    </net>
+    <net code="68" name="VM_L">
+      <node ref="UL" pin="VM" />
+      <node ref="CBL" pin="+" />
+      <node ref="CCL" pin="1" />
+      <node ref="SHL" pin="+" />
+    </net>
+    <net code="69" name="VM_R">
+      <node ref="UR" pin="VM" />
+      <node ref="CBR" pin="+" />
+      <node ref="CCR" pin="1" />
+      <node ref="SHR" pin="+" />
+    </net>
+    <net code="70" name="VREF_L">
+      <node ref="UL" pin="VREF" />
+      <node ref="RTL" pin="2" />
+      <node ref="RBL" pin="1" />
+    </net>
+    <net code="71" name="VREF_R">
+      <node ref="UR" pin="VREF" />
+      <node ref="RTR" pin="2" />
+      <node ref="RBR" pin="1" />
+    </net>
+  </nets>
+</export>

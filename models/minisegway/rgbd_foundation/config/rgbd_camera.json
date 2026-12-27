@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "name": "companion_rgbd",
+  "frame_id": "camera_optical_frame",
+  "width": 640,
+  "height": 480,
+  "frame_rate_hz": 8.0,
+  "vertical_fov_deg": 75.0,
+  "K": [
+    [
+      312.77408948188935,
+      0,
+      319.5
+    ],
+    [
+      0,
+      312.77408948188935,
+      239.5
+    ],
+    [
+      0,
+      0,
+      1.0
+    ]
+  ],
+  "distortion": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "camera_extrinsic": {
+    "rotation_body_camera": [
+      [
+        0.0,
+        0.25881904510252074,
+        0.9659258262890682
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.9659258262890682,
+        0.25881904510252074
+      ]
+    ],
+    "translation_body_camera_m": [
+      0.08,
+      0.0,
+      0.35
+    ],
+    "provisional": false
+  },
+  "calibration_scope": "Exact MuJoCo ideal pinhole only; D435 intrinsics/extrinsics must come from the real driver and measured mount.",
+  "optical_axes": "+X right +Y down +Z forward",
+  "body_axes": "+X forward +Y left +Z up",
+  "pitch_definition": "physical estimated body pitch at acquisition, never actor/robot GT observation",
+  "hardware_execution_ready": false,
+  "sensor_kind": "ideal_rendered_rgbd",
+  "depth_encoding": "32FC1",
+  "depth_unit_m": 1.0,
+  "depth_min_m": 0.2,
+  "depth_max_m": 8.0,
+  "offscreen_samples": 1,
+  "render_flags": {
+    "shadows": false,
+    "reflections": false
+  },
+  "reference_hardware": "RealSense D435 single USB RGB-D; not device tested",
+  "pixel_center_convention": "ros_integer_pixel_centers",
+  "cadence_basis": "15Hz initial real run pair render P50 0.091s/P95 0.152s cannot sustain 66.7ms; choose explicit 8Hz 125ms source cadence without changing 200ms freshness."
+}

@@ -1,0 +1,4422 @@
+[
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.893866071237031,
+    "final_half_second_peak_rate_deg_s": 8.384169680221769,
+    "final_half_second_peak_speed_m_s": 0.0401239038836998,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08290526904590836,
+      0.08427110922376749
+    ],
+    "max_wheel_rms_current_a": 0.08427110922376749,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8879796131129194,
+    "final_half_second_peak_rate_deg_s": 8.241883121034482,
+    "final_half_second_peak_speed_m_s": 0.03948430705079877,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09899402896943311,
+      0.09933365797510424
+    ],
+    "max_wheel_rms_current_a": 0.09933365797510424,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.89913517058273,
+    "final_half_second_peak_rate_deg_s": 8.257381732821575,
+    "final_half_second_peak_speed_m_s": 0.03922259941261047,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08847267863841234,
+      0.08971048762334355
+    ],
+    "max_wheel_rms_current_a": 0.08971048762334355,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8947234336016551,
+    "final_half_second_peak_rate_deg_s": 8.32813627293864,
+    "final_half_second_peak_speed_m_s": 0.040587554350265384,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.1252160958170895,
+      0.1268860836346267
+    ],
+    "max_wheel_rms_current_a": 0.1268860836346267,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8861960702449692,
+    "final_half_second_peak_rate_deg_s": 8.300022777062129,
+    "final_half_second_peak_speed_m_s": 0.039527576647295594,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11572874321001192,
+      0.11385877462529971
+    ],
+    "max_wheel_rms_current_a": 0.11572874321001192,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9252522564047404,
+    "final_half_second_peak_rate_deg_s": 8.590472142818935,
+    "final_half_second_peak_speed_m_s": 0.04196764553368722,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08825158998501251,
+      0.08750014085773035
+    ],
+    "max_wheel_rms_current_a": 0.08825158998501251,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9226145953300755,
+    "final_half_second_peak_rate_deg_s": 8.462044608586247,
+    "final_half_second_peak_speed_m_s": 0.04146078720998283,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.10399205282021955,
+      0.10525941275648183
+    ],
+    "max_wheel_rms_current_a": 0.10525941275648183,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9180152994315367,
+    "final_half_second_peak_rate_deg_s": 8.417745361485576,
+    "final_half_second_peak_speed_m_s": 0.04139078222291665,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09311222780713584,
+      0.09268861983917359
+    ],
+    "max_wheel_rms_current_a": 0.09311222780713584,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9131272684723811,
+    "final_half_second_peak_rate_deg_s": 8.575702906172497,
+    "final_half_second_peak_speed_m_s": 0.04198640520929115,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.13186606933794318,
+      0.13177550803428642
+    ],
+    "max_wheel_rms_current_a": 0.13186606933794318,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9228546349021173,
+    "final_half_second_peak_rate_deg_s": 8.421757859802005,
+    "final_half_second_peak_speed_m_s": 0.04176035535354526,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.12242675591018803,
+      0.12207350251371216
+    ],
+    "max_wheel_rms_current_a": 0.12242675591018803,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 1,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.006537448255124073,
+    "final_half_second_peak_eq_residual_deg": 1.0016652493482476,
+    "final_half_second_peak_rate_deg_s": 8.958954402753633,
+    "final_half_second_peak_speed_m_s": 0.04711224343776445,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09795302417167585,
+      0.09770292024727083
+    ],
+    "max_wheel_rms_current_a": 0.09795302417167585,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 1,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.006537448255124073,
+    "final_half_second_peak_eq_residual_deg": 1.0028143362413369,
+    "final_half_second_peak_rate_deg_s": 8.950760999822714,
+    "final_half_second_peak_speed_m_s": 0.0474562714749518,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.1217319093208174,
+      0.12161806524631553
+    ],
+    "max_wheel_rms_current_a": 0.1217319093208174,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 1,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.006537448255124073,
+    "final_half_second_peak_eq_residual_deg": 0.9962377518939779,
+    "final_half_second_peak_rate_deg_s": 8.950266746838604,
+    "final_half_second_peak_speed_m_s": 0.04731529895451448,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.10777584284308878,
+      0.10831612020919673
+    ],
+    "max_wheel_rms_current_a": 0.10831612020919673,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 1,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.006537448255124073,
+    "final_half_second_peak_eq_residual_deg": 1.0048299131076535,
+    "final_half_second_peak_rate_deg_s": 8.96321434730444,
+    "final_half_second_peak_speed_m_s": 0.046017751786820126,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.15372776273739347,
+      0.1530724965635912
+    ],
+    "max_wheel_rms_current_a": 0.15372776273739347,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "nominal",
+    "payload_kg": 1,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.006537448255124073,
+    "final_half_second_peak_eq_residual_deg": 1.0046410200870237,
+    "final_half_second_peak_rate_deg_s": 8.992350074276265,
+    "final_half_second_peak_speed_m_s": 0.04612105463052867,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.13537715865635888,
+      0.13440667408751536
+    ],
+    "max_wheel_rms_current_a": 0.13537715865635888,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_supply",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8938660530252981,
+    "final_half_second_peak_rate_deg_s": 8.384169721320985,
+    "final_half_second_peak_speed_m_s": 0.04012390449479186,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08290526899437428,
+      0.08427110917337959
+    ],
+    "max_wheel_rms_current_a": 0.08427110917337959,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_supply",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8879795955370069,
+    "final_half_second_peak_rate_deg_s": 8.24188316146135,
+    "final_half_second_peak_speed_m_s": 0.03948430589538227,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09899402893086094,
+      0.09933365793985142
+    ],
+    "max_wheel_rms_current_a": 0.09933365793985142,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_supply",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8991351591754787,
+    "final_half_second_peak_rate_deg_s": 8.25738175887809,
+    "final_half_second_peak_speed_m_s": 0.03922259867161316,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08847267865770125,
+      0.08971048764476622
+    ],
+    "max_wheel_rms_current_a": 0.08971048764476622,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_supply",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8947234558062741,
+    "final_half_second_peak_rate_deg_s": 8.328136297931538,
+    "final_half_second_peak_speed_m_s": 0.040587555839325065,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.1252160958611647,
+      0.12688608367967702
+    ],
+    "max_wheel_rms_current_a": 0.12688608367967702,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_supply",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8861960650264545,
+    "final_half_second_peak_rate_deg_s": 8.300022771116438,
+    "final_half_second_peak_speed_m_s": 0.039527576816859804,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11572874320049306,
+      0.11385877461495349
+    ],
+    "max_wheel_rms_current_a": 0.11572874320049306,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_supply",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9252522479724763,
+    "final_half_second_peak_rate_deg_s": 8.590472133321752,
+    "final_half_second_peak_speed_m_s": 0.041967645810437486,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08825158996702144,
+      0.08750014083982345
+    ],
+    "max_wheel_rms_current_a": 0.08825158996702144,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_supply",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9226146335897362,
+    "final_half_second_peak_rate_deg_s": 8.462044518777635,
+    "final_half_second_peak_speed_m_s": 0.04146078973691241,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.10399205282483617,
+      0.10525941274655362
+    ],
+    "max_wheel_rms_current_a": 0.10525941274655362,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_supply",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9180152974716219,
+    "final_half_second_peak_rate_deg_s": 8.417745365934637,
+    "final_half_second_peak_speed_m_s": 0.041390782091913325,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09311222780384716,
+      0.09268861983629138
+    ],
+    "max_wheel_rms_current_a": 0.09311222780384716,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_supply",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9131272691988767,
+    "final_half_second_peak_rate_deg_s": 8.575702904485146,
+    "final_half_second_peak_speed_m_s": 0.04198640525842687,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.13186606933953696,
+      0.13177550803591004
+    ],
+    "max_wheel_rms_current_a": 0.13186606933953696,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_supply",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9228546445529096,
+    "final_half_second_peak_rate_deg_s": 8.421757837227762,
+    "final_half_second_peak_speed_m_s": 0.04176035599614388,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.12242675592776986,
+      0.12207350253158653
+    ],
+    "max_wheel_rms_current_a": 0.12242675592776986,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8950360460023762,
+    "final_half_second_peak_rate_deg_s": 6.9567956088065825,
+    "final_half_second_peak_speed_m_s": 0.036821810254272454,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08844758224093066,
+      0.0899914408665854
+    ],
+    "max_wheel_rms_current_a": 0.0899914408665854,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8934528863664088,
+    "final_half_second_peak_rate_deg_s": 6.94837821005436,
+    "final_half_second_peak_speed_m_s": 0.03655757669972013,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.10951754241266087,
+      0.11012827596505793
+    ],
+    "max_wheel_rms_current_a": 0.11012827596505793,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8886027570201618,
+    "final_half_second_peak_rate_deg_s": 6.943733899526813,
+    "final_half_second_peak_speed_m_s": 0.03713773194074339,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09619947016553335,
+      0.09681879812970325
+    ],
+    "max_wheel_rms_current_a": 0.09681879812970325,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8843447611779875,
+    "final_half_second_peak_rate_deg_s": 7.00809093950619,
+    "final_half_second_peak_speed_m_s": 0.03722205922694122,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.14000956219023256,
+      0.1403798606333023
+    ],
+    "max_wheel_rms_current_a": 0.1403798606333023,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8934856841821358,
+    "final_half_second_peak_rate_deg_s": 6.916525146137157,
+    "final_half_second_peak_speed_m_s": 0.03645857360617688,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.12423415022199623,
+      0.12337265891238446
+    ],
+    "max_wheel_rms_current_a": 0.12423415022199623,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9205529330519552,
+    "final_half_second_peak_rate_deg_s": 7.00248650519741,
+    "final_half_second_peak_speed_m_s": 0.03878610759382974,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09483248301944495,
+      0.09417118788901613
+    ],
+    "max_wheel_rms_current_a": 0.09483248301944495,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9167828853218508,
+    "final_half_second_peak_rate_deg_s": 7.059978062484863,
+    "final_half_second_peak_speed_m_s": 0.039160358456658384,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11945980905124491,
+      0.11934661235013379
+    ],
+    "max_wheel_rms_current_a": 0.11945980905124491,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9087879205592486,
+    "final_half_second_peak_rate_deg_s": 7.027404522969051,
+    "final_half_second_peak_speed_m_s": 0.038782374815574304,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.10188408467567184,
+      0.10401431364066675
+    ],
+    "max_wheel_rms_current_a": 0.10401431364066675,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9189226009617693,
+    "final_half_second_peak_rate_deg_s": 7.0024418273850015,
+    "final_half_second_peak_speed_m_s": 0.03889052608964422,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.15283004623952592,
+      0.15199024088112525
+    ],
+    "max_wheel_rms_current_a": 0.15283004623952592,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.912966256949682,
+    "final_half_second_peak_rate_deg_s": 7.0701539035777525,
+    "final_half_second_peak_speed_m_s": 0.03857982597452924,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.1344499427042721,
+      0.13377833772950565
+    ],
+    "max_wheel_rms_current_a": 0.1344499427042721,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "cold_high_torque",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.9255938319259347,
+    "final_half_second_peak_rate_deg_s": 9.369079228974057,
+    "final_half_second_peak_speed_m_s": 0.04284537880680615,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08382512879344287,
+      0.0846441874046257
+    ],
+    "max_wheel_rms_current_a": 0.0846441874046257,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "cold_high_torque",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.07111543579831232,
+    "final_half_second_peak_rate_deg_s": 2.8409622331575135,
+    "final_half_second_peak_speed_m_s": 0.009007355070415906,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09940090580804925,
+      0.09968928391393707
+    ],
+    "max_wheel_rms_current_a": 0.09968928391393707,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "cold_high_torque",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.9200313989585293,
+    "final_half_second_peak_rate_deg_s": 9.377848761351743,
+    "final_half_second_peak_speed_m_s": 0.04305715691810923,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.0868330975097241,
+      0.09215651238902187
+    ],
+    "max_wheel_rms_current_a": 0.09215651238902187,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "cold_high_torque",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.9203271149667472,
+    "final_half_second_peak_rate_deg_s": 9.340228183570236,
+    "final_half_second_peak_speed_m_s": 0.04290743208774899,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11986088081349972,
+      0.12108041474706308
+    ],
+    "max_wheel_rms_current_a": 0.12108041474706308,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "cold_high_torque",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.9230850203105756,
+    "final_half_second_peak_rate_deg_s": 9.437232683305446,
+    "final_half_second_peak_speed_m_s": 0.042784539672543136,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11068819304685733,
+      0.11267183545208018
+    ],
+    "max_wheel_rms_current_a": 0.11267183545208018,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "cold_high_torque",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.959759655800131,
+    "final_half_second_peak_rate_deg_s": 9.67166224890129,
+    "final_half_second_peak_speed_m_s": 0.0454253529963519,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.0891021475097236,
+      0.08777511173223607
+    ],
+    "max_wheel_rms_current_a": 0.0891021475097236,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "cold_high_torque",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9552157222953214,
+    "final_half_second_peak_rate_deg_s": 9.611381505221711,
+    "final_half_second_peak_speed_m_s": 0.04546734509606701,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.10173718046647473,
+      0.10354241176217939
+    ],
+    "max_wheel_rms_current_a": 0.10354241176217939,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "cold_high_torque",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9585125907313138,
+    "final_half_second_peak_rate_deg_s": 9.582228617268205,
+    "final_half_second_peak_speed_m_s": 0.04512343113298956,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09402368607137815,
+      0.0949924484370445
+    ],
+    "max_wheel_rms_current_a": 0.0949924484370445,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "cold_high_torque",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9558668605719186,
+    "final_half_second_peak_rate_deg_s": 9.599250230278555,
+    "final_half_second_peak_speed_m_s": 0.04515420549128482,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.12845798725659485,
+      0.12963178495663347
+    ],
+    "max_wheel_rms_current_a": 0.12963178495663347,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "cold_high_torque",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9602214187291828,
+    "final_half_second_peak_rate_deg_s": 9.658370190201772,
+    "final_half_second_peak_speed_m_s": 0.04563286548407862,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.1176173911799568,
+      0.1194321295538012
+    ],
+    "max_wheel_rms_current_a": 0.1194321295538012,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.9815818018153136,
+    "final_half_second_peak_rate_deg_s": 8.824524764233042,
+    "final_half_second_peak_speed_m_s": 0.045874129988369025,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.0966782141793078,
+      0.09641746079272817
+    ],
+    "max_wheel_rms_current_a": 0.0966782141793078,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.9834289817349028,
+    "final_half_second_peak_rate_deg_s": 8.798614327904644,
+    "final_half_second_peak_speed_m_s": 0.04579921301885644,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11373071424207086,
+      0.1137821462193364
+    ],
+    "max_wheel_rms_current_a": 0.1137821462193364,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.9778706866572221,
+    "final_half_second_peak_rate_deg_s": 8.761761248516688,
+    "final_half_second_peak_speed_m_s": 0.045568171155176744,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.10141072310447173,
+      0.10408744637772537
+    ],
+    "max_wheel_rms_current_a": 0.10408744637772537,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.9839372404082268,
+    "final_half_second_peak_rate_deg_s": 8.801421041195864,
+    "final_half_second_peak_speed_m_s": 0.04566992331374041,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.14296858021753658,
+      0.1431570605702484
+    ],
+    "max_wheel_rms_current_a": 0.1431570605702484,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.9817529463921562,
+    "final_half_second_peak_rate_deg_s": 8.885400115601447,
+    "final_half_second_peak_speed_m_s": 0.046135678945552226,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.13216915553708425,
+      0.13299939986730464
+    ],
+    "max_wheel_rms_current_a": 0.13299939986730464,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 1.0074693587701447,
+    "final_half_second_peak_rate_deg_s": 8.987863853994257,
+    "final_half_second_peak_speed_m_s": 0.04752987940470574,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09858695702132973,
+      0.10128271071644206
+    ],
+    "max_wheel_rms_current_a": 0.10128271071644206,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 1.0096779460124259,
+    "final_half_second_peak_rate_deg_s": 9.017657327745605,
+    "final_half_second_peak_speed_m_s": 0.04796178092616659,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11967164715760498,
+      0.12011018488123962
+    ],
+    "max_wheel_rms_current_a": 0.12011018488123962,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 1.01179493007883,
+    "final_half_second_peak_rate_deg_s": 8.990189658745374,
+    "final_half_second_peak_speed_m_s": 0.04761639497965679,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.10721959926531315,
+      0.10785119042037176
+    ],
+    "max_wheel_rms_current_a": 0.10785119042037176,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.3592867878005554,
+    "final_half_second_peak_rate_deg_s": 3.3193024317911535,
+    "final_half_second_peak_speed_m_s": 0.016447182156807044,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.15116908947628005,
+      0.15064604663161726
+    ],
+    "max_wheel_rms_current_a": 0.15116908947628005,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 1.0100015082614384,
+    "final_half_second_peak_rate_deg_s": 8.995595693679698,
+    "final_half_second_peak_speed_m_s": 0.04707577101818651,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.13959679224952254,
+      0.13981875176350986
+    ],
+    "max_wheel_rms_current_a": 0.13981875176350986,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.01967261220880875,
+    "final_half_second_peak_rate_deg_s": 0.2617253951812153,
+    "final_half_second_peak_speed_m_s": 0.0014053821434593492,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.1988730617833521,
+      0.19836389134675642
+    ],
+    "max_wheel_rms_current_a": 0.1988730617833521,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.008719819615126802,
+    "final_half_second_peak_rate_deg_s": 0.20234629099340434,
+    "final_half_second_peak_speed_m_s": 0.0008559526020718418,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.2035254085401937,
+      0.20371745425797474
+    ],
+    "max_wheel_rms_current_a": 0.20371745425797474,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.0790411378970935,
+    "final_half_second_peak_rate_deg_s": 0.6767436568338073,
+    "final_half_second_peak_speed_m_s": 0.00436252256126903,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.20027780280604116,
+      0.19995173171906125
+    ],
+    "max_wheel_rms_current_a": 0.20027780280604116,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.0060039536862201955,
+    "final_half_second_peak_rate_deg_s": 0.11628308650722607,
+    "final_half_second_peak_speed_m_s": 0.0006508802563565473,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.21773615488332257,
+      0.21743025321524023
+    ],
+    "max_wheel_rms_current_a": 0.21773615488332257,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.01829375199592994,
+    "final_half_second_peak_rate_deg_s": 0.28026841826571885,
+    "final_half_second_peak_speed_m_s": 0.0012365008340411866,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.21119220586653778,
+      0.21151052969170547
+    ],
+    "max_wheel_rms_current_a": 0.21151052969170547,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.013087335309196077,
+    "final_half_second_peak_rate_deg_s": 0.22206332423765474,
+    "final_half_second_peak_speed_m_s": 0.0009497786349262104,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.1987640581801492,
+      0.1975108138538879
+    ],
+    "max_wheel_rms_current_a": 0.1987640581801492,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.009390945081030706,
+    "final_half_second_peak_rate_deg_s": 0.1622434820661125,
+    "final_half_second_peak_speed_m_s": 0.0006402480188045023,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.20367281012299915,
+      0.20389544631523854
+    ],
+    "max_wheel_rms_current_a": 0.20389544631523854,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.02108719479724498,
+    "final_half_second_peak_rate_deg_s": 0.25871311899904914,
+    "final_half_second_peak_speed_m_s": 0.0010517582373165562,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.20004991975821895,
+      0.20003162155941215
+    ],
+    "max_wheel_rms_current_a": 0.20004991975821895,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.05924420386284958,
+    "final_half_second_peak_rate_deg_s": 0.446896164219185,
+    "final_half_second_peak_speed_m_s": 0.0018460670474297917,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.21968453026275117,
+      0.21940409931149255
+    ],
+    "max_wheel_rms_current_a": 0.21968453026275117,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.03787170929849575,
+    "final_half_second_peak_rate_deg_s": 0.26485483402888976,
+    "final_half_second_peak_speed_m_s": 0.0018727908721944825,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.2133628788471487,
+      0.21171174769841355
+    ],
+    "max_wheel_rms_current_a": 0.2133628788471487,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_friction",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8957717011079809,
+    "final_half_second_peak_rate_deg_s": 8.33169917218788,
+    "final_half_second_peak_speed_m_s": 0.039824446671455085,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08186358897204604,
+      0.084850505009532
+    ],
+    "max_wheel_rms_current_a": 0.084850505009532,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_friction",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8867087564284427,
+    "final_half_second_peak_rate_deg_s": 8.212874524523858,
+    "final_half_second_peak_speed_m_s": 0.03931189561143755,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09776589960344255,
+      0.09991336283389667
+    ],
+    "max_wheel_rms_current_a": 0.09991336283389667,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_friction",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8929907145197417,
+    "final_half_second_peak_rate_deg_s": 8.223368419809166,
+    "final_half_second_peak_speed_m_s": 0.03973763324368758,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08748259992700227,
+      0.08950207015579283
+    ],
+    "max_wheel_rms_current_a": 0.08950207015579283,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_friction",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.886277518818139,
+    "final_half_second_peak_rate_deg_s": 8.240787120766429,
+    "final_half_second_peak_speed_m_s": 0.03950873585936783,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.126399379961464,
+      0.1259244607383123
+    ],
+    "max_wheel_rms_current_a": 0.126399379961464,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_friction",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8928057461405674,
+    "final_half_second_peak_rate_deg_s": 8.260398102680115,
+    "final_half_second_peak_speed_m_s": 0.03926616790927532,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11420919031374965,
+      0.11576338486533518
+    ],
+    "max_wheel_rms_current_a": 0.11576338486533518,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_friction",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9218889925043122,
+    "final_half_second_peak_rate_deg_s": 8.472102182669277,
+    "final_half_second_peak_speed_m_s": 0.04178546419870969,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.0866351310050131,
+      0.08845859455306163
+    ],
+    "max_wheel_rms_current_a": 0.08845859455306163,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_friction",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9226212554963744,
+    "final_half_second_peak_rate_deg_s": 8.402676344290384,
+    "final_half_second_peak_speed_m_s": 0.041041392206025595,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.1039602773640171,
+      0.10420506267315602
+    ],
+    "max_wheel_rms_current_a": 0.10420506267315602,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_friction",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.92324494879228,
+    "final_half_second_peak_rate_deg_s": 8.409226593024401,
+    "final_half_second_peak_speed_m_s": 0.041721899654812704,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09228665767047455,
+      0.0934943614769784
+    ],
+    "max_wheel_rms_current_a": 0.0934943614769784,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_friction",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9088912987024176,
+    "final_half_second_peak_rate_deg_s": 8.518779820361644,
+    "final_half_second_peak_speed_m_s": 0.04164795238057691,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.13202607227826835,
+      0.13117116514727417
+    ],
+    "max_wheel_rms_current_a": 0.13202607227826835,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "low_friction",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9239844829781803,
+    "final_half_second_peak_rate_deg_s": 8.44180713920357,
+    "final_half_second_peak_speed_m_s": 0.04144062447595146,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.12217643668151155,
+      0.12269626739477285
+    ],
+    "max_wheel_rms_current_a": 0.12269626739477285,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "delayed_noisy",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8920861081922886,
+    "final_half_second_peak_rate_deg_s": 8.478034286446364,
+    "final_half_second_peak_speed_m_s": 0.040098014056115204,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08719001531726249,
+      0.0908445299940678
+    ],
+    "max_wheel_rms_current_a": 0.0908445299940678,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "delayed_noisy",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.9083503514276428,
+    "final_half_second_peak_rate_deg_s": 8.63930641086002,
+    "final_half_second_peak_speed_m_s": 0.03987322850097218,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.10555133692391992,
+      0.10657711577685498
+    ],
+    "max_wheel_rms_current_a": 0.10657711577685498,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "delayed_noisy",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.9128499491519394,
+    "final_half_second_peak_rate_deg_s": 8.531747647203263,
+    "final_half_second_peak_speed_m_s": 0.039841945456484215,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08964953171924024,
+      0.0928302328509355
+    ],
+    "max_wheel_rms_current_a": 0.0928302328509355,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "delayed_noisy",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.9040479951192419,
+    "final_half_second_peak_rate_deg_s": 8.691453659940928,
+    "final_half_second_peak_speed_m_s": 0.04035158586809131,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.12862171275294326,
+      0.12864801284314784
+    ],
+    "max_wheel_rms_current_a": 0.12864801284314784,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "delayed_noisy",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.9231124895970104,
+    "final_half_second_peak_rate_deg_s": 8.534887900865648,
+    "final_half_second_peak_speed_m_s": 0.039481642552782026,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11477663004659423,
+      0.11305281868567107
+    ],
+    "max_wheel_rms_current_a": 0.11477663004659423,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "delayed_noisy",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9227388764273032,
+    "final_half_second_peak_rate_deg_s": 8.694627227066654,
+    "final_half_second_peak_speed_m_s": 0.041423894997080074,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09175842319614289,
+      0.09433644143293089
+    ],
+    "max_wheel_rms_current_a": 0.09433644143293089,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "delayed_noisy",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9386561378478137,
+    "final_half_second_peak_rate_deg_s": 8.70852095942585,
+    "final_half_second_peak_speed_m_s": 0.04215483092932051,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11157399611108221,
+      0.11313189614543352
+    ],
+    "max_wheel_rms_current_a": 0.11313189614543352,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "delayed_noisy",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9358441012487815,
+    "final_half_second_peak_rate_deg_s": 8.787181476083633,
+    "final_half_second_peak_speed_m_s": 0.0418823776646717,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09373798778010613,
+      0.09817804979482059
+    ],
+    "max_wheel_rms_current_a": 0.09817804979482059,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "delayed_noisy",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9362647022206331,
+    "final_half_second_peak_rate_deg_s": 8.594976571543839,
+    "final_half_second_peak_speed_m_s": 0.04002283951328616,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.130901014858675,
+      0.13076132059979517
+    ],
+    "max_wheel_rms_current_a": 0.130901014858675,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "delayed_noisy",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.941184889165925,
+    "final_half_second_peak_rate_deg_s": 8.666425377886577,
+    "final_half_second_peak_speed_m_s": 0.04249370215810368,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.12043376892094919,
+      0.12348678912214561
+    ],
+    "max_wheel_rms_current_a": 0.12348678912214561,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_front",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.893866071237031,
+    "final_half_second_peak_rate_deg_s": 8.384169680221769,
+    "final_half_second_peak_speed_m_s": 0.0401239038836998,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08290526904590836,
+      0.08427110922376749
+    ],
+    "max_wheel_rms_current_a": 0.08427110922376749,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_front",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8879796131129194,
+    "final_half_second_peak_rate_deg_s": 8.241883121034482,
+    "final_half_second_peak_speed_m_s": 0.03948430705079877,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09899402896943311,
+      0.09933365797510424
+    ],
+    "max_wheel_rms_current_a": 0.09933365797510424,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_front",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.89913517058273,
+    "final_half_second_peak_rate_deg_s": 8.257381732821575,
+    "final_half_second_peak_speed_m_s": 0.03922259941261047,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08847267863841234,
+      0.08971048762334355
+    ],
+    "max_wheel_rms_current_a": 0.08971048762334355,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_front",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8947234336016551,
+    "final_half_second_peak_rate_deg_s": 8.32813627293864,
+    "final_half_second_peak_speed_m_s": 0.040587554350265384,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.1252160958170895,
+      0.1268860836346267
+    ],
+    "max_wheel_rms_current_a": 0.1268860836346267,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_front",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8861960702449692,
+    "final_half_second_peak_rate_deg_s": 8.300022777062129,
+    "final_half_second_peak_speed_m_s": 0.039527576647295594,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11572874321001192,
+      0.11385877462529971
+    ],
+    "max_wheel_rms_current_a": 0.11572874321001192,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_front",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": -0.005489702872921003,
+    "final_half_second_peak_eq_residual_deg": 0.9150464257823147,
+    "final_half_second_peak_rate_deg_s": 8.442887485573133,
+    "final_half_second_peak_speed_m_s": 0.04185855860172808,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08283389492483181,
+      0.08523905591289843
+    ],
+    "max_wheel_rms_current_a": 0.08523905591289843,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_front",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": -0.005489702872921003,
+    "final_half_second_peak_eq_residual_deg": 0.9255435815014807,
+    "final_half_second_peak_rate_deg_s": 8.483917657921568,
+    "final_half_second_peak_speed_m_s": 0.04161270310964494,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.10566676339226555,
+      0.10720234703105623
+    ],
+    "max_wheel_rms_current_a": 0.10720234703105623,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_front",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": -0.005489702872921003,
+    "final_half_second_peak_eq_residual_deg": 0.9165070220852504,
+    "final_half_second_peak_rate_deg_s": 8.514363375941494,
+    "final_half_second_peak_speed_m_s": 0.04174827049101148,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09646103707376756,
+      0.09588324416504415
+    ],
+    "max_wheel_rms_current_a": 0.09646103707376756,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_front",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": -0.005489702872921003,
+    "final_half_second_peak_eq_residual_deg": 0.9275388649356132,
+    "final_half_second_peak_rate_deg_s": 8.541035349626629,
+    "final_half_second_peak_speed_m_s": 0.04209416902576246,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.1357311111310782,
+      0.1355806076733595
+    ],
+    "max_wheel_rms_current_a": 0.1357311111310782,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_front",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": -0.005489702872921003,
+    "final_half_second_peak_eq_residual_deg": 0.21196428531736505,
+    "final_half_second_peak_rate_deg_s": 3.1234338150732195,
+    "final_half_second_peak_speed_m_s": 0.01238433165093843,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11946558401992931,
+      0.11873643780377992
+    ],
+    "max_wheel_rms_current_a": 0.11946558401992931,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_rear",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.893866071237031,
+    "final_half_second_peak_rate_deg_s": 8.384169680221769,
+    "final_half_second_peak_speed_m_s": 0.0401239038836998,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08290526904590836,
+      0.08427110922376749
+    ],
+    "max_wheel_rms_current_a": 0.08427110922376749,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_rear",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8879796131129194,
+    "final_half_second_peak_rate_deg_s": 8.241883121034482,
+    "final_half_second_peak_speed_m_s": 0.03948430705079877,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09899402896943311,
+      0.09933365797510424
+    ],
+    "max_wheel_rms_current_a": 0.09933365797510424,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_rear",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.89913517058273,
+    "final_half_second_peak_rate_deg_s": 8.257381732821575,
+    "final_half_second_peak_speed_m_s": 0.03922259941261047,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08847267863841234,
+      0.08971048762334355
+    ],
+    "max_wheel_rms_current_a": 0.08971048762334355,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_rear",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8947234336016551,
+    "final_half_second_peak_rate_deg_s": 8.32813627293864,
+    "final_half_second_peak_speed_m_s": 0.040587554350265384,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.1252160958170895,
+      0.1268860836346267
+    ],
+    "max_wheel_rms_current_a": 0.1268860836346267,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_rear",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8861960702449692,
+    "final_half_second_peak_rate_deg_s": 8.300022777062129,
+    "final_half_second_peak_speed_m_s": 0.039527576647295594,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11572874321001192,
+      0.11385877462529971
+    ],
+    "max_wheel_rms_current_a": 0.11572874321001192,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_rear",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.02314832221820006,
+    "final_half_second_peak_eq_residual_deg": 0.9239436625691588,
+    "final_half_second_peak_rate_deg_s": 8.422606567096228,
+    "final_half_second_peak_speed_m_s": 0.04126732314748934,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08757359740747209,
+      0.08910999181135557
+    ],
+    "max_wheel_rms_current_a": 0.08910999181135557,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_rear",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.02314832221820006,
+    "final_half_second_peak_eq_residual_deg": 0.9249181452248352,
+    "final_half_second_peak_rate_deg_s": 8.506017056200013,
+    "final_half_second_peak_speed_m_s": 0.041435527214351876,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.10435448423834906,
+      0.10635980260286873
+    ],
+    "max_wheel_rms_current_a": 0.10635980260286873,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_rear",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.02314832221820006,
+    "final_half_second_peak_eq_residual_deg": 0.9240291486087793,
+    "final_half_second_peak_rate_deg_s": 8.52552395348629,
+    "final_half_second_peak_speed_m_s": 0.04228850471859965,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09269225975428741,
+      0.09174038204854529
+    ],
+    "max_wheel_rms_current_a": 0.09269225975428741,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_rear",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.02314832221820006,
+    "final_half_second_peak_eq_residual_deg": 0.9185358238246749,
+    "final_half_second_peak_rate_deg_s": 8.465973311487785,
+    "final_half_second_peak_speed_m_s": 0.04257201193541054,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.12716880945026968,
+      0.12771477020306113
+    ],
+    "max_wheel_rms_current_a": 0.12771477020306113,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "payload_rear",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.02314832221820006,
+    "final_half_second_peak_eq_residual_deg": 0.9297915498505832,
+    "final_half_second_peak_rate_deg_s": 8.560072901018767,
+    "final_half_second_peak_speed_m_s": 0.04210194012206882,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.12291539590651993,
+      0.12384713139710786
+    ],
+    "max_wheel_rms_current_a": 0.12384713139710786,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.893866071237031,
+    "final_half_second_peak_rate_deg_s": 8.384169680221769,
+    "final_half_second_peak_speed_m_s": 0.0401239038836998,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08290526904590836,
+      0.08427110922376749
+    ],
+    "max_wheel_rms_current_a": 0.08427110922376749,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.890971085101932,
+    "final_half_second_peak_rate_deg_s": 8.287456218460939,
+    "final_half_second_peak_speed_m_s": 0.039666037491966705,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09741802379470162,
+      0.09899896606542544
+    ],
+    "max_wheel_rms_current_a": 0.09899896606542544,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.89913517058273,
+    "final_half_second_peak_rate_deg_s": 8.257381732821575,
+    "final_half_second_peak_speed_m_s": 0.03922259941261047,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08847267863841234,
+      0.08971048762334355
+    ],
+    "max_wheel_rms_current_a": 0.08971048762334355,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8986093750513658,
+    "final_half_second_peak_rate_deg_s": 8.351326809956122,
+    "final_half_second_peak_speed_m_s": 0.03974325770337607,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.1256257813251209,
+      0.12628776990457746
+    ],
+    "max_wheel_rms_current_a": 0.12628776990457746,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.8913692960615659,
+    "final_half_second_peak_rate_deg_s": 8.374022023201364,
+    "final_half_second_peak_speed_m_s": 0.039475524654295754,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11397746809859081,
+      0.1145386056798731
+    ],
+    "max_wheel_rms_current_a": 0.1145386056798731,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9252522564047404,
+    "final_half_second_peak_rate_deg_s": 8.590472142818935,
+    "final_half_second_peak_speed_m_s": 0.04196764553368722,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.08825158998501251,
+      0.08750014085773035
+    ],
+    "max_wheel_rms_current_a": 0.08825158998501251,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9247315989175167,
+    "final_half_second_peak_rate_deg_s": 8.446726497320363,
+    "final_half_second_peak_speed_m_s": 0.04157752086361672,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.10421534712409683,
+      0.1038127427701262
+    ],
+    "max_wheel_rms_current_a": 0.10421534712409683,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9180152994315367,
+    "final_half_second_peak_rate_deg_s": 8.417745361485576,
+    "final_half_second_peak_speed_m_s": 0.04139078222291665,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.09311222780713584,
+      0.09268861983917359
+    ],
+    "max_wheel_rms_current_a": 0.09311222780713584,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.1323034985874683,
+    "final_half_second_peak_rate_deg_s": 0.8499548771207442,
+    "final_half_second_peak_speed_m_s": 0.005570738925143303,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.13369365456408785,
+      0.13309158015492611
+    ],
+    "max_wheel_rms_current_a": 0.13369365456408785,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.9259445539305118,
+    "final_half_second_peak_rate_deg_s": 8.429623522597602,
+    "final_half_second_peak_speed_m_s": 0.042063402065908195,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.12212881029277395,
+      0.12112685311978935
+    ],
+    "max_wheel_rms_current_a": 0.12212881029277395,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.2970157781406103,
+    "final_half_second_peak_rate_deg_s": 1.845708406386491,
+    "final_half_second_peak_speed_m_s": 0.024024801233541455,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.19761869198536705,
+      0.1976710472592456
+    ],
+    "max_wheel_rms_current_a": 0.1976710472592456,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.061325620888140656,
+    "final_half_second_peak_rate_deg_s": 1.060945958813611,
+    "final_half_second_peak_speed_m_s": 0.008678065770881555,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.20871593729204774,
+      0.20885947812071148
+    ],
+    "max_wheel_rms_current_a": 0.20885947812071148,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.2977736750433079,
+    "final_half_second_peak_rate_deg_s": 1.7749554147532025,
+    "final_half_second_peak_speed_m_s": 0.023501075378692136,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.20133063206514842,
+      0.20110250018099982
+    ],
+    "max_wheel_rms_current_a": 0.20133063206514842,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.04366030258153353,
+    "final_half_second_peak_rate_deg_s": 0.8002781613955553,
+    "final_half_second_peak_speed_m_s": 0.004830938814304671,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.24763562553369048,
+      0.2470325677278477
+    ],
+    "max_wheel_rms_current_a": 0.24763562553369048,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.3348017051153771,
+    "final_half_second_peak_rate_deg_s": 0.9458574506240686,
+    "final_half_second_peak_speed_m_s": 0.010689373341450214,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.22255561552628586,
+      0.2225055408102096
+    ],
+    "max_wheel_rms_current_a": 0.22255561552628586,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.25882162737026937,
+    "final_half_second_peak_rate_deg_s": 1.5296687581720103,
+    "final_half_second_peak_speed_m_s": 0.0203972266676455,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.19538360249880557,
+      0.19535470566733162
+    ],
+    "max_wheel_rms_current_a": 0.19538360249880557,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.2264232637926468,
+    "final_half_second_peak_rate_deg_s": 0.9421158931888366,
+    "final_half_second_peak_speed_m_s": 0.003584443460711603,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.20808423601076567,
+      0.20802956362125274
+    ],
+    "max_wheel_rms_current_a": 0.20808423601076567,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.30270497608736996,
+    "final_half_second_peak_rate_deg_s": 2.284205575930651,
+    "final_half_second_peak_speed_m_s": 0.025925626339876762,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.20190346240182938,
+      0.20173574427600796
+    ],
+    "max_wheel_rms_current_a": 0.20190346240182938,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.2659621765690556,
+    "final_half_second_peak_rate_deg_s": 1.098919454997869,
+    "final_half_second_peak_speed_m_s": 0.013661657466940367,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.25452516005190345,
+      0.25423352746296307
+    ],
+    "max_wheel_rms_current_a": 0.25452516005190345,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.07960142770489777,
+    "final_half_second_peak_rate_deg_s": 1.0614072120577585,
+    "final_half_second_peak_speed_m_s": 0.006532050768284715,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.22468711172635503,
+      0.22432144238752022
+    ],
+    "max_wheel_rms_current_a": 0.22468711172635503,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 1,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.00704880855055223,
+    "final_half_second_peak_eq_residual_deg": 0.21962511386201472,
+    "final_half_second_peak_rate_deg_s": 1.1504268210690305,
+    "final_half_second_peak_speed_m_s": 0.0031989684508858755,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.19687571313737318,
+      0.19701871961516457
+    ],
+    "max_wheel_rms_current_a": 0.19701871961516457,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 1,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.00704880855055223,
+    "final_half_second_peak_eq_residual_deg": 0.28714544451733304,
+    "final_half_second_peak_rate_deg_s": 2.0231650160038552,
+    "final_half_second_peak_speed_m_s": 0.022607099504750195,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.22327106993535573,
+      0.22322988825775775
+    ],
+    "max_wheel_rms_current_a": 0.22327106993535573,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 1,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.00704880855055223,
+    "final_half_second_peak_eq_residual_deg": 0.23782925251979464,
+    "final_half_second_peak_rate_deg_s": 1.1639035077636033,
+    "final_half_second_peak_speed_m_s": 0.00499045090374814,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.2011013198776153,
+      0.20133533871647719
+    ],
+    "max_wheel_rms_current_a": 0.20133533871647719,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 1,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.00704880855055223,
+    "final_half_second_peak_eq_residual_deg": 0.28602908941986627,
+    "final_half_second_peak_rate_deg_s": 2.002443582830202,
+    "final_half_second_peak_speed_m_s": 0.02258170388821792,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.28892377531507313,
+      0.2878017347636409
+    ],
+    "max_wheel_rms_current_a": 0.28892377531507313,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_run",
+    "profile": "combined_adverse",
+    "payload_kg": 1,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.00704880855055223,
+    "final_half_second_peak_eq_residual_deg": 0.2849510145767497,
+    "final_half_second_peak_rate_deg_s": 2.010733735847038,
+    "final_half_second_peak_speed_m_s": 0.023369123239670653,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.23694245461451224,
+      0.23701031591737898
+    ],
+    "max_wheel_rms_current_a": 0.23701031591737898,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.017783253601710736,
+    "final_half_second_peak_rate_deg_s": 0.3076041865743028,
+    "final_half_second_peak_speed_m_s": 0.001343197370247741,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.013631930577470896,
+      0.013608112981437647
+    ],
+    "max_wheel_rms_current_a": 0.013631930577470896,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.016912828608473762,
+    "final_half_second_peak_rate_deg_s": 0.294936573936029,
+    "final_half_second_peak_speed_m_s": 0.0013345327665338388,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.05860879496628074,
+      0.058377426856614296
+    ],
+    "max_wheel_rms_current_a": 0.05860879496628074,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.018644397951190033,
+    "final_half_second_peak_rate_deg_s": 0.30860528243702234,
+    "final_half_second_peak_speed_m_s": 0.0013135632274361585,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.032709484174305935,
+      0.03257319879665623
+    ],
+    "max_wheel_rms_current_a": 0.032709484174305935,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.012447654383384623,
+    "final_half_second_peak_rate_deg_s": 0.28397611623278746,
+    "final_half_second_peak_speed_m_s": 0.0014491330020809236,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.10861428391036732,
+      0.10796657977522968
+    ],
+    "max_wheel_rms_current_a": 0.10861428391036732,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.014012527816637374,
+    "final_half_second_peak_rate_deg_s": 0.28911456147285547,
+    "final_half_second_peak_speed_m_s": 0.001386746915560543,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.09012308776408615,
+      0.08963244874248522
+    ],
+    "max_wheel_rms_current_a": 0.09012308776408615,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.003565198814629512,
+    "final_half_second_peak_rate_deg_s": 0.007423665228408735,
+    "final_half_second_peak_speed_m_s": 0.00016331549669661342,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.015437462391195703,
+      0.01539311674309358
+    ],
+    "max_wheel_rms_current_a": 0.015437462391195703,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.018949980216789026,
+    "final_half_second_peak_rate_deg_s": 0.31029791262498096,
+    "final_half_second_peak_speed_m_s": 0.0013403985289451713,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.06575501813311388,
+      0.0654677195410144
+    ],
+    "max_wheel_rms_current_a": 0.06575501813311388,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.019124295800947107,
+    "final_half_second_peak_rate_deg_s": 0.3169838281105064,
+    "final_half_second_peak_speed_m_s": 0.0014633839509760682,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.036283658206826365,
+      0.03613022525187607
+    ],
+    "max_wheel_rms_current_a": 0.036283658206826365,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.011627899565291436,
+    "final_half_second_peak_rate_deg_s": 0.28507014582156437,
+    "final_half_second_peak_speed_m_s": 0.0014244834148559337,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.11752932052164795,
+      0.11676548085220027
+    ],
+    "max_wheel_rms_current_a": 0.11752932052164795,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.01314647916638475,
+    "final_half_second_peak_rate_deg_s": 0.2855602236131505,
+    "final_half_second_peak_speed_m_s": 0.0014114417235029288,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.10057228057872633,
+      0.09999058120966944
+    ],
+    "max_wheel_rms_current_a": 0.10057228057872633,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 1,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.006537448255124073,
+    "final_half_second_peak_eq_residual_deg": 0.01042387892939275,
+    "final_half_second_peak_rate_deg_s": 0.287020176805636,
+    "final_half_second_peak_speed_m_s": 0.001463546465793248,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.020464862527509738,
+      0.02040593509602828
+    ],
+    "max_wheel_rms_current_a": 0.020464862527509738,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 1,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.006537448255124073,
+    "final_half_second_peak_eq_residual_deg": 0.01657580492478761,
+    "final_half_second_peak_rate_deg_s": 0.29984195777089756,
+    "final_half_second_peak_speed_m_s": 0.0014002075159412577,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.08700049818424793,
+      0.08658373850461992
+    ],
+    "max_wheel_rms_current_a": 0.08700049818424793,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 1,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.006537448255124073,
+    "final_half_second_peak_eq_residual_deg": 0.01860630616911909,
+    "final_half_second_peak_rate_deg_s": 0.2952521207332732,
+    "final_half_second_peak_speed_m_s": 0.001379760310452131,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.049539546022587144,
+      0.049316351708516795
+    ],
+    "max_wheel_rms_current_a": 0.049539546022587144,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 1,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.006537448255124073,
+    "final_half_second_peak_eq_residual_deg": 0.01330902685285228,
+    "final_half_second_peak_rate_deg_s": 0.27888170001793705,
+    "final_half_second_peak_speed_m_s": 0.001461821694702922,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.1455424386192184,
+      0.14439867259046643
+    ],
+    "max_wheel_rms_current_a": 0.1455424386192184,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "nominal",
+    "payload_kg": 1,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.006537448255124073,
+    "final_half_second_peak_eq_residual_deg": 0.01144704471949956,
+    "final_half_second_peak_rate_deg_s": 0.27533475892654824,
+    "final_half_second_peak_speed_m_s": 0.0015344827017258818,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.12477266510637623,
+      0.12388200829834035
+    ],
+    "max_wheel_rms_current_a": 0.12477266510637623,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_supply",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.017783252211352525,
+    "final_half_second_peak_rate_deg_s": 0.30760418435085174,
+    "final_half_second_peak_speed_m_s": 0.0013431974261528833,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.013631930577506517,
+      0.013608112981475094
+    ],
+    "max_wheel_rms_current_a": 0.013631930577506517,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_supply",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.01691279620448511,
+    "final_half_second_peak_rate_deg_s": 0.2949365219112576,
+    "final_half_second_peak_speed_m_s": 0.0013345340693122951,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.05860879496648763,
+      0.058377426856829125
+    ],
+    "max_wheel_rms_current_a": 0.05860879496648763,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_supply",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.018644336317128498,
+    "final_half_second_peak_rate_deg_s": 0.3086051850792901,
+    "final_half_second_peak_speed_m_s": 0.0013135656654896647,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.03270948417812967,
+      0.03257319880040711
+    ],
+    "max_wheel_rms_current_a": 0.03270948417812967,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_supply",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.012447628515692274,
+    "final_half_second_peak_rate_deg_s": 0.2839760719051781,
+    "final_half_second_peak_speed_m_s": 0.001449134125757745,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.10861428391188539,
+      0.10796657977683369
+    ],
+    "max_wheel_rms_current_a": 0.10861428391188539,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_supply",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.014012521480211202,
+    "final_half_second_peak_rate_deg_s": 0.28911455121601015,
+    "final_half_second_peak_speed_m_s": 0.0013867471744941902,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.090123087764215,
+      0.08963244874261192
+    ],
+    "max_wheel_rms_current_a": 0.090123087764215,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_supply",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.0035652263802939776,
+    "final_half_second_peak_rate_deg_s": 0.007423722095125542,
+    "final_half_second_peak_speed_m_s": 0.00016331690768530834,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.01543746239353782,
+      0.015393116745402538
+    ],
+    "max_wheel_rms_current_a": 0.01543746239353782,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_supply",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.018950002084786862,
+    "final_half_second_peak_rate_deg_s": 0.31029794807748046,
+    "final_half_second_peak_speed_m_s": 0.0013403976596188102,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.0657550181325265,
+      0.06546771954042431
+    ],
+    "max_wheel_rms_current_a": 0.0657550181325265,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_supply",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.019124260569027593,
+    "final_half_second_peak_rate_deg_s": 0.3169839349481425,
+    "final_half_second_peak_speed_m_s": 0.0014633812761373705,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.03628365820348017,
+      0.0361302252485308
+    ],
+    "max_wheel_rms_current_a": 0.03628365820348017,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_supply",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.011627834876166887,
+    "final_half_second_peak_rate_deg_s": 0.2850700391938437,
+    "final_half_second_peak_speed_m_s": 0.0014244860621026399,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.11752932052569699,
+      0.1167654808561961
+    ],
+    "max_wheel_rms_current_a": 0.11752932052569699,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_supply",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.013146492444988542,
+    "final_half_second_peak_rate_deg_s": 0.28556024550067977,
+    "final_half_second_peak_speed_m_s": 0.0014114411823678244,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.10057228057840589,
+      0.09999058120935422
+    ],
+    "max_wheel_rms_current_a": 0.10057228057840589,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.009877500543097252,
+    "final_half_second_peak_rate_deg_s": 0.14078026877453212,
+    "final_half_second_peak_speed_m_s": 0.0005994902497122515,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.017335819637102463,
+      0.017264751792492164
+    ],
+    "max_wheel_rms_current_a": 0.017335819637102463,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.022660370138093085,
+    "final_half_second_peak_rate_deg_s": 0.07311689370045318,
+    "final_half_second_peak_speed_m_s": 0.0007977108441035003,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.07939220365456404,
+      0.07907843024892908
+    ],
+    "max_wheel_rms_current_a": 0.07939220365456404,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.01406055874975362,
+    "final_half_second_peak_rate_deg_s": 0.12773097998283248,
+    "final_half_second_peak_speed_m_s": 0.0006297030135172947,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.0428710065110313,
+      0.04270983507055562
+    ],
+    "max_wheel_rms_current_a": 0.0428710065110313,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.05718456955585356,
+    "final_half_second_peak_rate_deg_s": 0.13769011273003776,
+    "final_half_second_peak_speed_m_s": 0.0028160324426545185,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.14628423655899836,
+      0.1454155206347595
+    ],
+    "max_wheel_rms_current_a": 0.14628423655899836,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.04460775088998037,
+    "final_half_second_peak_rate_deg_s": 0.1342518671173366,
+    "final_half_second_peak_speed_m_s": 0.001693004727302613,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.12365063190053519,
+      0.12298548653475773
+    ],
+    "max_wheel_rms_current_a": 0.12365063190053519,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.008503007988264085,
+    "final_half_second_peak_rate_deg_s": 0.019695307721074497,
+    "final_half_second_peak_speed_m_s": 0.00026222145325251867,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.0211964963184573,
+      0.021144979355591904
+    ],
+    "max_wheel_rms_current_a": 0.0211964963184573,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.024144810270347032,
+    "final_half_second_peak_rate_deg_s": 0.2524031702939546,
+    "final_half_second_peak_speed_m_s": 0.0015233007754091154,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.09399661715275134,
+      0.09361643596342765
+    ],
+    "max_wheel_rms_current_a": 0.09399661715275134,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.010559471307010654,
+    "final_half_second_peak_rate_deg_s": 0.024875149885701386,
+    "final_half_second_peak_speed_m_s": 0.00024134317096172593,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.04814806322214034,
+      0.04795472002136557
+    ],
+    "max_wheel_rms_current_a": 0.04814806322214034,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.05236587601514086,
+    "final_half_second_peak_rate_deg_s": 0.11346204465409925,
+    "final_half_second_peak_speed_m_s": 0.002114433571908177,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.15665760695213307,
+      0.15564382013838654
+    ],
+    "max_wheel_rms_current_a": 0.15665760695213307,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "hot_low_efficiency",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.04248636156150926,
+    "final_half_second_peak_rate_deg_s": 0.22814039170995776,
+    "final_half_second_peak_speed_m_s": 0.0016587836239698097,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.13619425143146377,
+      0.13539150194142632
+    ],
+    "max_wheel_rms_current_a": 0.13619425143146377,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "cold_high_torque",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.019862669070898287,
+    "final_half_second_peak_rate_deg_s": 0.3198324799014092,
+    "final_half_second_peak_speed_m_s": 0.001402532133058116,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.013131586016641406,
+      0.013059603502041479
+    ],
+    "max_wheel_rms_current_a": 0.013131586016641406,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "cold_high_torque",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.00960359432534306,
+    "final_half_second_peak_rate_deg_s": 0.15714590376474027,
+    "final_half_second_peak_speed_m_s": 0.0006423273724834025,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.05474034841820784,
+      0.054502034260600275
+    ],
+    "max_wheel_rms_current_a": 0.05474034841820784,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "cold_high_torque",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.0020575911555819615,
+    "final_half_second_peak_rate_deg_s": 0.003749785306409087,
+    "final_half_second_peak_speed_m_s": 8.902588377091306e-05,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.030817001571196205,
+      0.03071173299243727
+    ],
+    "max_wheel_rms_current_a": 0.030817001571196205,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "cold_high_torque",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.009057682979482886,
+    "final_half_second_peak_rate_deg_s": 0.03547515458069801,
+    "final_half_second_peak_speed_m_s": 0.0001092091581117054,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.0962742362029286,
+      0.09568860600046093
+    ],
+    "max_wheel_rms_current_a": 0.0962742362029286,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "cold_high_torque",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.0062322500486496615,
+    "final_half_second_peak_rate_deg_s": 0.03166355673164863,
+    "final_half_second_peak_speed_m_s": 4.625054065644905e-05,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.08160717568761831,
+      0.0811300482042734
+    ],
+    "max_wheel_rms_current_a": 0.08160717568761831,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "cold_high_torque",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.012092231851981718,
+    "final_half_second_peak_rate_deg_s": 0.03375611448198917,
+    "final_half_second_peak_speed_m_s": 0.0005306810699514776,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.014397485648885626,
+      0.014334351180187744
+    ],
+    "max_wheel_rms_current_a": 0.014397485648885626,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "cold_high_torque",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.0019565677094579973,
+    "final_half_second_peak_rate_deg_s": 0.007504730111810224,
+    "final_half_second_peak_speed_m_s": 9.647036287137031e-05,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.06008212874095553,
+      0.059796293955083464
+    ],
+    "max_wheel_rms_current_a": 0.06008212874095553,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "cold_high_torque",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.014914762626605509,
+    "final_half_second_peak_rate_deg_s": 0.3150483092608806,
+    "final_half_second_peak_speed_m_s": 0.0012318953230078219,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.03399251862519701,
+      0.03386534397368732
+    ],
+    "max_wheel_rms_current_a": 0.03399251862519701,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "cold_high_torque",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.009474375447731498,
+    "final_half_second_peak_rate_deg_s": 0.1423979418002024,
+    "final_half_second_peak_speed_m_s": 0.000699426927906717,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.10595157032660425,
+      0.10523666381143255
+    ],
+    "max_wheel_rms_current_a": 0.10595157032660425,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "cold_high_torque",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.009139355968068736,
+    "final_half_second_peak_rate_deg_s": 0.14643404359732176,
+    "final_half_second_peak_speed_m_s": 0.0006887733593578974,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.0896754819909062,
+      0.0891734995834759
+    ],
+    "max_wheel_rms_current_a": 0.0896754819909062,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.015120049031865953,
+    "final_half_second_peak_rate_deg_s": 0.28899469807888784,
+    "final_half_second_peak_speed_m_s": 0.001367496727865575,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.01613305962525196,
+      0.016081122225393693
+    ],
+    "max_wheel_rms_current_a": 0.01613305962525196,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.011625291029512813,
+    "final_half_second_peak_rate_deg_s": 0.298224195632963,
+    "final_half_second_peak_speed_m_s": 0.0013168275948404664,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.0689893504177619,
+      0.06859956113142736
+    ],
+    "max_wheel_rms_current_a": 0.0689893504177619,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.01680695046012221,
+    "final_half_second_peak_rate_deg_s": 0.2998063811672829,
+    "final_half_second_peak_speed_m_s": 0.0014105997426178032,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.038610674412200986,
+      0.038427479274938565
+    ],
+    "max_wheel_rms_current_a": 0.038610674412200986,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.015210716476569866,
+    "final_half_second_peak_rate_deg_s": 0.284176594842604,
+    "final_half_second_peak_speed_m_s": 0.0015138033621750649,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.12509053792670055,
+      0.12409116323793501
+    ],
+    "max_wheel_rms_current_a": 0.12509053792670055,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.014098774214486272,
+    "final_half_second_peak_rate_deg_s": 0.2798598247343769,
+    "final_half_second_peak_speed_m_s": 0.0014776158364257625,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.1057276181820356,
+      0.10498489661152968
+    ],
+    "max_wheel_rms_current_a": 0.1057276181820356,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.016333798713747284,
+    "final_half_second_peak_rate_deg_s": 0.3020039714528152,
+    "final_half_second_peak_speed_m_s": 0.001457675801214228,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.017703390084594185,
+      0.01764551278889379
+    ],
+    "max_wheel_rms_current_a": 0.017703390084594185,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.012127552828955758,
+    "final_half_second_peak_rate_deg_s": 0.049355044797935295,
+    "final_half_second_peak_speed_m_s": 0.00020790897758815848,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.07571653800796417,
+      0.07531177878463223
+    ],
+    "max_wheel_rms_current_a": 0.07571653800796417,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.017068399835135136,
+    "final_half_second_peak_rate_deg_s": 0.2891662422999392,
+    "final_half_second_peak_speed_m_s": 0.0013616671879628883,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.042214414004944016,
+      0.04199032823135789
+    ],
+    "max_wheel_rms_current_a": 0.042214414004944016,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.013015267271008943,
+    "final_half_second_peak_rate_deg_s": 0.28218784232720534,
+    "final_half_second_peak_speed_m_s": 0.0015066412755786495,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.13397755177385284,
+      0.13283923802628259
+    ],
+    "max_wheel_rms_current_a": 0.13397755177385284,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "mass_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.01515247967349281,
+    "final_half_second_peak_rate_deg_s": 0.2797866101989942,
+    "final_half_second_peak_speed_m_s": 0.001454545844752356,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.11319847566885748,
+      0.11233229626440404
+    ],
+    "max_wheel_rms_current_a": 0.11319847566885748,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.4351008207087255,
+    "final_half_second_peak_rate_deg_s": 2.483247612814147,
+    "final_half_second_peak_speed_m_s": 0.05873485272123935,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.19581058511980742,
+      0.19577029445855668
+    ],
+    "max_wheel_rms_current_a": 0.19581058511980742,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.1074554117674336,
+    "final_half_second_peak_rate_deg_s": 0.1675684100788673,
+    "final_half_second_peak_speed_m_s": 0.009090885701254865,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.1988830197656748,
+      0.1988661631859776
+    ],
+    "max_wheel_rms_current_a": 0.1988830197656748,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.26276798860631934,
+    "final_half_second_peak_rate_deg_s": 0.5139215045423542,
+    "final_half_second_peak_speed_m_s": 0.030305502401306302,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.19631209238320835,
+      0.19629659191038737
+    ],
+    "max_wheel_rms_current_a": 0.19631209238320835,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.102832439139889,
+    "final_half_second_peak_rate_deg_s": 0.17725318271277044,
+    "final_half_second_peak_speed_m_s": 0.0077455238749942696,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.21447671342635347,
+      0.2143473248927723
+    ],
+    "max_wheel_rms_current_a": 0.21447671342635347,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.1018173267589449,
+    "final_half_second_peak_rate_deg_s": 0.17483070463501876,
+    "final_half_second_peak_speed_m_s": 0.007495057829050907,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.20811216865944862,
+      0.207983487672595
+    ],
+    "max_wheel_rms_current_a": 0.20811216865944862,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.4775540169926659,
+    "final_half_second_peak_rate_deg_s": 1.8487660229168454,
+    "final_half_second_peak_speed_m_s": 0.05556237388966791,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.19586725780177452,
+      0.19586507130463413
+    ],
+    "max_wheel_rms_current_a": 0.19586725780177452,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.09437164464898165,
+    "final_half_second_peak_rate_deg_s": 0.16951424917674962,
+    "final_half_second_peak_speed_m_s": 0.0087295237899359,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.19962540083851762,
+      0.19956191784695118
+    ],
+    "max_wheel_rms_current_a": 0.19962540083851762,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.26104887317741615,
+    "final_half_second_peak_rate_deg_s": 1.056226017495585,
+    "final_half_second_peak_speed_m_s": 0.02927239483347447,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.1969549552663232,
+      0.19692247651028363
+    ],
+    "max_wheel_rms_current_a": 0.1969549552663232,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.09177652046569734,
+    "final_half_second_peak_rate_deg_s": 0.20268409286516215,
+    "final_half_second_peak_speed_m_s": 0.007714362210501898,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.2163891273447093,
+      0.2162212971109533
+    ],
+    "max_wheel_rms_current_a": 0.2163891273447093,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "rotor_inertia_high",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.09130656847387315,
+    "final_half_second_peak_rate_deg_s": 0.17118500501396447,
+    "final_half_second_peak_speed_m_s": 0.008100796271450075,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.20929969352707198,
+      0.20919575739037202
+    ],
+    "max_wheel_rms_current_a": 0.20929969352707198,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_friction",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.01750941487904376,
+    "final_half_second_peak_rate_deg_s": 0.30261434904418766,
+    "final_half_second_peak_speed_m_s": 0.0013283820943394862,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.013741003439523907,
+      0.013716875616040444
+    ],
+    "max_wheel_rms_current_a": 0.013741003439523907,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_friction",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.016177695340520232,
+    "final_half_second_peak_rate_deg_s": 0.2938956245791585,
+    "final_half_second_peak_speed_m_s": 0.0013552319432271617,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.05897086315662713,
+      0.05872572884639504
+    ],
+    "max_wheel_rms_current_a": 0.05897086315662713,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_friction",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.018428590218279795,
+    "final_half_second_peak_rate_deg_s": 0.31016512084203257,
+    "final_half_second_peak_speed_m_s": 0.0013214074696076068,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.032915609398084036,
+      0.03277771508339995
+    ],
+    "max_wheel_rms_current_a": 0.032915609398084036,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_friction",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.013879533476848898,
+    "final_half_second_peak_rate_deg_s": 0.2812423243417624,
+    "final_half_second_peak_speed_m_s": 0.0015018109406639876,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.10893294157316034,
+      0.10833307453995175
+    ],
+    "max_wheel_rms_current_a": 0.10893294157316034,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_friction",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.013709249692761627,
+    "final_half_second_peak_rate_deg_s": 0.28870823696450354,
+    "final_half_second_peak_speed_m_s": 0.001389903390022183,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.09055058521052566,
+      0.09007555750151723
+    ],
+    "max_wheel_rms_current_a": 0.09055058521052566,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_friction",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.0181694041924332,
+    "final_half_second_peak_rate_deg_s": 0.311166095424622,
+    "final_half_second_peak_speed_m_s": 0.0014058492574184128,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.015562532130732706,
+      0.015509620977032063
+    ],
+    "max_wheel_rms_current_a": 0.015562532130732706,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_friction",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.019210315215848737,
+    "final_half_second_peak_rate_deg_s": 0.30998668100792287,
+    "final_half_second_peak_speed_m_s": 0.00133223491638699,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.06611837587423763,
+      0.06585342288854619
+    ],
+    "max_wheel_rms_current_a": 0.06611837587423763,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_friction",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.019626257252408432,
+    "final_half_second_peak_rate_deg_s": 0.31639140367283985,
+    "final_half_second_peak_speed_m_s": 0.0014550459350247643,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.036490190772818405,
+      0.0363437787494186
+    ],
+    "max_wheel_rms_current_a": 0.036490190772818405,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_friction",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.011566855566881645,
+    "final_half_second_peak_rate_deg_s": 0.28421147327918894,
+    "final_half_second_peak_speed_m_s": 0.0014262896164287516,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.11775126518146746,
+      0.11703700254453507
+    ],
+    "max_wheel_rms_current_a": 0.11775126518146746,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "low_friction",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.012500907403297675,
+    "final_half_second_peak_rate_deg_s": 0.2842404895124156,
+    "final_half_second_peak_speed_m_s": 0.0014331480496945223,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.10093132219869898,
+      0.10037520345465292
+    ],
+    "max_wheel_rms_current_a": 0.10093132219869898,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "delayed_noisy",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.011982842066585064,
+    "final_half_second_peak_rate_deg_s": 0.7080763033145673,
+    "final_half_second_peak_speed_m_s": 0.001787962805911444,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.02450015847878809,
+      0.0243840232831025
+    ],
+    "max_wheel_rms_current_a": 0.02450015847878809,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "delayed_noisy",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.01137015496088302,
+    "final_half_second_peak_rate_deg_s": 0.6182874193314848,
+    "final_half_second_peak_speed_m_s": 0.0017568405596209793,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.0699935161513637,
+      0.0696730664775458
+    ],
+    "max_wheel_rms_current_a": 0.0699935161513637,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "delayed_noisy",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.01271006764517534,
+    "final_half_second_peak_rate_deg_s": 0.6458436001075296,
+    "final_half_second_peak_speed_m_s": 0.0017336389656146557,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.03111816302021069,
+      0.03100623799894365
+    ],
+    "max_wheel_rms_current_a": 0.03111816302021069,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "delayed_noisy",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.01372864540243045,
+    "final_half_second_peak_rate_deg_s": 0.5996151009830302,
+    "final_half_second_peak_speed_m_s": 0.0018084573389623834,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.11428942684137697,
+      0.11355158814830313
+    ],
+    "max_wheel_rms_current_a": 0.11428942684137697,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "delayed_noisy",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.013940301441756875,
+    "final_half_second_peak_rate_deg_s": 0.643911613746441,
+    "final_half_second_peak_speed_m_s": 0.001520241423994039,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.08368520869314822,
+      0.08323154182805385
+    ],
+    "max_wheel_rms_current_a": 0.08368520869314822,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "delayed_noisy",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.01343531012588217,
+    "final_half_second_peak_rate_deg_s": 0.6332807330793312,
+    "final_half_second_peak_speed_m_s": 0.0015991363907269945,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.026458811234799668,
+      0.02630188978711614
+    ],
+    "max_wheel_rms_current_a": 0.026458811234799668,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "delayed_noisy",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.012645082077807436,
+    "final_half_second_peak_rate_deg_s": 0.6156627528672322,
+    "final_half_second_peak_speed_m_s": 0.0021680551358678546,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.07688089488946422,
+      0.07653724966751355
+    ],
+    "max_wheel_rms_current_a": 0.07688089488946422,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "delayed_noisy",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.010275792261353518,
+    "final_half_second_peak_rate_deg_s": 0.6276329179025687,
+    "final_half_second_peak_speed_m_s": 0.0015580929359068731,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.03389827952437851,
+      0.033819278740264115
+    ],
+    "max_wheel_rms_current_a": 0.03389827952437851,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "delayed_noisy",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.010798447455812717,
+    "final_half_second_peak_rate_deg_s": 0.6724154300760452,
+    "final_half_second_peak_speed_m_s": 0.0023052979928305166,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.12339999602308821,
+      0.12255361555042113
+    ],
+    "max_wheel_rms_current_a": 0.12339999602308821,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "delayed_noisy",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.011174922406986853,
+    "final_half_second_peak_rate_deg_s": 0.6379394708977207,
+    "final_half_second_peak_speed_m_s": 0.0015121947708086998,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.09418264977310123,
+      0.09366166406078213
+    ],
+    "max_wheel_rms_current_a": 0.09418264977310123,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_front",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.017783253601710736,
+    "final_half_second_peak_rate_deg_s": 0.3076041865743028,
+    "final_half_second_peak_speed_m_s": 0.001343197370247741,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.013631930577470896,
+      0.013608112981437647
+    ],
+    "max_wheel_rms_current_a": 0.013631930577470896,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_front",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.016912828608473762,
+    "final_half_second_peak_rate_deg_s": 0.294936573936029,
+    "final_half_second_peak_speed_m_s": 0.0013345327665338388,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.05860879496628074,
+      0.058377426856614296
+    ],
+    "max_wheel_rms_current_a": 0.05860879496628074,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_front",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.018644397951190033,
+    "final_half_second_peak_rate_deg_s": 0.30860528243702234,
+    "final_half_second_peak_speed_m_s": 0.0013135632274361585,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.032709484174305935,
+      0.03257319879665623
+    ],
+    "max_wheel_rms_current_a": 0.032709484174305935,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_front",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.012447654383384623,
+    "final_half_second_peak_rate_deg_s": 0.28397611623278746,
+    "final_half_second_peak_speed_m_s": 0.0014491330020809236,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.10861428391036732,
+      0.10796657977522968
+    ],
+    "max_wheel_rms_current_a": 0.10861428391036732,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_front",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.014012527816637374,
+    "final_half_second_peak_rate_deg_s": 0.28911456147285547,
+    "final_half_second_peak_speed_m_s": 0.001386746915560543,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.09012308776408615,
+      0.08963244874248522
+    ],
+    "max_wheel_rms_current_a": 0.09012308776408615,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_front",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": -0.005489702872921003,
+    "final_half_second_peak_eq_residual_deg": 0.019513241523902054,
+    "final_half_second_peak_rate_deg_s": 0.29957478192941356,
+    "final_half_second_peak_speed_m_s": 0.0012900405801522942,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.03405320576536756,
+      0.03395956790590646
+    ],
+    "max_wheel_rms_current_a": 0.03405320576536756,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_front",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": -0.005489702872921003,
+    "final_half_second_peak_eq_residual_deg": 0.01816174923206428,
+    "final_half_second_peak_rate_deg_s": 0.2947700687984621,
+    "final_half_second_peak_speed_m_s": 0.0013067491561450178,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.07423157856407857,
+      0.0739618590648476
+    ],
+    "max_wheel_rms_current_a": 0.07423157856407857,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_front",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": -0.005489702872921003,
+    "final_half_second_peak_eq_residual_deg": 0.021186463550672947,
+    "final_half_second_peak_rate_deg_s": 0.31375163155375546,
+    "final_half_second_peak_speed_m_s": 0.001531321309005106,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.04351370474026487,
+      0.0433813018666132
+    ],
+    "max_wheel_rms_current_a": 0.04351370474026487,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_front",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": -0.005489702872921003,
+    "final_half_second_peak_eq_residual_deg": 0.012188651149977177,
+    "final_half_second_peak_rate_deg_s": 0.2892782541033504,
+    "final_half_second_peak_speed_m_s": 0.001421701593826827,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.11624007477160844,
+      0.11549957467314993
+    ],
+    "max_wheel_rms_current_a": 0.11624007477160844,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_front",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": -0.005489702872921003,
+    "final_half_second_peak_eq_residual_deg": 0.009196537546939419,
+    "final_half_second_peak_rate_deg_s": 0.11233071234941237,
+    "final_half_second_peak_speed_m_s": 0.0006586179555961064,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.0991676701507244,
+      0.09858429741075676
+    ],
+    "max_wheel_rms_current_a": 0.0991676701507244,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_rear",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.017783253601710736,
+    "final_half_second_peak_rate_deg_s": 0.3076041865743028,
+    "final_half_second_peak_speed_m_s": 0.001343197370247741,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.013631930577470896,
+      0.013608112981437647
+    ],
+    "max_wheel_rms_current_a": 0.013631930577470896,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_rear",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.016912828608473762,
+    "final_half_second_peak_rate_deg_s": 0.294936573936029,
+    "final_half_second_peak_speed_m_s": 0.0013345327665338388,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.05860879496628074,
+      0.058377426856614296
+    ],
+    "max_wheel_rms_current_a": 0.05860879496628074,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_rear",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.018644397951190033,
+    "final_half_second_peak_rate_deg_s": 0.30860528243702234,
+    "final_half_second_peak_speed_m_s": 0.0013135632274361585,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.032709484174305935,
+      0.03257319879665623
+    ],
+    "max_wheel_rms_current_a": 0.032709484174305935,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_rear",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.012447654383384623,
+    "final_half_second_peak_rate_deg_s": 0.28397611623278746,
+    "final_half_second_peak_speed_m_s": 0.0014491330020809236,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.10861428391036732,
+      0.10796657977522968
+    ],
+    "max_wheel_rms_current_a": 0.10861428391036732,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_rear",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.014012527816637374,
+    "final_half_second_peak_rate_deg_s": 0.28911456147285547,
+    "final_half_second_peak_speed_m_s": 0.001386746915560543,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.09012308776408615,
+      0.08963244874248522
+    ],
+    "max_wheel_rms_current_a": 0.09012308776408615,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_rear",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.02314832221820006,
+    "final_half_second_peak_eq_residual_deg": 0.015987464946812368,
+    "final_half_second_peak_rate_deg_s": 0.1344667991271857,
+    "final_half_second_peak_speed_m_s": 0.0008098631036853905,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.02741092180050977,
+      0.027336912345790363
+    ],
+    "max_wheel_rms_current_a": 0.02741092180050977,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_rear",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.02314832221820006,
+    "final_half_second_peak_eq_residual_deg": 0.007022142512974199,
+    "final_half_second_peak_rate_deg_s": 0.14336555941791035,
+    "final_half_second_peak_speed_m_s": 0.0006770867133437865,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.06539316955067408,
+      0.06507691295299765
+    ],
+    "max_wheel_rms_current_a": 0.06539316955067408,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_rear",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.02314832221820006,
+    "final_half_second_peak_eq_residual_deg": 0.011800378405923007,
+    "final_half_second_peak_rate_deg_s": 0.29941256578827835,
+    "final_half_second_peak_speed_m_s": 0.001246994344755041,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.0460239319316429,
+      0.045860947355134865
+    ],
+    "max_wheel_rms_current_a": 0.0460239319316429,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_rear",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.02314832221820006,
+    "final_half_second_peak_eq_residual_deg": 0.010681605340554188,
+    "final_half_second_peak_rate_deg_s": 0.09705835028661208,
+    "final_half_second_peak_speed_m_s": 0.0006663862735695516,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.12116865209936395,
+      0.12035697663499532
+    ],
+    "max_wheel_rms_current_a": 0.12116865209936395,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "payload_rear",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.02314832221820006,
+    "final_half_second_peak_eq_residual_deg": 0.014096007098926873,
+    "final_half_second_peak_rate_deg_s": 0.2911555645528048,
+    "final_half_second_peak_speed_m_s": 0.001389379199039426,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.10167076019187518,
+      0.10112502286824868
+    ],
+    "max_wheel_rms_current_a": 0.10167076019187518,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.017783253601710736,
+    "final_half_second_peak_rate_deg_s": 0.3076041865743028,
+    "final_half_second_peak_speed_m_s": 0.001343197370247741,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.013631930577470896,
+      0.013608112981437647
+    ],
+    "max_wheel_rms_current_a": 0.013631930577470896,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.01709562516680521,
+    "final_half_second_peak_rate_deg_s": 0.2953738787826072,
+    "final_half_second_peak_speed_m_s": 0.001325288422788082,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.057582006444752094,
+      0.057338906339301825
+    ],
+    "max_wheel_rms_current_a": 0.057582006444752094,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.018644397951190033,
+    "final_half_second_peak_rate_deg_s": 0.30860528243702234,
+    "final_half_second_peak_speed_m_s": 0.0013135632274361585,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.032709484174305935,
+      0.03257319879665623
+    ],
+    "max_wheel_rms_current_a": 0.032709484174305935,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.012522307468113397,
+    "final_half_second_peak_rate_deg_s": 0.28428654035426054,
+    "final_half_second_peak_speed_m_s": 0.0014433627078952488,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.10807289191521433,
+      0.10742471256861359
+    ],
+    "max_wheel_rms_current_a": 0.10807289191521433,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.014516580658173074,
+    "final_half_second_peak_rate_deg_s": 0.1421298287891623,
+    "final_half_second_peak_speed_m_s": 0.0008433937082003835,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.08902810895983368,
+      0.08854804954587012
+    ],
+    "max_wheel_rms_current_a": 0.08902810895983368,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.003565198814629512,
+    "final_half_second_peak_rate_deg_s": 0.007423665228408735,
+    "final_half_second_peak_speed_m_s": 0.00016331549669661342,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.015437462391195703,
+      0.01539311674309358
+    ],
+    "max_wheel_rms_current_a": 0.015437462391195703,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.018949614897125364,
+    "final_half_second_peak_rate_deg_s": 0.31038377324597616,
+    "final_half_second_peak_speed_m_s": 0.0013402737491681226,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.0648964640286161,
+      0.06461313004012775
+    ],
+    "max_wheel_rms_current_a": 0.0648964640286161,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.019124295800947107,
+    "final_half_second_peak_rate_deg_s": 0.3169838281105064,
+    "final_half_second_peak_speed_m_s": 0.0014633839509760682,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.036283658206826365,
+      0.03613022525187607
+    ],
+    "max_wheel_rms_current_a": 0.036283658206826365,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.011654228299126072,
+    "final_half_second_peak_rate_deg_s": 0.28512986641923743,
+    "final_half_second_peak_speed_m_s": 0.0014233711251103347,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.11720464638364027,
+      0.11641443140809736
+    ],
+    "max_wheel_rms_current_a": 0.11720464638364027,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "drv8874_min_trip",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.008831120276909694,
+    "final_half_second_peak_eq_residual_deg": 0.0133661528177135,
+    "final_half_second_peak_rate_deg_s": 0.12788680645576914,
+    "final_half_second_peak_speed_m_s": 0.000837630395315188,
+    "original_strict_pass": true,
+    "per_wheel_rms_current_a": [
+      0.09955439032006073,
+      0.09899912973948712
+    ],
+    "max_wheel_rms_current_a": 0.09955439032006073,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 0,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.37370102034671077,
+    "final_half_second_peak_rate_deg_s": 3.379706046279272,
+    "final_half_second_peak_speed_m_s": 0.030857811825549277,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.20508363475816968,
+      0.20486152405990857
+    ],
+    "max_wheel_rms_current_a": 0.20508363475816968,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 0,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.4320261970648813,
+    "final_half_second_peak_rate_deg_s": 2.223170954833989,
+    "final_half_second_peak_speed_m_s": 0.02941047656948222,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.21067717580619025,
+      0.21029214580859723
+    ],
+    "max_wheel_rms_current_a": 0.21067717580619025,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 0,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 0.6079533256490108,
+    "final_half_second_peak_rate_deg_s": 3.697819333922094,
+    "final_half_second_peak_speed_m_s": 0.03066284772613374,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.20991224836064565,
+      0.2094967823197811
+    ],
+    "max_wheel_rms_current_a": 0.20991224836064565,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 0,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 1.1971977598317827,
+    "final_half_second_peak_rate_deg_s": 4.293672290196997,
+    "final_half_second_peak_speed_m_s": 0.058620633487949096,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.24413991230831772,
+      0.24350367445153068
+    ],
+    "max_wheel_rms_current_a": 0.24413991230831772,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 0,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.010000693716468013,
+    "final_half_second_peak_eq_residual_deg": 1.1705839966856326,
+    "final_half_second_peak_rate_deg_s": 7.219130370088069,
+    "final_half_second_peak_speed_m_s": 0.10889413297811966,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.22846255755041123,
+      0.22778117327660077
+    ],
+    "max_wheel_rms_current_a": 0.22846255755041123,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.4176791376626486,
+    "final_half_second_peak_rate_deg_s": 2.7942252849437006,
+    "final_half_second_peak_speed_m_s": 0.033574172256780326,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.2070172809944039,
+      0.20674285473765258
+    ],
+    "max_wheel_rms_current_a": 0.2070172809944039,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.49201515469254714,
+    "final_half_second_peak_rate_deg_s": 1.6653412011308404,
+    "final_half_second_peak_speed_m_s": 0.02204470710649374,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.21365529083787757,
+      0.21319996720521717
+    ],
+    "max_wheel_rms_current_a": 0.21365529083787757,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.5089141479118342,
+    "final_half_second_peak_rate_deg_s": 2.888616659639697,
+    "final_half_second_peak_speed_m_s": 0.03335833525771738,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.21417154021046633,
+      0.2137450250895846
+    ],
+    "max_wheel_rms_current_a": 0.21417154021046633,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 0.6630479863354857,
+    "final_half_second_peak_rate_deg_s": 4.684753816840678,
+    "final_half_second_peak_speed_m_s": 0.03099491709319071,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.25205853421204394,
+      0.25136406822047974
+    ],
+    "max_wheel_rms_current_a": 0.25205853421204394,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 0.25,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.009052910374148213,
+    "final_half_second_peak_eq_residual_deg": 1.261782568307943,
+    "final_half_second_peak_rate_deg_s": 7.606224951024181,
+    "final_half_second_peak_speed_m_s": 0.11238934688592826,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.23197980494713427,
+      0.23130175766896655
+    ],
+    "max_wheel_rms_current_a": 0.23197980494713427,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 1,
+    "initial_pitch_deg": 0,
+    "theta_eq_rad_posthoc_only": 0.00704880855055223,
+    "final_half_second_peak_eq_residual_deg": 1.1598756592307593,
+    "final_half_second_peak_rate_deg_s": 4.382224636870827,
+    "final_half_second_peak_speed_m_s": 0.018228610736205172,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.2087458520017974,
+      0.20817970252683576
+    ],
+    "max_wheel_rms_current_a": 0.2087458520017974,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 1,
+    "initial_pitch_deg": -2,
+    "theta_eq_rad_posthoc_only": 0.00704880855055223,
+    "final_half_second_peak_eq_residual_deg": 1.2252996557450273,
+    "final_half_second_peak_rate_deg_s": 3.849596843348327,
+    "final_half_second_peak_speed_m_s": 0.024837837050084133,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.22020040795630708,
+      0.21937666630833894
+    ],
+    "max_wheel_rms_current_a": 0.22020040795630708,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 1,
+    "initial_pitch_deg": 2,
+    "theta_eq_rad_posthoc_only": 0.00704880855055223,
+    "final_half_second_peak_eq_residual_deg": 1.325513737863409,
+    "final_half_second_peak_rate_deg_s": 5.7268801385600785,
+    "final_half_second_peak_speed_m_s": 0.09224128698488902,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.22891298018544523,
+      0.2280024763259758
+    ],
+    "max_wheel_rms_current_a": 0.22891298018544523,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 1,
+    "initial_pitch_deg": -5,
+    "theta_eq_rad_posthoc_only": 0.00704880855055223,
+    "final_half_second_peak_eq_residual_deg": 1.3275017915953669,
+    "final_half_second_peak_rate_deg_s": 7.2569270054282216,
+    "final_half_second_peak_speed_m_s": 0.10203234377254432,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.27278560953277053,
+      0.2716901000837276
+    ],
+    "max_wheel_rms_current_a": 0.27278560953277053,
+    "per_wheel_thermal_screen_pass": true
+  },
+  {
+    "session": "campaign_r1_correction",
+    "profile": "combined_adverse",
+    "payload_kg": 1,
+    "initial_pitch_deg": 5,
+    "theta_eq_rad_posthoc_only": 0.00704880855055223,
+    "final_half_second_peak_eq_residual_deg": 1.3186422393441566,
+    "final_half_second_peak_rate_deg_s": 7.182222752794926,
+    "final_half_second_peak_speed_m_s": 0.10275205409091846,
+    "original_strict_pass": false,
+    "per_wheel_rms_current_a": [
+      0.2482085848036332,
+      0.2472089872656435
+    ],
+    "max_wheel_rms_current_a": 0.2482085848036332,
+    "per_wheel_thermal_screen_pass": true
+  }
+]

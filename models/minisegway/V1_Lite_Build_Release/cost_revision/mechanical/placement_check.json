@@ -1,0 +1,54 @@
+{
+  "scope": "fixed chosen independent envelopes only; not full fastener/connector/purchased solid verification",
+  "checks": [
+    {
+      "a": "motor_-1",
+      "b": "battery_2s",
+      "overlap_volume_m3": 0.0
+    },
+    {
+      "a": "motor_-1",
+      "b": "dcdc_5v",
+      "overlap_volume_m3": 0.0
+    },
+    {
+      "a": "motor_-1",
+      "b": "drv8833",
+      "overlap_volume_m3": 0.0
+    },
+    {
+      "a": "motor_-1",
+      "b": "imu_gy521",
+      "overlap_volume_m3": 0.0
+    },
+    {
+      "a": "motor_1",
+      "b": "battery_2s",
+      "overlap_volume_m3": 0.0
+    },
+    {
+      "a": "motor_1",
+      "b": "dcdc_5v",
+      "overlap_volume_m3": 0.0
+    },
+    {
+      "a": "motor_1",
+      "b": "drv8833",
+      "overlap_volume_m3": 0.0
+    },
+    {
+      "a": "motor_1",
+      "b": "imu_gy521",
+      "overlap_volume_m3": 0.0
+    },
+    {
+      "a": "pi5",
+      "b": "nucleo_g474re",
+      "overlap_volume_m3": 0.0
+    }
+  ],
+  "own_layout_XML_valid": true,
+  "local_links_valid": true,
+  "USB_access_orientation": "Pi USB-A toward-x;Nucleo CN1 toward+x;SD service requires liftingPi",
+  "hardware_verified": false
+}

@@ -1,0 +1,20 @@
+{
+  "current_source_sha256": "41be46a517ca029f59544652351cbcc16c8650fe1f66a5ad1787912041d68087",
+  "original_source_sha256": "6a2a6fd96393fda72b6285f2b78aa88e0460d017442a2ae765680fa5878e3618",
+  "all_existing_physical_sections_unchanged": true,
+  "compared_sections": [
+    "coordinate_convention",
+    "geometry",
+    "motor",
+    "driver",
+    "imu",
+    "lidar",
+    "power",
+    "components",
+    "payload",
+    "dynamics_experiment",
+    "required_identification",
+    "electrical"
+  ],
+  "changes": "Only status text and explicit design_closure assessment metadata; no physical coefficient, geometry, controller or firmware qualification changes."
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope": "WP4 installed Nav2 planning interface; software fixtures only, no motion authorization",
+  "version": "Jazzy Nav2 1.3.12",
+  "frozen_source_ttl_ns": 200000000,
+  "registered_before_experiments": true,
+  "tests": [
+    {"id": "native_cache_2hz", "source_age_at_update_ns": 190000000, "source_age_at_read_ns": 201000000, "next_update_interval_ns": 500000000, "hypothesis": "cached current and merged soft costs survive deadline until next update; actual installed Smac still plans from them"},
+    {"id": "native_cache_20hz", "source_age_at_update_ns": 190000000, "source_age_at_read_ns": 201000000, "next_update_interval_ns": 50000000, "hypothesis": "higher update frequency alone cannot guarantee exact source deadline"},
+    {"id": "real_compute_path_action", "global_costmap_hz": 2.0, "maximum_attempts": 2, "hypothesis": "installed PlannerServer can accept cached current after source deadline and return a socially diverted path before next update", "fixture": "analytic typed observation and TF, no physical person, no controller or motion lease"},
+    {"id": "official_bounded_bt", "fixture": "existing official node test; mocked planning/follow actions", "checks": ["far expiry replans", "near goal no timer resets", "physical invalid replans", "changed goal replans", "one FollowPath start", "explicit halt"]},
+    {"id": "global_only_semantics", "fixture": "installed RPP costConstraint and source review", "checks": ["global-only social avoids local inflation inversion", "local physical obstacle/inflation config unchanged"]}
+  ],
+  "pass_contract": "Every planner read and subsequent path use must have an independently bound observation/source deadline; cached current at last update is insufficient.",
+  "stop_condition": "One reproducible installed interface counterexample rejects SOCIAL integration; do not patch planner, extend TTL or add a deadline bypass layer. Complete unrelated package work.",
+  "production_changes_allowed": false,
+  "navigate_to_pose_motion": "not authorized until all perception, geometry, timing and authority gates pass; do not run merely to exercise known-invalid social interface"
+}

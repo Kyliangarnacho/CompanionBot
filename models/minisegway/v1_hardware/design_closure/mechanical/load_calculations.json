@@ -1,0 +1,186 @@
+{
+  "source_parameters_sha256": "064b362027ea096c1bd8cbeebf9acc54bac624e5502db301d8a465e1a0859197",
+  "status": "HOLD",
+  "mass_kg": 4.5607,
+  "g_m_s2": 9.80665,
+  "load_rows": [
+    {
+      "payload_kg": 0,
+      "is_v1_rated": true,
+      "vertical_load_factor": 1,
+      "left_normal_n": 21.948040486590905,
+      "right_normal_n": 22.77714816840909,
+      "shaft_left_radial_n_gravity_only": 21.653840986590907,
+      "shaft_right_radial_n_gravity_only": 22.482948668409094,
+      "maximum_radial_n_gravity_only": 22.482948668409094,
+      "minimum_bending_at_selected_face_nm": 0.3372442300261364,
+      "plain_round_6mm_bending_stress_lower_bound_mpa": 15.903432959371793,
+      "ratio_to_pololu_practical_upper_1p5kgf": 1.5284151515151516
+    },
+    {
+      "payload_kg": 0,
+      "is_v1_rated": true,
+      "vertical_load_factor": 3,
+      "left_normal_n": 65.84412145977271,
+      "right_normal_n": 68.33144450522727,
+      "shaft_left_radial_n_gravity_only": 64.96152295977272,
+      "shaft_right_radial_n_gravity_only": 67.44884600522728,
+      "maximum_radial_n_gravity_only": 67.44884600522728,
+      "minimum_bending_at_selected_face_nm": 1.0117326900784092,
+      "plain_round_6mm_bending_stress_lower_bound_mpa": 47.71029887811538,
+      "ratio_to_pololu_practical_upper_1p5kgf": 4.585245454545455
+    },
+    {
+      "payload_kg": 0.25,
+      "is_v1_rated": true,
+      "vertical_load_factor": 1,
+      "left_normal_n": 23.173871736590904,
+      "right_normal_n": 24.00297941840909,
+      "shaft_left_radial_n_gravity_only": 22.879672236590906,
+      "shaft_right_radial_n_gravity_only": 23.708779918409093,
+      "maximum_radial_n_gravity_only": 23.708779918409093,
+      "minimum_bending_at_selected_face_nm": 0.3556316987761364,
+      "plain_round_6mm_bending_stress_lower_bound_mpa": 16.770531194189644,
+      "ratio_to_pololu_practical_upper_1p5kgf": 1.6117484848484849
+    },
+    {
+      "payload_kg": 0.25,
+      "is_v1_rated": true,
+      "vertical_load_factor": 3,
+      "left_normal_n": 69.5216152097727,
+      "right_normal_n": 72.00893825522726,
+      "shaft_left_radial_n_gravity_only": 68.63901670977272,
+      "shaft_right_radial_n_gravity_only": 71.12633975522728,
+      "maximum_radial_n_gravity_only": 71.12633975522728,
+      "minimum_bending_at_selected_face_nm": 1.0668950963284092,
+      "plain_round_6mm_bending_stress_lower_bound_mpa": 50.31159358256894,
+      "ratio_to_pololu_practical_upper_1p5kgf": 4.835245454545455
+    },
+    {
+      "payload_kg": 1,
+      "is_v1_rated": false,
+      "vertical_load_factor": 1,
+      "left_normal_n": 26.851365486590904,
+      "right_normal_n": 27.68047316840909,
+      "shaft_left_radial_n_gravity_only": 26.557165986590906,
+      "shaft_right_radial_n_gravity_only": 27.386273668409093,
+      "maximum_radial_n_gravity_only": 27.386273668409093,
+      "minimum_bending_at_selected_face_nm": 0.4107941050261364,
+      "plain_round_6mm_bending_stress_lower_bound_mpa": 19.371825898643205,
+      "ratio_to_pololu_practical_upper_1p5kgf": 1.8617484848484849
+    },
+    {
+      "payload_kg": 1,
+      "is_v1_rated": false,
+      "vertical_load_factor": 3,
+      "left_normal_n": 80.55409645977271,
+      "right_normal_n": 83.04141950522727,
+      "shaft_left_radial_n_gravity_only": 79.67149795977272,
+      "shaft_right_radial_n_gravity_only": 82.15882100522728,
+      "maximum_radial_n_gravity_only": 82.15882100522728,
+      "minimum_bending_at_selected_face_nm": 1.2323823150784092,
+      "plain_round_6mm_bending_stress_lower_bound_mpa": 58.11547769592962,
+      "ratio_to_pololu_practical_upper_1p5kgf": 5.585245454545455
+    }
+  ],
+  "wheel_mass_kg": {
+    "left": 0.03,
+    "right": 0.03
+  },
+  "load_semantics": "normal includes wheel weight; shaft radial subtracts each rotating wheel's own local weight; shock factor represents effective3g on assembly",
+  "pololu_37d_radial_axial_practical_advice_kgf": [
+    1,
+    1.5
+  ],
+  "manufacturer_advice_is_not_a_characterized_rating": true,
+  "source": "https://www.pololu.com/product/4753/faqs",
+  "A_direct_mount": "REJECT: even static V1 empty/rated wheel loads exceed supplier practical upper advice",
+  "face_to_contact_m": 0.015,
+  "face_to_contact_note": "15mm from old named output_face; actual front bearing position unknown; 6mm boss semantic unresolved",
+  "shaft_screen_warning": "round section omits D flat, stress concentration, material fatigue and gearbox bearing; cannot qualify shaft or bearing",
+  "ground_clearance_mm_by_pitch_deg": {
+    "0": 22.0,
+    "2": 17.12808144021066,
+    "5": 9.885717959217706,
+    "8": 2.739600284534717,
+    "9": 0.38234306067950685,
+    "10": -1.9613231926510348
+  },
+  "first_base_corner_ground_contact_abs_pitch_deg": 9.162735737066665,
+  "ground_contact_omits_guards_fasteners_tire_compliance": true,
+  "B_evaluated_coaxial_stack": {
+    "gearbox_face_abs_y_mm": 75.0,
+    "motor_body_length_mm": 70.1,
+    "tail_to_tail_gap_mm": 9.800000000000011,
+    "segments": [
+      {
+        "item": "37D_front_boss",
+        "y_start_mm": 75.0,
+        "y_end_mm": 81.0
+      },
+      {
+        "item": "clearance_1",
+        "y_start_mm": 81.0,
+        "y_end_mm": 81.5
+      },
+      {
+        "item": "NBK_MOM_15_6_6",
+        "y_start_mm": 81.5,
+        "y_end_mm": 98.1
+      },
+      {
+        "item": "clearance_2",
+        "y_start_mm": 98.1,
+        "y_end_mm": 98.6
+      },
+      {
+        "item": "SKF_626_inboard",
+        "y_start_mm": 98.6,
+        "y_end_mm": 104.6
+      },
+      {
+        "item": "clearance_3",
+        "y_start_mm": 104.6,
+        "y_end_mm": 105.1
+      },
+      {
+        "item": "SKF_626_outboard",
+        "y_start_mm": 105.1,
+        "y_end_mm": 111.1
+      },
+      {
+        "item": "clearance_4",
+        "y_start_mm": 111.1,
+        "y_end_mm": 111.6
+      },
+      {
+        "item": "Pololu_1999_hub",
+        "y_start_mm": 111.6,
+        "y_end_mm": 120.8
+      },
+      {
+        "item": "wheel_mount_to_tire_center_assumption",
+        "y_start_mm": 120.8,
+        "y_end_mm": 125.8
+      }
+    ],
+    "calculated_tire_center_abs_y_mm": 125.8,
+    "existing_center_abs_y_mm": 110,
+    "axial_shortfall_per_side_mm": 15.799999999999997,
+    "required_track_for_this_stack_mm": 251.6,
+    "result": "REJECT for this specified stack at track220; not proof all possible custom B architectures are impossible",
+    "inner_outer_bearing_center_span_mm": 6.5,
+    "illustrative_outboard_bearing_3g_radial_reaction_n": 264.8088341656154,
+    "SKF_626_2RSH_C_n": 2340,
+    "SKF_626_2RSH_C0_n": 950,
+    "static_rating_to_illustrative_reaction_ratio": 3.5874936083357998,
+    "bearing_rating_not_complete_shaft_or_wheel_qualification": true,
+    "motor_radial_reaction_not_qualified": true,
+    "motor_coupler_shaft_insertion_and_retention_qualified": false,
+    "bearing_housing_shoulder_and_axial_retentions_included": false,
+    "wheel_mount_offset_is_explicit_unverified_assumption": true,
+    "added_mass_adopted_kg": 0
+  },
+  "wheel_disc_tire_hub_load_rating_available": false,
+  "mission_life_and_impact_spectrum_defined": false
+}

@@ -1,0 +1,215 @@
+{
+  "lower_plate": {
+    "size": [
+      170,
+      120,
+      4
+    ],
+    "bottom_z": -22,
+    "holes": [
+      {
+        "id": "column_-75_-50",
+        "x": -75,
+        "y": -50,
+        "diameter": 3.3
+      },
+      {
+        "id": "column_-75_50",
+        "x": -75,
+        "y": 50,
+        "diameter": 3.3
+      },
+      {
+        "id": "column_75_-50",
+        "x": 75,
+        "y": -50,
+        "diameter": 3.3
+      },
+      {
+        "id": "column_75_50",
+        "x": 75,
+        "y": 50,
+        "diameter": 3.3
+      }
+    ],
+    "slots": [
+      {
+        "id": "motor_-1_-10",
+        "x": -10,
+        "y": -53,
+        "length": 8,
+        "width": 3.5,
+        "angle": 90
+      },
+      {
+        "id": "motor_-1_10",
+        "x": 10,
+        "y": -53,
+        "length": 8,
+        "width": 3.5,
+        "angle": 90
+      },
+      {
+        "id": "motor_1_-10",
+        "x": -10,
+        "y": 53,
+        "length": 8,
+        "width": 3.5,
+        "angle": 90
+      },
+      {
+        "id": "motor_1_10",
+        "x": 10,
+        "y": 53,
+        "length": 8,
+        "width": 3.5,
+        "angle": 90
+      },
+      {
+        "id": "battery_strap_-24",
+        "x": 48,
+        "y": -24,
+        "length": 44,
+        "width": 3.2,
+        "angle": 0
+      },
+      {
+        "id": "battery_strap_24",
+        "x": 48,
+        "y": 24,
+        "length": 44,
+        "width": 3.2,
+        "angle": 0
+      },
+      {
+        "id": "IMU_-33",
+        "x": -33,
+        "y": -24,
+        "length": 8,
+        "width": 2.5,
+        "angle": 90
+      },
+      {
+        "id": "IMU_-17",
+        "x": -17,
+        "y": -24,
+        "length": 8,
+        "width": 2.5,
+        "angle": 90
+      }
+    ],
+    "windows": []
+  },
+  "upper_plate": {
+    "size": [
+      170,
+      120,
+      4
+    ],
+    "bottom_z": 92,
+    "holes": [
+      {
+        "id": "column_-75_-50",
+        "x": -75,
+        "y": -50,
+        "diameter": 3.3
+      },
+      {
+        "id": "column_-75_50",
+        "x": -75,
+        "y": 50,
+        "diameter": 3.3
+      },
+      {
+        "id": "column_75_-50",
+        "x": 75,
+        "y": -50,
+        "diameter": 3.3
+      },
+      {
+        "id": "column_75_50",
+        "x": 75,
+        "y": 50,
+        "diameter": 3.3
+      },
+      {
+        "id": "Pi_-71_-24.5",
+        "x": -71,
+        "y": -24.5,
+        "diameter": 2.8
+      },
+      {
+        "id": "Pi_-71_24.5",
+        "x": -71,
+        "y": 24.5,
+        "diameter": 2.8
+      },
+      {
+        "id": "Pi_-13_-24.5",
+        "x": -13,
+        "y": -24.5,
+        "diameter": 2.8
+      },
+      {
+        "id": "Pi_-13_24.5",
+        "x": -13,
+        "y": 24.5,
+        "diameter": 2.8
+      }
+    ],
+    "slots": [
+      {
+        "id": "Nucleo_clip_9_-40",
+        "x": 9,
+        "y": -40,
+        "length": 8,
+        "width": 3.3,
+        "angle": 0
+      },
+      {
+        "id": "Nucleo_clip_9_40",
+        "x": 9,
+        "y": 40,
+        "length": 8,
+        "width": 3.3,
+        "angle": 0
+      },
+      {
+        "id": "Nucleo_clip_77_-40",
+        "x": 77,
+        "y": -40,
+        "length": 8,
+        "width": 3.3,
+        "angle": 0
+      },
+      {
+        "id": "Nucleo_clip_77_40",
+        "x": 77,
+        "y": 40,
+        "length": 8,
+        "width": 3.3,
+        "angle": 0
+      }
+    ],
+    "windows": [
+      {
+        "id": "Pi_access",
+        "x": -42,
+        "y": 0,
+        "size": [
+          70,
+          30
+        ]
+      },
+      {
+        "id": "Nucleo_access",
+        "x": 42,
+        "y": 0,
+        "size": [
+          65,
+          38
+        ]
+      }
+    ]
+  }
+}

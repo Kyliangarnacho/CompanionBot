@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "configuration_id": "v1-lite-a-jga25-drv8833-2s-20261107",
+  "software_hardware_match_accepted": true,
+  "hardware_verified": false,
+  "evidence_files": [
+    "models/minisegway/V1_Lite_Build_Release/cost_revision/results/firmware_validation.json",
+    "models/minisegway/V1_Lite_Build_Release/cost_revision/results/pin_mux_review.json",
+    "models/minisegway/V1_Lite_Build_Release/cost_revision/electrical/module_schematic_review.json",
+    "models/minisegway/V1_Lite_Build_Release/cost_revision/hardware_parameters.json",
+    "models/minisegway/V1_Lite_Build_Release/cost_revision/control.json"
+  ],
+  "motor": "JGA25-371 low-current12V201rpm21.3ratio,D4,12cycles nominal",
+  "driver": "Baud-Dance DRV8833PWPR12pin,R150,nSLEEP/nFAULT",
+  "imu": "GY-521 MPU6050 I2C1",
+  "default_qualifications_false": true,
+  "physical_calibration_required": true,
+  "semantics": "software/selected-specification match; not actual delivered SKU confirmation or hardware acceptance",
+  "supplier_conditions": [
+    "same low-current motor and encoder version",
+    "same exposed-pinR150driver",
+    "protected2S continuous>=6A/common-port/<=120g battery"
+  ]
+}

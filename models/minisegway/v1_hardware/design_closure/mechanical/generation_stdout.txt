@@ -1,0 +1,1 @@
+{"parts": 4, "step_valid": true, "dxf_brep_roundtrip": true, "A": "REJECT", "B_evaluated_stack": "REJECT", "DESIGN_READY": false, "base_corner_contact_deg": 9.162735737066665}

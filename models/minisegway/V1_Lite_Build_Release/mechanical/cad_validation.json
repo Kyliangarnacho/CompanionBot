@@ -1,0 +1,154 @@
+{
+  "own_parts": [
+    {
+      "name": "base",
+      "material": "6061 aluminum",
+      "size_mm": [
+        220,
+        320,
+        3
+      ],
+      "origin_mm": [
+        0,
+        0,
+        -28
+      ],
+      "calculated_mass_kg": 0.5659189010599802,
+      "step_roundtrip": true,
+      "dxf_roundtrip": true,
+      "status": "CANDIDATE: supplier interfaces and quote unresolved"
+    },
+    {
+      "name": "power",
+      "material": "6061 aluminum",
+      "size_mm": [
+        220,
+        180,
+        2
+      ],
+      "origin_mm": [
+        0,
+        0,
+        35
+      ],
+      "calculated_mass_kg": 0.21072126710832506,
+      "step_roundtrip": true,
+      "dxf_roundtrip": true,
+      "status": "CANDIDATE: supplier interfaces and quote unresolved"
+    },
+    {
+      "name": "electronics",
+      "material": "6061 aluminum",
+      "size_mm": [
+        220,
+        180,
+        2
+      ],
+      "origin_mm": [
+        0,
+        0,
+        110
+      ],
+      "calculated_mass_kg": 0.2116829308693748,
+      "step_roundtrip": true,
+      "dxf_roundtrip": true,
+      "status": "CANDIDATE: supplier interfaces and quote unresolved"
+    },
+    {
+      "name": "imu_carrier",
+      "material": "6061 aluminum",
+      "size_mm": [
+        60,
+        40,
+        2
+      ],
+      "origin_mm": [
+        0,
+        0,
+        20
+      ],
+      "calculated_mass_kg": 0.012361653246313543,
+      "step_roundtrip": true,
+      "dxf_roundtrip": true,
+      "status": "CANDIDATE: supplier interfaces and quote unresolved"
+    },
+    {
+      "name": "bearing_shim_-1_125",
+      "material": "6061 aluminum",
+      "size_mm": [
+        55,
+        13,
+        10
+      ],
+      "origin_mm": [
+        0,
+        -125,
+        -25
+      ],
+      "calculated_mass_kg": 0.01844616710832489,
+      "step_roundtrip": true,
+      "dxf_roundtrip": true,
+      "status": "CANDIDATE: supplier interfaces and quote unresolved"
+    },
+    {
+      "name": "bearing_shim_-1_150",
+      "material": "6061 aluminum",
+      "size_mm": [
+        55,
+        13,
+        10
+      ],
+      "origin_mm": [
+        0,
+        -150,
+        -25
+      ],
+      "calculated_mass_kg": 0.01844616710832489,
+      "step_roundtrip": true,
+      "dxf_roundtrip": true,
+      "status": "CANDIDATE: supplier interfaces and quote unresolved"
+    },
+    {
+      "name": "bearing_shim_1_125",
+      "material": "6061 aluminum",
+      "size_mm": [
+        55,
+        13,
+        10
+      ],
+      "origin_mm": [
+        0,
+        125,
+        -25
+      ],
+      "calculated_mass_kg": 0.01844616710832489,
+      "step_roundtrip": true,
+      "dxf_roundtrip": true,
+      "status": "CANDIDATE: supplier interfaces and quote unresolved"
+    },
+    {
+      "name": "bearing_shim_1_150",
+      "material": "6061 aluminum",
+      "size_mm": [
+        55,
+        13,
+        10
+      ],
+      "origin_mm": [
+        0,
+        150,
+        -25
+      ],
+      "calculated_mass_kg": 0.01844616710832489,
+      "step_roundtrip": true,
+      "dxf_roundtrip": true,
+      "status": "CANDIDATE: supplier interfaces and quote unresolved"
+    }
+  ],
+  "own_parts_pairwise_clashes": [],
+  "supplier_geometry_verified": false,
+  "full_assembly_interference_checked": false,
+  "manufacturing_release": false,
+  "total_stock_mass_kg": 2.89112,
+  "checks": "Own STEP solids valid; own DXF planar profiles roundtrip volume; no own-part clashes. Supplier proxies, fasteners, harness not verified."
+}

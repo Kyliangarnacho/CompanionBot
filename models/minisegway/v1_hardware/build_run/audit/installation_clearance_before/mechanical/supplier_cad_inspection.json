@@ -1,0 +1,47 @@
+{
+  "bearing": {
+    "download_sha256": "fd95a6892ac679289f161147d545b9750ffa24a75ac6b90a174a91224d1523c6",
+    "solid_count": 7,
+    "bounding_dimensions_mm": [
+      31.95000019999999,
+      16.000000200000002,
+      31.9500002
+    ],
+    "all_valid": true,
+    "upstream_retained_in_repository": false
+  },
+  "clamp32": {
+    "download_sha256": "33b0e2592eae0ff6903ec7b2aac5efb20a74e367f2aa7ebba2f7c66473deeb43",
+    "solid_count": 2,
+    "bounding_dimensions_mm": [
+      42.16871962267138,
+      43.00000020000012,
+      8.000000200000008
+    ],
+    "all_valid": true,
+    "upstream_retained_in_repository": false
+  },
+  "clamp37": {
+    "download_sha256": "b426f34f37297cefe670d97c0f47c9e527bdbe296cbaa0b408d125aceafe75d5",
+    "solid_count": 2,
+    "bounding_dimensions_mm": [
+      47.17295340191124,
+      45.500000200000095,
+      8.0000002
+    ],
+    "all_valid": true,
+    "upstream_retained_in_repository": false
+  },
+  "wheel_hub": {
+    "wheel_sha256": "3eea8a6882c921e84b51364654b52c67191612af965955b0d1b578b6815ab9ab",
+    "hub_sha256": "fec503dda7f96bf43f093659c525eb328cbefd385f0fc7cad604dd4590ee8c14",
+    "intersection_volume_mm3": 0.0,
+    "wheel_front_mating_face_to_tire_center_mm": 2.5,
+    "wheel_direction": "front flat face +2.5 faces inboard; protruding original3mm D-shaft boss faces outboard;6mm axle ends flush with hub",
+    "tire_center_abs_y_mm": 156.3,
+    "track_mm": 312.6,
+    "source_models_stored_in_repository": false,
+    "initial_flush_intersection_volume_mm3": 1.0601249729461093,
+    "wheel_spacer": "six DIN125A M3 washers 1.0mm between flat wheel face and hub; raised CAD logo0.1mm prevented flush seating"
+  }
+}

@@ -1,0 +1,624 @@
+{
+  "schema_version": 1,
+  "profile": "v1_lite",
+  "configuration_id": "v1-lite-a-jga25-drv8833-2s-20261107",
+  "hardware_verified": false,
+  "selected_plan": "A",
+  "board": {
+    "model": "NUCLEO-G474RE",
+    "mcu": "STM32G474RET6",
+    "control_dt_s": 0.002,
+    "UART_baud": 921600
+  },
+  "geometry": {
+    "wheel_radius_m": 0.0325,
+    "wheel_width_m": 0.026,
+    "track_width_m": 0.18,
+    "wheel_hub": "WHEELTEC65x26mm rubber wheel with matching4mm clamping hex hub; engage>=8mm; wheel force line<=20mm from motor gearbox face",
+    "lower_plate_size_m": [
+      0.17,
+      0.12,
+      0.004
+    ],
+    "upper_plate_size_m": [
+      0.17,
+      0.12,
+      0.004
+    ],
+    "lower_plate_bottom_z_m": -0.022,
+    "upper_plate_bottom_z_m": 0.092,
+    "standoff_clear_length_m": 0.11,
+    "motor_output_face_y_m": [
+      -0.07,
+      0.07
+    ],
+    "motor_mount": "25mm metal L bracket with2xM3/17mm face; matching supplied foot slots preferred. Simple PETG counterpart included as manufacturable fallback, not a new shaft mechanism.",
+    "imu_position_m": [
+      -0.025,
+      -0.024,
+      -0.01
+    ],
+    "mass_cap_kg": 1.0,
+    "payload_allowed_kg": 0,
+    "stock_plate_source": "https://www.qianshuixing.com/ (search170*120*4MM acrylic chassis); rectangular stock plus4 corner holes and supplied bracket foot slots, noCNC shaft/pillow block/coupling train",
+    "revision_note": "Before any Lite synthesis/run: replaced unverified65x15mm request with sourced65x26mm commodity wheel; track180mm gives5mm nominal tire/bracket clearance and20mm force lever. Original176/160 proposals were not experimental plants."
+  },
+  "motor": {
+    "name": "JGA25-371 low-current encoder version, 12V 201rpm 21.3:1",
+    "quantity": 2,
+    "voltage_nominal_v": 12,
+    "gear_ratio": 21.3,
+    "no_load_rpm": 201,
+    "no_load_current_a": 0.046,
+    "rated_speed_rpm": 168,
+    "rated_current_a": 0.3,
+    "rated_torque_nm": 0.051975245,
+    "stall_current_a_typical": 1,
+    "stall_torque_nm_typical": 0.259876225,
+    "mass_kg_each": 0.099,
+    "shaft_diameter_m": 0.004,
+    "shaft_free_length_m": 0.012,
+    "face_hole_pitch_m": 0.017,
+    "face_thread": "2xM3; screw engagement <=3mm unless supplier drawing explicitly differs",
+    "gearbox_length_m": 0.019,
+    "encoder_motor_single_channel_cycles_nominal": 12,
+    "counts_per_output_rev_nominal": 1022.4,
+    "encoder_supply_v": 3.3,
+    "encoder_wire_order_manufacturer": [
+      "red MOTOR+",
+      "black MOTOR-",
+      "green encoder GND",
+      "blue encoder VCC",
+      "yellow A",
+      "white B"
+    ],
+    "encoder_condition": "Seller must confirm12 single-channel cycles/motor-rev and3.3V operation;11PPR or high-current2.6A versions are different SKUs. One wheel turn calibrates true counts before any arm.",
+    "model_R_ohm_estimate": 12,
+    "model_Ke_v_s_rad_estimate": 0.543871057,
+    "model_Kt_wheel_nm_a_estimate": 0.204626949,
+    "model_Kt_basis": "Conservative rated-point slope:0.53kgcm/(0.3-0.046)A; typical stall slope0.259876Nm/A recorded separately. Neither is measured.",
+    "command_no_load_compensation_a": 0,
+    "continuous_software_current_target_a": 0.3,
+    "supply_actual": "2S Li-ion6.0..8.4V; deliberate voltage derating, no12V motor boost",
+    "sources": [
+      "https://www.aslongdcmotor.com/photo/aslongdcmotor/document/26548/25mm%20Micro%20Spur%20Gear%20Motor_PDF00.pdf",
+      "https://www.openimpulse.com/blog/products-page/25d-gearmotors/jga25-371-dc-gearmotor-encoder-201-rpm-12-v-2/"
+    ],
+    "model_R_ohm": 12,
+    "wheel_torque_per_amp_estimate_nm_a": 0.204626949,
+    "counts_per_output_rev": 1022.4,
+    "voltage_cap_v": 8.4
+  },
+  "driver": {
+    "name": "Baud-Dance DRV8833PWPR dual module,12 exposed pins,150mohm sense resistors",
+    "quantity": 1,
+    "dimensions_m": [
+      0.0181,
+      0.0155
+    ],
+    "supply_voltage_v": [
+      2.7,
+      10
+    ],
+    "continuous_per_channel_a_module_claim": 1.5,
+    "peak_per_channel_a_module_claim": 2,
+    "factory_current_regulation_typical_a": 1.333333333,
+    "factory_current_regulation_basis": "R1=R2=0.150ohm; TI typical200mV threshold, not guaranteed thermal/current tolerance",
+    "nSLEEP_pullup": "33kohm to module VCC; external1kohm pulldown and independently opening switch required",
+    "nFAULT": "open-drain; external10kohm pullup to MCU3.3V;PC6",
+    "inputs": {
+      "IN1": "PA8 TIM1_CH1",
+      "IN2": "PA9 TIM1_CH2",
+      "IN3": "PA10 TIM1_CH3",
+      "IN4": "PA11 TIM1_CH4",
+      "SLEEP": "PB10 through independent kill",
+      "FAULT": "PC6"
+    },
+    "input_mode": "20kHz sign-dependent drive/coast; both CCR zero before opposite polarity is enabled; no100ms artificial reverse hold",
+    "unavailable_feedback": "No current-mirror or actualNm feedback: NaN/unavailable, never copied from request",
+    "procurement_condition": "Must have SLEEP and FAULT exposed and150mohm R1/R2; generic1.85..3.3CNY module listing alone does not establish these features. Search official Baud-Dance shop or seller-supplied identical schematic/photo. Suggested20CNY purchase cap is a budget ceiling, not observed price.",
+    "sources": [
+      "https://docs.baud-dance.com/assets/files/DRV8833%E6%A8%A1%E5%9D%97%E5%8E%9F%E7%90%86%E5%9B%BE-a3d00737bfc0170c6cb3ffe63b29d80f.pdf",
+      "https://docs.baud-dance.com/assets/files/DRV8833%E6%A8%A1%E5%9D%97%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C-bdb21ef50b81668ffb11b5575a0dd9e1.pdf",
+      "https://docs.baud-dance.com/docs/stm32/example/PWM_DRV8833/",
+      "https://item.taobao.com/item.htm?id=697575142917"
+    ],
+    "backend": "drv8833",
+    "software_current_target_a": 0.3,
+    "current_sense_offset_v": null,
+    "current_sense_v_per_a": null
+  },
+  "imu": {
+    "model": "GY-521 eight-pin MPU6050",
+    "backend": "mpu6050",
+    "i2c_address_7bit": 104,
+    "bus": "I2C1 PB8 SCL PB9 SDA 400kHz",
+    "drdy": "PC4",
+    "supply_v": 3.3,
+    "accel_range_g": 4,
+    "gyro_range_dps": 500,
+    "odr_hz": 1000,
+    "DLPF_CFG": 1,
+    "nominal_filter_delay_s": 0.002,
+    "unmeasured_source_uncertainty_s": null,
+    "mount": "chip X left,Y back,Z up; actual board axes must be checked"
+  },
+  "electrical": {
+    "battery": "2S1P protected Li-ion2500..3000mAh,continuous>=6A,common charge/discharge port;10A BMS preferred",
+    "battery_mass_cap_kg": 0.12,
+    "charger": "8.4V CC/CV1A center-positive5521 matching battery adapter",
+    "bus_min_v": 6.4,
+    "bus_max_v": 8.6,
+    "adc_reference_v_candidate": 3.3,
+    "bus_divider_ratio": 6.0,
+    "bus_divider": "100k/20k1%;1k+100nF ADC pin",
+    "motor_bus_capacitance_f": 0.0022,
+    "logic_converter": "6..36V to fixed5V5A synchronous module (not12V output SKU)",
+    "power_connector": "5V/GND Pi GPIO via two5V pins and twoGND;single source,fused,no simultaneousUSB power",
+    "fuse_main_a": 5,
+    "fuse_logic_a": 4,
+    "fuse_motor_a": 2
+  },
+  "dynamics_experiment": {
+    "nominal_pitch_rad": -0.050544776080593684,
+    "single_wheel_rotating_mass_kg": 0.057,
+    "result_scope": "one nominal light no-payload feasibility,not measured identification",
+    "nominal_pitch_basis": "Pre-run nominal mass-budget COM; not simulator truth/posthoc theta_eq; actual mechanical trim is a first-boot measurement"
+  },
+  "commissioning": {
+    "physical_sensor_calibration_accepted": false,
+    "physical_actuator_calibration_accepted": false,
+    "controller_qualified": false,
+    "benchmark_sweeps_allowed": false
+  },
+  "components": [
+    {
+      "name": "bottom_plate",
+      "mass_kg": 0.096288,
+      "center_xyz_m": [
+        0,
+        0,
+        -0.02
+      ],
+      "envelope_xyz_m": [
+        0.17,
+        0.12,
+        0.004
+      ],
+      "rotating": false,
+      "basis": "170x120x4mm acrylic stock at1180kg/m3; holes ignored conservatively",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "top_plate",
+      "mass_kg": 0.074718,
+      "center_xyz_m": [
+        0,
+        0,
+        0.094
+      ],
+      "envelope_xyz_m": [
+        0.17,
+        0.12,
+        0.004
+      ],
+      "rotating": false,
+      "basis": "Same acrylic stock less70x30 and65x38mm access windows; holes ignored",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "motor_-1",
+      "mass_kg": 0.099,
+      "center_xyz_m": [
+        0,
+        -0.044,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.025,
+        0.052,
+        0.025
+      ],
+      "rotating": false,
+      "basis": "JGA25-371 manufacturer99g typical; envelope allowance includes encoder",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "wheel_-1",
+      "mass_kg": 0.032,
+      "center_xyz_m": [
+        0,
+        -0.09,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.065,
+        0.026,
+        0.065
+      ],
+      "rotating": true,
+      "basis": "65x26mm hex wheel seller category32g; actual selected WHEELTEC part must be weighed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "hub_-1",
+      "mass_kg": 0.025,
+      "center_xyz_m": [
+        0,
+        -0.087,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.014,
+        0.03,
+        0.014
+      ],
+      "rotating": true,
+      "basis": "Conservative metal12mmhex/30mm hub allowance; not a supplier weight guarantee",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "motor_bracket_-1",
+      "mass_kg": 0.015,
+      "center_xyz_m": [
+        0,
+        -0.061,
+        -0.007
+      ],
+      "envelope_xyz_m": [
+        0.032,
+        0.022,
+        0.034
+      ],
+      "rotating": false,
+      "basis": "2mm steel25mm L-bracket allowance;17mm motor pitch",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "motor_1",
+      "mass_kg": 0.099,
+      "center_xyz_m": [
+        0,
+        0.044,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.025,
+        0.052,
+        0.025
+      ],
+      "rotating": false,
+      "basis": "JGA25-371 manufacturer99g typical; envelope allowance includes encoder",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "wheel_1",
+      "mass_kg": 0.032,
+      "center_xyz_m": [
+        0,
+        0.09,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.065,
+        0.026,
+        0.065
+      ],
+      "rotating": true,
+      "basis": "65x26mm hex wheel seller category32g; actual selected WHEELTEC part must be weighed",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "hub_1",
+      "mass_kg": 0.025,
+      "center_xyz_m": [
+        0,
+        0.087,
+        0
+      ],
+      "envelope_xyz_m": [
+        0.014,
+        0.03,
+        0.014
+      ],
+      "rotating": true,
+      "basis": "Conservative metal12mmhex/30mm hub allowance; not a supplier weight guarantee",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "motor_bracket_1",
+      "mass_kg": 0.015,
+      "center_xyz_m": [
+        0,
+        0.061,
+        -0.007
+      ],
+      "envelope_xyz_m": [
+        0.032,
+        0.022,
+        0.034
+      ],
+      "rotating": false,
+      "basis": "2mm steel25mm L-bracket allowance;17mm motor pitch",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "pi5",
+      "mass_kg": 0.046,
+      "center_xyz_m": [
+        -0.042,
+        0,
+        0.109
+      ],
+      "envelope_xyz_m": [
+        0.085,
+        0.056,
+        0.02
+      ],
+      "rotating": false,
+      "basis": "Pi5 bareboard nominal46g budget; no case",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "active_cooler",
+      "mass_kg": 0.027,
+      "center_xyz_m": [
+        -0.042,
+        0,
+        0.124
+      ],
+      "envelope_xyz_m": [
+        0.065,
+        0.045,
+        0.018
+      ],
+      "rotating": false,
+      "basis": "SC1148 nominal27g; airflow kept open",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "nucleo_g474re",
+      "mass_kg": 0.05,
+      "center_xyz_m": [
+        0.043,
+        0,
+        0.109
+      ],
+      "envelope_xyz_m": [
+        0.083,
+        0.07,
+        0.02
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "battery_2s",
+      "mass_kg": 0.1,
+      "center_xyz_m": [
+        0.048,
+        0,
+        -0.008
+      ],
+      "envelope_xyz_m": [
+        0.066,
+        0.04,
+        0.02
+      ],
+      "rotating": false,
+      "basis": "2S1P18650 protected pack nominal100g; supplier must fit66x40x20mm/actual totalmass<=1kg",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "dcdc_5v",
+      "mass_kg": 0.02,
+      "center_xyz_m": [
+        -0.055,
+        0,
+        -0.009
+      ],
+      "envelope_xyz_m": [
+        0.032,
+        0.026,
+        0.018
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "drv8833",
+      "mass_kg": 0.003,
+      "center_xyz_m": [
+        -0.055,
+        0.03,
+        -0.012
+      ],
+      "envelope_xyz_m": [
+        0.0181,
+        0.0155,
+        0.01
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "imu_gy521",
+      "mass_kg": 0.003,
+      "center_xyz_m": [
+        -0.025,
+        -0.024,
+        -0.01
+      ],
+      "envelope_xyz_m": [
+        0.02,
+        0.016,
+        0.005
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "four_columns",
+      "mass_kg": 0.0233,
+      "center_xyz_m": [
+        0,
+        0,
+        0.037
+      ],
+      "envelope_xyz_m": [
+        0.158,
+        0.108,
+        0.11
+      ],
+      "rotating": false,
+      "basis": "Four3mm aluminum hex110mm pillars geometric allowance",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "fasteners_clips",
+      "mass_kg": 0.025,
+      "center_xyz_m": [
+        0,
+        0,
+        0.05
+      ],
+      "envelope_xyz_m": [
+        0.16,
+        0.11,
+        0.12
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "harness_connectors",
+      "mass_kg": 0.035,
+      "center_xyz_m": [
+        0,
+        0,
+        0.035
+      ],
+      "envelope_xyz_m": [
+        0.15,
+        0.1,
+        0.1
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "switch_fuses_cap",
+      "mass_kg": 0.02,
+      "center_xyz_m": [
+        -0.055,
+        -0.042,
+        -0.005
+      ],
+      "envelope_xyz_m": [
+        0.04,
+        0.025,
+        0.025
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "microSD",
+      "mass_kg": 0.003,
+      "center_xyz_m": [
+        -0.078,
+        0,
+        0.109
+      ],
+      "envelope_xyz_m": [
+        0.015,
+        0.011,
+        0.002
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "battery_straps_tip_guards",
+      "mass_kg": 0.015,
+      "center_xyz_m": [
+        0,
+        0,
+        0.02
+      ],
+      "envelope_xyz_m": [
+        0.16,
+        0.11,
+        0.1
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    },
+    {
+      "name": "imu_rigid_standoffs",
+      "mass_kg": 0.005,
+      "center_xyz_m": [
+        -0.025,
+        -0.024,
+        -0.014
+      ],
+      "envelope_xyz_m": [
+        0.025,
+        0.02,
+        0.008
+      ],
+      "rotating": false,
+      "basis": "Engineering allowance, unmeasured; weigh incoming assembly",
+      "measured_mass_kg": null
+    }
+  ],
+  "component_budget_source": "mechanical/component_budget.json",
+  "diagnostic_base_contact": {
+    "position_model_m": [
+      0,
+      0,
+      -0.02
+    ],
+    "half_size_model_m": [
+      0.06,
+      0.085,
+      0.002
+    ]
+  },
+  "diagnostic_base_corners_model_m": [
+    [
+      -0.06,
+      -0.085,
+      -0.022
+    ],
+    [
+      -0.06,
+      0.085,
+      -0.022
+    ],
+    [
+      0.06,
+      -0.085,
+      -0.022
+    ],
+    [
+      0.06,
+      0.085,
+      -0.022
+    ]
+  ],
+  "diagnostic_imu_position_model_m": [
+    -0.024,
+    0.025,
+    -0.01
+  ]
+}

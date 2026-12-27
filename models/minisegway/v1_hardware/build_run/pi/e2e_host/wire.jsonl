@@ -1,0 +1,17 @@
+{"kind": 2, "sequence": 1, "tick": 170, "result": 0}
+{"kind": 3, "sequence": 1, "tick": 170, "result": 0}
+{"kind": 1, "sequence": 0, "tick": 170, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 2, "tick": 195, "result": 0}
+{"kind": 3, "sequence": 2, "tick": 196, "result": 0}
+{"kind": 1, "sequence": 1, "tick": 196, "result": 0, "target_v": 0.0}
+{"kind": 2, "sequence": 3, "tick": 220, "result": 0}
+{"kind": 3, "sequence": 3, "tick": 221, "result": 0}
+{"kind": 1, "sequence": 2, "tick": 221, "result": 4, "target_v": 0.0}
+{"kind": 1, "sequence": 3, "tick": 245, "result": 4, "target_v": 0.0}
+{"kind": 2, "sequence": 4, "tick": 249, "result": 0}
+{"kind": 3, "sequence": 4, "tick": 249, "result": 0}
+{"kind": 2, "sequence": 5, "tick": 768, "result": 0}
+{"kind": 3, "sequence": 5, "tick": 769, "result": 0}
+{"kind": 4, "sequence": 1, "tick": 772, "result": 0}
+{"kind": 4, "sequence": 2, "tick": 966, "result": 0}
+{"kind": 4, "sequence": 3, "tick": 1972, "result": 0}
