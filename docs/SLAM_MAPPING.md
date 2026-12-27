@@ -1,6 +1,10 @@
 # SLAM Toolbox 建图与地图运行合同
 
-本功能使用 ROS 2 Jazzy 原版 `slam_toolbox`（实测 deb 2.8.5）。正式交互入口仍是 `scripts/demo_stage8_interaction.py`；本页维护建图功能与原有限房间回归，空间坐标、原始传感器和 source time 遵守 [空间合同](SPATIAL_STATE.md)。同一建图链在 AWS Bookstore 的路线、保存地图、独立 AMCL 定位及显式 Nav2 权限另见 [商业场景导航](RETAIL_NAVIGATION.md)；实体驱动仍待接入。
+[架构总览](ARCHITECTURE.md) · [空间与 TF](SPATIAL_STATE.md) · [书店定位与导航](RETAIL_NAVIGATION.md)
+
+本页维护 ROS 2 Jazzy 原版 `slam_toolbox`（实测 deb 2.8.5）的建图和地图保存合同。默认房间和书店共用空间链，书店路线另行指定。Full 已有 LiDAR 驱动启动与时间适配代码，实体建图尚未验收。Lite 不带 LiDAR。
+
+下图是有限建图实验。[mapping_motion.py](../ros2_ws/src/companionbot_simulation/companionbot_simulation/runtime/mapping_motion.py) 组合 Python 参考生成、内存传输与仲裁。书店定位带路另由 C++ 运动入口接收任务租约与速度。两条路径都保留原参考和安全约束，正式交互仍只从 `scripts/demo_stage8_interaction.py` 进入。
 
 ## 数据、配置与权限
 

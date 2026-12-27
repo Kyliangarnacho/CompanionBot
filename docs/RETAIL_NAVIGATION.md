@@ -1,8 +1,14 @@
 # 商业场景、地图与 Nav2 运行合同
 
+[架构总览](ARCHITECTURE.md) · [建图与保存](SLAM_MAPPING.md) · [交互进程](RUNTIME_ARCHITECTURE.md) · [控制与串口](CROSS_LANGUAGE_EMBEDDED.md)
+
 本工程在 WSL2 的真实 MuJoCo 物理与 ROS 2 Jazzy 图中集成 AWS Bookstore、SLAM Toolbox、AMCL、Smac2D、Regulated Pure Pursuit 和原 ReferenceBlock/MCU safety 链。正式交互入口仍只有 `scripts/demo_stage8_interaction.py`；下面的 launch 是功能组合，`tools/verification` 是有限验收工具。实体驱动、Pi 5 性能与 GUI 人工验收不由这些仿真结果认证。
 
-## 唯一数据流与权限
+硬件部署中，只有 Full 在显式启用任务导航时才会复用本页的任务、Action 与权限链。Lite 不支持任务导航。通信和执行边界见[跨语言控制合同](CROSS_LANGUAGE_EMBEDDED.md)。
+
+## 书店定位与带路的数据流
+
+下图对应 `mode:=localization`。建图时由 SLAM Toolbox 独占 map→odom，使用单独的有限路线。启动定位图会校验绑定中的地图文件与版本，允许尚待可达性验证的候选图做规划检查。正式后端加载绑定时还要求可达性证据，并核对场馆目录修订。
 
 ```mermaid
 flowchart TB
@@ -24,7 +30,7 @@ flowchart TB
   PLANT --> SENS[原 encoder / IMU / 真实几何 LiDAR]
   SENS --> EST[既有估计 / spatial_state / RSP]
   EST --> ODOM[Odometry / 物理倾角 TF]
-  ODOM --> LOC[AMCL 或 SLAM Toolbox<br/>互斥 map→odom authority]
+  ODOM --> LOC[AMCL<br/>定位模式独占 map→odom]
   SENS --> LOC
   SENS --> NAV
   ODOM --> NAV
@@ -50,7 +56,7 @@ NavigationControl 原命令为 ACQUIRE、RENEW、RELEASE、STOP、WAIT、CHECK�
 
 cmd 同时检查 ROS source stamp 与本机 receipt freshness；租约只使用服务器本机 monotonic age，不把客户端时间与 MCU tick 相减。scan/odom/map TF 缺失、定位协方差失效、命令过期和节点退出均撤销旧意图。没有命令队列，也没有恢复传感器后自动重放。rclcpp速度入口同时检查逐消息实际GID与单一Graph endpoint/重启锁止，不宣称网络身份认证。部署域仍遵守原内部可信 ROS 边界。
 
-Nav2 Action 的 SUCCEEDED/CANCELED/ABORTED 分别映射为原 Feedback 的 COMPLETED/CANCEL/FAILED，保留业务合同。ACCEPT/RUNNING 不是到达；Agent 文本轮次 COMPLETED 也不是导航完成。进度来自 Nav2 距离反馈，初始化默认零表示未知，只有实际成功结果产生 1.0。执行 readiness 同时要求 motion health、安全状态、Action discovery 与五个官方节点 ACTIVE；服务被发现不等于 lifecycle 已激活。到点释放会启动真实 MCU 制动，重复任务须等 SAFE_HOLD 后才能重新授权；不会为重复目标跳过这一过程。
+Nav2 Action 的 SUCCEEDED/CANCELED/ABORTED 分别映射为原 Feedback 的 COMPLETED/CANCEL/FAILED，保留业务合同。ACCEPT/RUNNING 不是到达；Agent 文本轮次 COMPLETED 也不是导航完成。进度来自 Nav2 距离反馈，缺少有效初始距离时进度可为未知。读取 typed 消息时须检查 `has_progress`，只有实际成功结果产生 1.0。执行 readiness 同时要求 motion health、安全状态、Action discovery 与五个官方节点 ACTIVE；服务被发现不等于 lifecycle 已激活。到点释放会触发共享 C99 软件 MCU 制动，重复任务须等 SAFE_HOLD 后才能重新授权；不会为重复目标跳过这一过程。
 
 租约续期为0.35s，terminal result独立及时处理并RELEASE，不等待下一次续期以免先触发0.3s命令watchdog。有租约而无有效非零运动意图时不请求MCU resume；有效新HARD_STOP在唯一MCU C99核立即撤销旧reference epoch与pending/armed resume，即使已SAFE_HOLD也成立；不依赖Pi重复STOP补偿。重复/陈旧sequence拒绝，独立fault不能由同名业务reason冒充恢复资格；控制律与协议保持。
 

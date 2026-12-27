@@ -1,6 +1,10 @@
 # 自平衡机器人空间状态与传感器合同
 
-本合同覆盖 `companionbot_description`、被动空间估计与有限 MuJoCo 空间诊断。原版 SLAM Toolbox 组合见 [SLAM 建图合同](SLAM_MAPPING.md)，Bookstore 与 AMCL/Nav2 的实际消费者见 [商业场景导航](RETAIL_NAVIGATION.md)。真实 LiDAR 驱动和实体空间状态 adapter 仍待接入。正式交互入口与权限分层保持，见 [运行架构](RUNTIME_ARCHITECTURE.md) 和 [跨语言控制](CROSS_LANGUAGE_EMBEDDED.md)。当前验收与边界见 [CURRENT_STATE](../CURRENT_STATE.md)，原始调研见 [Borrow / Adapt / Reject](../models/minisegway/spatial_slam_foundation/UPSTREAM_DECISIONS.md)。
+[架构总览](ARCHITECTURE.md) · [建图](SLAM_MAPPING.md) · [定位与导航](RETAIL_NAVIGATION.md)
+
+本层把有来源时间的车体状态转换为连续的局部里程计、轮关节和保留物理倾角的 TF。`companionbot_description` 提供几何描述，C++ `spatial_state` 负责状态检查与积分，地图定位由上游 SLAM 或 AMCL 单独负责。正式交互入口和权限见 [运行架构](RUNTIME_ARCHITECTURE.md) 与 [跨语言控制](CROSS_LANGUAGE_EMBEDDED.md)。验收边界见 [CURRENT_STATE](../CURRENT_STATE.md)，原始调研见 [Borrow / Adapt / Reject](../models/minisegway/spatial_slam_foundation/UPSTREAM_DECISIONS.md)。
+
+下文几何、采样频率和时钟示例按冻结的 MuJoCo 仿真描述。V1 Full 的 MCU 与 LiDAR 已有软件适配，实体标定、时钟和导航尚未验收。V1-Lite 默认关闭空间发布，不带 LiDAR 或 D435。设备差异见[控制与部署合同](CROSS_LANGUAGE_EMBEDDED.md)。
 
 ## 物理坐标与唯一事实来源
 
@@ -21,7 +25,7 @@ C = [[ 0, -1, 0],
 | 控制 pitch、路径距离和编码器 PLL 状态 | 既有 `LongitudinalEstimator`，空间层复用结果，不能再积分一套普通差速轮速 |
 | 空间 roll 与导航 yaw | `control/estimation/spatial.py` 的 `SpatialAttitude`；仅作被动空间输出，不替换冻结控制 yaw |
 | 仿真 LiDAR 挂载、采样与噪声 | description 的 `config/sim_lidar.yaml`；MJ site 与 URDF 挂载使用同一配置，无实体标定声明 |
-| 可选相机外参 | 既有 `stage7/config/final_demo.json` 的 `camera_extrinsic`；launch 只做 optical/link 表达变换，不维护另一套数值 |
+| 可选仿真相机外参 | `provisional_camera` 取 `stage7/config/final_demo.json` 的 `camera_extrinsic`。显式 `rgbd_config` 或 `visual_companion_config` 从各自引用的 `camera_config` 读取。三者互斥，launch 只做 optical/link 表达变换 |
 | odom 漂移假设与 source gate | `bringup/config/spatial.yaml`；它不包含 PID/LQR、MCU 或 planner 参数 |
 
 URDF 使用基本几何表达轮轴、车身方向与关节，未复制 CAD mesh；这是描述与可视化模型，不是新的动力学仿真 baseline。动力学仍由冻结 MJCF 负责。当前安装依赖工作区中的既有配置/模型资产；修改配置后须重建并检查来源，不能把一个孤立的 install 目录当作完整部署包。
@@ -53,6 +57,7 @@ ds = r · ( (dφ_left + dφ_right)/2 + dθ )
 
 ```mermaid
 flowchart TB
+  MAP["map · 仅建图或定位"] -.->|SLAM Toolbox 或 AMCL| O
   O[odom<br/>连续、可漂移的本地平面坐标]
   F[base_footprint<br/>导航投影：x/y/yaw，z=0]
   B[base_link<br/>轮轴中点、物理车身 roll/pitch]
@@ -72,11 +77,12 @@ flowchart TB
   C -. RSP：光学轴转换 .-> CO
 ```
 
-独立 spatial_simulation 不生成 `map→odom`；SLAM 功能启用时该边仅由原版 `/slam_toolbox` 发布，C++ auditor 通过显式 `map_authority` 检查该 owner/GID，没有 identity fallback。`base_footprint→base_link` 是动态变换，姿态为物理 roll/pitch，不能由 URDF fixed joint、普通 diff-drive 插件或 `two_d_mode` 压平。
+独立空间诊断从 `odom` 开始。建图与定位互斥，组合启动时通过 `map_authority` 指定 C++ 审计器应检查的发布者。缺定位时保留 `map→odom` 不可用的状态。`base_footprint→base_link` 是动态变换，姿态为物理 roll/pitch，不能由 URDF fixed joint、普通 diff-drive 插件或 `two_d_mode` 压平。
 
 | TF / 数据 | 唯一 owner | 时间与限制 |
 | --- | --- | --- |
-| `map→odom`（仅 SLAM 组合） | `/slam_toolbox` | 上游 source/transform_timeout 语义；不重打 scan 时间戳 |
+| `map→odom`（建图） | `/slam_toolbox` | 上游 source/transform_timeout 语义，不重打 scan 时间戳 |
+| `map→odom`（定位） | `/amcl` | 要求有效定位。导航单独检查该 TF 的新鲜度，不能用历史 pose 代替 |
 | `odom→base_footprint` | `spatial_state` | 当前估计 horizon；与 Odometry pose 完全同源 |
 | `base_footprint→base_link` | `spatial_state` | 同一 horizon；轴高近似为轮半径 0.042 m，姿态保留 roll/pitch |
 | `base_link→*_wheel_link` | `robot_state_publisher`（RSP） | 同一 source JointState 驱动连续关节，ROS 左轮取历史 index 1，右轮取 index 0 |
@@ -85,7 +91,9 @@ flowchart TB
 
 固定轴高是平面接触近似，没有估计滚转抬轮、跳跃、地形或接触压缩的真实轴高。图中 frame 名目前为单机器人固定名，ROS namespace 只隔离 topic/node；同一 DDS domain 不支持仅改 namespace 就同时运行多套此 TF Tree。未来多机器人需明确 frame 前缀合同。
 
-C++ `tf_authority` 通过 rclcpp 实际 DDS publisher GID 与 ROS Graph owner 检查已知 child 的父节点、动态/静态通道及发布者；换父、重复 GID 或错误 node/namespace 会非零退出，required-process 策略随即关闭空间图。Jazzy rclpy 不暴露 publisher GID，不能用 Python 订阅元数据猜测 authority。该审计是只读基础设施，不运行状态估计。DDS GID 可能先于 Graph 节点名可用；基座八个已知 child、SLAM 组合额外一个 odom child 暂存真实 GID，并最多等待 1 s steady time，期间 diagnostics 为 AWAITING_GRAPH_IDENTITY/WARN。解析后才登记 owner，未知身份没有 fallback；超过期限非零退出。meta.pending_count 与 meta.graph_pending_observations 可诊断该过程。旧独立 `camera_tf` 只适用于原显式诊断路径，不能与此树的相机 RSP authority 同时启动。该检查维护运行一致性，不构成不可信网络的身份认证。
+仿真图中的 C++ `tf_authority` 通过 rclcpp 实际 DDS publisher GID 与 ROS Graph owner 检查已知 child 的父节点、动态/静态通道及发布者。换父、重复 GID 或错误 node/namespace 会非零退出，required-process 策略随即关闭空间图。Jazzy rclpy 不暴露 publisher GID，不能用 Python 订阅元数据猜测 authority。该审计只读，不运行状态估计。当前 `hardware.launch.py` 未启动这个审计节点。
+
+DDS GID 可能先于 Graph 节点名可用。审计器对基座八个已知 child 和指定 `map_authority` 时额外的 `odom` child 暂存真实 GID，最多等待 1 s steady time，期间 diagnostics 为 AWAITING_GRAPH_IDENTITY/WARN。解析后才登记 owner，超过期限非零退出。`meta.pending_count` 与 `meta.graph_pending_observations` 可诊断该过程。旧独立 `camera_tf` 只适用于原显式诊断路径，不能与此树的相机 RSP authority 同时启动。该检查维护运行一致性，不构成不可信网络的身份认证。
 
 ## 节点与真实数据流
 
@@ -117,7 +125,9 @@ flowchart LR
   MJ -. 明确 post-hoc 单向评测 .-> GT[独立 truth / drift evidence<br/>不反馈估计或控制]
 ```
 
-`spatial_simulation.launch.py` 只启动 `spatial_sim`、`spatial_state`、C++ `tf_authority` 与官方 RSP 四个进程，没有 Agent、follow、cmd_vel subscriber、MCU transport 或 GUI。控制与仿真仍在原单个 worker 调度，DDS 发布不进入 500 Hz 控制路径。50 Hz 空间快照和 10 Hz scan 交接到有界 latest 槽，过载可合并旧快照，`superseded` 计数可见；完整本地 source history 单独保存。
+`spatial_simulation.launch.py` 启动上图四个进程。默认独立诊断没有 Agent、跟随、速度订阅、串口传输或 GUI。建图组合的 `scenario=mapping` 使用有限仿真路线。定位组合的 `scenario=navigation` 在 `spatial_sim` 进程内另启原生 `NavigationIngressRuntime`，接收速度意图和任务租约。两种组合都复用同一空间输出。
+
+控制与仿真仍在原单个 worker 调度，DDS 发布不进入 500 Hz 控制路径。50 Hz 空间快照和 10 Hz scan 交接到有界 latest 槽，过载可合并旧快照，`superseded` 计数可见。完整本地 source history 单独保存。
 
 | 模块 / 重要入口 | 输入 → 处理 → 输出 |
 | --- | --- |
@@ -172,9 +182,16 @@ STARTING / RUNNING / CLOSED / ERROR 是应用运行状态，未实现 ROS Manage
 
 simulation worker 接收停止信号，主线程有限等待 worker 并写 runtime manifest；进入清理后忽略重复 SIGINT，防止终端进程组信号与 launch 转发重复打断清理，SIGTERM 仍可终止进程；正常结束短暂 drain 最后样本后关闭。诊断 `imu_dropout_at_s` 在 virtual sensor 生成处注入明确失效，不在估计结果端伪造值。clock 多 owner 同样作为错误处理。它们不改变原 MCU 安全/物理输出 gate，也没有扩大 Agent 的 actuator 权限。
 
-实体迁移时继续保留 STM32 本地 500 Hz 估计/控制、ReferenceBlock、C++ 有界通信和 Pi 高层职责。需要真实 IMU/encoder 的校准轴、sample time/validity、物理挂载与测得的设备→ROS 时钟映射；SpatialState 的设备入口要求显式 mapping id 及至多 2 ms 的声明不确定性，但当前没有已验证的映射测量算法或真实 producer。该字段不是时钟同步已完成的证明。
+### 实体输入与验收缺口
 
-现有 MCU status 尚不包含本合同要求的完整 raw IMU、轮体相对角和 navigation attitude；不能从 body-z yaw、arrival time 或 actuator 请求拼造它们。本轮未扩展 wire v2 或 board_io，也未提供真实硬件 readiness。未来在传感器/状态 adapter 完成时间与有效性验证后接入，不更改冻结控制器的职责。
+STM32 保留本地 500 Hz 估计与控制，Pi 负责 ReferenceBlock、高层任务与有界通信。设备图使用 `use_sim_time=false`，不能套用仿真的几何、轮索引或时钟映射。
+
+| 入口 | 已实现的软件路径 | 不可用条件与实测缺口 |
+| --- | --- | --- |
+| MCU 车体状态 | `mcu_bridge` 读取 SENSOR129 的 IMU、轮体相对角、姿态与控制时刻。四时间戳探测将设备时间映射到主机，再配对 ROS 时间。启用 `publish_device_spatial` 后，合格的 `BalanceState` 与 IMU 才能发布 | `spatial_state` 要求 `stm32:g474`、`mcu_monotonic` 与 `uart-four-timestamp:v1`。桥接端检查有效位、先后顺序及合计不确定性 ≤ 2 ms。实际 IMU 延迟、编码器方向、几何和时钟仍需测量 |
+| Full 旋转 LiDAR | `sllidar_node` 发布 `hardware/raw_scan`，`hardware_lidar.py` 按设备、主机启动标识与驱动版本核对标定，修正到首束时刻，再检查 frame、年龄与扫描周期 | 缺标定时不发布导航 `scan`。设备流到达检查不能证明采集时间、外参或运动畸变合格 |
+
+保留 STATUS 128 的 144 B 布局和 640 B 参考块。空间输入来自独立的 SENSOR 129。只有 STATUS 时，原始 IMU、轮体相对角和导航姿态仍不可用，禁止用 body-z yaw、到达时间或执行器请求补齐。协议和字段见[跨语言控制合同](CROSS_LANGUAGE_EMBEDDED.md)。
 
 ## 构建、诊断与人工可视化
 

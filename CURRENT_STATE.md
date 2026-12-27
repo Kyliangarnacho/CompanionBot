@@ -1,5 +1,9 @@
 # CompanionBot current state — Ubuntu / ROS 2 Jazzy
 
+## 系统索引与下一步
+
+[架构总览](docs/ARCHITECTURE.md)按运行模式区分仿真带路、只读观测、Lite A/B 与 Full。[开发清单](docs/DEVELOPMENT_PLAN.md)优先排查 Lite 故障捕获、只读初检和会话身份，再做有限请求回归。既有 8 s 名义仿真末段 250 个样本中，估计俯仰角速度有 194 个超过原限值，根因待查。实体未验、默认禁能，视觉 FOLLOW 与 SOCIAL 运动仍未放行。以下按各次工程保留当时的结论。
+
 ## 当前工程进行中：Native Runtime 与视觉陪伴（2026-10-26）
 
 - MCU C99 已修有效 HARD_STOP 撤销旧 resume/reference 的本地安全屏障；原生/对照/故障注入及 ARM 交叉构建证据见本工程 `mcu_safety/summary.json`。控制律、1ms physics/2ms control、wire 与物理 arm 权限保持。
@@ -103,7 +107,7 @@
 - Frame/Master/ASR与Robot/Feedback adapter已有source/epoch、sequence、接收与可选产生时间及clock域；Stage7原始ColorFrame/host_read_complete不是曝光时间。跨机时钟显式映射、destination→map pose和持久化重连协调仍待未来Adapter。
 - 自然视觉按需capture_view，不参与Master tracking或运动控制；图片轮不能授权行为。FOLLOW仍要求新鲜LOCKED/visible Master。Robot/Navigation仍Fake，hardware_execution_ready=false，尚未接ROS2/SLAM或实际运动。
 - Streaming/SAPI、本地优先STOP/WAIT/取消/打断与30s idle休眠保留。含行为权限的首响应可能延后显示，ACK后与取图后继续流式。无可靠AEC/远场噪声认证；无confidence语音执行行为须名字前缀。
-- 本轮最终全仓302项通过（13.02s），pip check通过；真实Qwen最后语义11/11、行为/取消5/5、休眠与本地睡眠零请求3/3，合计32请求。当前检索对照与全部失败批次见[交付证据](models/minisegway/stage8/results/semantic_refinement_delivery.json)。扩展OFF/ON使用同一目录和过滤条件，不增加模型请求。模型仍可能填错凭据/工具名并耗尽既有预算，失败及取消必须如实保留，不能当作成功或未执行。
+- 本轮最终全仓302项通过（13.02s），pip check通过；真实Qwen最后语义11/11、行为/取消5/5、休眠与本地睡眠零请求3/3，合计32请求。当前检索对照与全部失败批次见本地证据 `models/minisegway/stage8/results/semantic_refinement_delivery.json`。扩展OFF/ON使用同一目录和过滤条件，不增加模型请求。模型仍可能填错凭据/工具名并耗尽既有预算，失败及取消必须如实保留，不能当作成功或未执行。
 - 10-04 Realtek只读采集、合成音频SenseVoice及SAPI曾通过；10-05相机索引1首次打开失败，用户重新连接后正式入口headless复验通过：1280×720、自然capture_view、2请求、3.400s、Streaming正常。原失败保留；本次麦克风/TTS关闭，真人音频/AEC不作新认证，没有GUI自动操作。
 - 收尾清理限于有明确范围的缓存/过时重复测试输出；原始模型、硬件失败与冻结实验成果保留。README只描述能力/限制和启动命令，阶段状态放本文件；规则已写入AGENTS。未commit/push。
 

@@ -17,45 +17,9 @@ CompanionBot 是面向双轮自平衡陪伴机器人的研究项目，结合自�
 
 ## 系统架构
 
-```mermaid
-flowchart TD
-    C[RGB Camera / ColorFrame] --> D[YOLO person detector]
-    D --> T[ByteTrack temporary tracklets]
-    T --> M[Master lifecycle + OSNet ReID]
-    C --> Z[Independent YOLO26 depth worker]
-    M --> P[Same-source-frame bbox + depth pairing]
-    Z --> P
-    P --> G[Torso median + K/D back-projection]
-    G --> R[Camera extrinsic + source-time pitch provider]
-    R --> O[Robot-relative observation]
-    O -->|source-time / validity gate| F[Native Radial KF + Follow Governor]
-    F --> S[Planner / reference blocks + yaw command]
-    S --> MCU[MCU safety / state estimation / frozen controller]
-    MCU --> W[Wheel actuation / MuJoCo plant]
-    MCU --> H[RobotState history on Pi]
-    H --> F
-    U[语音 / 文字输入] --> A[本地唤醒与交互 Agent]
-    A --> K[本地商品 / 场馆知识]
-    A -->|按需视觉问答| V[新鲜关键帧 / 云端视觉模型]
-    C --> V
-    A --> B[高层行为 Supervisor]
-    B --> E[默认 Fake / 显式 Nav2 Backend]
-    E -->|版本化目标 / Action / motion lease| N[官方 Nav2 / AMCL / Costmap]
-    N -->|受限速度意图| S
-```
+从[架构总览](docs/ARCHITECTURE.md)选择运行模式，查看九个 ROS 包、Pi 与 MCU 的职责，以及带路、视觉和底盘的数据流。查接口和命令可直接进入[交互运行](docs/RUNTIME_ARCHITECTURE.md)、[空间状态](docs/SPATIAL_STATE.md)、[建图](docs/SLAM_MAPPING.md)、[导航](docs/RETAIL_NAVIGATION.md)或[跨语言控制](docs/CROSS_LANGUAGE_EMBEDDED.md)。
 
-| 层 | 职责与边界 |
-| --- | --- |
-| Camera / perception | BGR 原始帧、source sequence、host read-complete 时间；检测 bbox 始终使用 source pixels |
-| Tracking / Master / ReID | ByteTrack 提供临时 ID；用户选择 Master，OSNet 负责单 reference 外观确认和 LOST 后的候选重绑定 |
-| Depth / geometry | 独立慢通道；同帧 torso depth → camera XYZ → provisional leveled robot XY；不控制车轮 |
-| Pi 侧 follow / planning | 相对观测与机器人状态按时间对齐，radial KF、Follow Governor、FULL/reference-block 规划和 yaw command |
-| MCU 侧实时控制 | 状态估计、reference 消费、safety merge、纵向 LQR、yaw PD 与轮端 torque 分配 |
-| Interaction / Agent | PydanticAI Slim + Qwen；本地唤醒、流式问答、按需图像与高层行为请求，不直接控制速度或轮端转矩 |
-
-Pi/MCU 是职责划分；感知性能数字来自 Windows 开发机，控制与通信时序验证来自仿真，还没有 Pi 5/STM32 的完整实机认证。MuJoCo physics 为 1 kHz，冻结 controller 为 500 Hz。ROS 不调度高频控制 tick；[运行架构与接口](docs/RUNTIME_ARCHITECTURE.md)保留独立时钟、source/sequence 和 frame 语义。
-
-代码按 interfaces、perception、follow、control、behavior、simulation、bringup、description 八个 package 归属到 `ros2_ws/src`。正式 app 静态组合 interaction 与可选 perception Node，各有独立 ROS executor；帧与 Master 在本地共享，发布使用有界槽。control 含 C++ 串口基础设施和主机/STM32共用C核心；参考板为Pi 5 4GB＋NUCLEO-G474RE，外设与真机实时性未验证。导航使用原射线 LaserScan、传感器估计 odometry 和保留物理倾角的 TF，见 [空间状态](docs/SPATIAL_STATE.md)。完整进程与数据流见 [运行架构](docs/RUNTIME_ARCHITECTURE.md)，协议、硬件选择及构建见 [跨语言工程](docs/CROSS_LANGUAGE_EMBEDDED.md)。
+[开发策略与任务清单](docs/DEVELOPMENT_PLAN.md)按无设备验证、实体调试和后续研究列出依赖与验收条件。当前能力、限制和历史证据见 [CURRENT_STATE](CURRENT_STATE.md)。
 
 ## 已验证能力与关键数据
 
@@ -121,7 +85,7 @@ python scripts/demo_stage8_interaction.py --no-camera --fake --headless --no-mic
 ros2 launch companionbot_bringup interaction.launch.py
 ```
 
-当前终端模式输入“你好小柒”唤醒；无相机时 Master 不可用，FOLLOW 会被拒绝。找商品可用口语名称或功能描述，必要时补充条件；运动/导航仍为模拟执行。设备就绪后，同一入口可用 `--camera-device`、本地麦克风/TTS 与用户操作的 GUI；相机在休眠中继续感知，FOLLOW 前需选择 Master。模型和原交互语义见 [交互运行说明](models/minisegway/stage8/RUNNING.md)，Linux 设备与 launch 参数见 [Linux / ROS 运行说明](docs/RUNTIME_ARCHITECTURE.md)。
+示例中的 `--fake` 选择离线模型，导航后端独立默认为 Fake。当前终端模式输入“你好小柒”唤醒；无相机时 Master 不可用，FOLLOW 会被拒绝。找商品可用口语名称或功能描述，必要时补充条件；运动/导航仍为模拟执行。设备就绪后，同一入口可用 `--camera-device`、本地麦克风/TTS 与用户操作的 GUI；相机在休眠中继续感知。选择 Master 可查身份状态，不能据此授权视觉跟随。模型和原交互语义见 [交互运行说明](models/minisegway/stage8/RUNNING.md)，Linux 设备与 launch 参数见 [Linux / ROS 运行说明](docs/RUNTIME_ARCHITECTURE.md)。
 
 **无相机、无 API 的旧文字诊断：**
 
@@ -135,14 +99,17 @@ python -m companionbot_behavior.runtime.session --fake
 ros2_ws/src/
   companionbot_interfaces/     messages/services、source stamps、Pi/MCU codecs
   companionbot_perception/     感知 core/runtime、ROS publishers、diagnostic/benchmark
-  companionbot_follow/         Pi KF/Governor、规划、reference producer
-  companionbot_control/        MCU estimator/controller、reference receiver/safety
+  companionbot_follow/         运动租约、跟随估计、规划与参考生成
+  companionbot_control/        MCU 估计与控制、安全仲裁、串口、硬件运行时与空间状态
   companionbot_behavior/       Agent/Catalog/Supervisor、正式 app、ROS interaction
   companionbot_simulation/     MuJoCo、packet 调度、Stage 1–6 scenarios/实验
-  companionbot_bringup/        正式 interaction launch 与有限 simulation 诊断
+  companionbot_description/    派生几何、Xacro 与 RViz 配置
+  companionbot_bringup/        运行组合、预检、设备适配与进程管理
+  companionbot_social_navigation/  人物表面观测时效检查与 Nav2 影子代价，无运动权限
 scripts/                       唯一正式 Demo 薄入口、env/build helper
 tools/environment/             Linux 安装与资产恢复
 tools/embedded/                ST依赖、冻结参数与CubeMX/Keil配置工具
+tools/hardware/                制造检查、设备盘点、只读初检与标定
 tools/verification/            软件自动验收与审计
 tests/                         跨模块回归
 firmware/                      STM32 C/HAL、板级适配、ARM/Keil工程
